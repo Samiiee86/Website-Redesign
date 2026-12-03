@@ -24,6 +24,8 @@ export default defineConfig({
         library: resolve(__dirname, 'library.html'),
         // the BrowserStack alternative page, built from kit folds
         browserstackAlternative: resolve(__dirname, 'browserstack-alternative.html'),
+        // the ad (landing) pages, at the live site's /lp/ paths
+        lpBrowserstackAlternative: resolve(__dirname, 'lp/browserstack-alternative.html'),
         saucelabsAlternative: resolve(__dirname, 'saucelabs-alternative.html'),
         perfectoAlternative: resolve(__dirname, 'perfecto-alternative.html'),
         mablAlternative: resolve(__dirname, 'mabl-alternative.html'),

@@ -330,7 +330,9 @@ function SolutionsPanel({ menu }: { menu: GridMenu }) {
   );
 }
 
-export default function Header() {
+/* `slim`: the ad pages' bar. Same look, no menus, only the two buttons,
+   so a visitor from an ad stays on the page. */
+export default function Header({ slim = false }: { slim?: boolean } = {}) {
   const [open, setOpen] = useState<string | null>(null);
   const [drawer, setDrawer] = useState(false);
   const [section, setSection] = useState<string | null>("products");
@@ -389,7 +391,7 @@ export default function Header() {
             />
           </a>
 
-          <nav className="hidden flex-none items-center gap-0.5 min-[1181px]:flex">
+          <nav className={`hidden flex-none items-center gap-0.5 ${slim ? "" : "min-[1181px]:flex"}`}>
             {NAV.map((item) => (
               <button
                 key={item.key}
@@ -419,7 +421,7 @@ export default function Header() {
             ))}
           </nav>
 
-          <div className="ml-auto flex flex-none items-center gap-2.5 min-[1181px]:hidden">
+          <div className={`ml-auto flex flex-none items-center gap-2.5 min-[1181px]:hidden ${slim ? "!hidden" : ""}`}>
             <span className="text-[16px] text-[#4D4D4D]">⌕</span>
             <button
               onClick={() => {
@@ -432,10 +434,12 @@ export default function Header() {
             </button>
           </div>
 
-          <div className="ml-auto hidden flex-none items-center gap-3 min-[1181px]:flex [&>*]:flex-none [&_a]:whitespace-nowrap">
-            <a href="#top" className="btn btn-sm btn-ghost">
-              {headerActions.signIn}
-            </a>
+          <div className={`ml-auto flex-none items-center gap-3 min-[1181px]:flex [&>*]:flex-none [&_a]:whitespace-nowrap ${slim ? "flex" : "hidden"}`}>
+            {!slim && (
+              <a href="#top" className="btn btn-sm btn-ghost">
+                {headerActions.signIn}
+              </a>
+            )}
             <a href="#top" className="btn btn-sm btn-secondary">
               {headerActions.sales}
             </a>

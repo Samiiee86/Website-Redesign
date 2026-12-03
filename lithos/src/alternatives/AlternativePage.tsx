@@ -109,7 +109,7 @@ const Arrow = () => (
 );
 
 /* kit hero-media: the scene, with this page's picture on it */
-function Hero({ hero }: { hero: AltPage["hero"] }) {
+export function Hero({ hero }: { hero: AltPage["hero"] }) {
   return (
     <section className="tm-hero tm-hero--media">
       <div className="tm-frame tm-hero__inner">
@@ -163,7 +163,7 @@ function Source({ r }: { r: Review }) {
 }
 
 /* the third review is the wide cell */
-function Reviews({ reviews }: { reviews: AltPage["reviews"] }) {
+export function Reviews({ reviews }: { reviews: AltPage["reviews"] }) {
   return (
     <Section>
       <FoldHead lead={reviews.lead ?? "What reviewers say about"} title={reviews.title} body={reviews.body}>
@@ -173,8 +173,9 @@ function Reviews({ reviews }: { reviews: AltPage["reviews"] }) {
       </FoldHead>
       <div className="tm-reveal -mx-8">
         <div className="tm-grid tm-grid--4 tm-rvs tm-rvs--plain">
+          {/* four reviews fill one row; otherwise the third is wide */}
           {reviews.items.map((r, i) => (
-            <article key={r.name} className={`tm-cell tm-rv ${i === 2 ? "tm-rv--wide" : ""}`}>
+            <article key={r.name} className={`tm-cell tm-rv ${i === 2 && reviews.items.length !== 4 ? "tm-rv--wide" : ""}`}>
               <div className="tm-rv__body">
                 {/* every quote, the wide one too, in B1 (18/28, regular), as on
                     the live site: the kit's 20px and 32px are off the type scale */}
@@ -479,12 +480,23 @@ function StepUi({ ui, cmd, panel, lines, results }: { ui: Step["ui"]; cmd?: stri
   );
 }
 
-function Switch({ body, own }: { body: string; own?: Step[] }) {
+export function Switch({
+  body,
+  own,
+  lead = "Switch over",
+  title = "in three steps",
+}: {
+  body: string;
+  own?: Step[];
+  /* the ad pages keep their own heading ("Make a seamless transition") */
+  lead?: string;
+  title?: string;
+}) {
   return (
     <Section>
       <FoldHead
-        lead="Switch over"
-        title="in three steps"
+        lead={lead}
+        title={title}
         body={body}
       >
         <a
