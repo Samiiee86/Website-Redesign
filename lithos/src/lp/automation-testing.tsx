@@ -191,7 +191,7 @@ const rows = [
       "Integrated easily with native CI/CD pipeline",
       "Automated visual UI testing cloud",
     ],
-    view: <RowVideo id="cbt" label="Browser testing product demo" />,
+    view: <RowVideo id="mat" label="App automation product demo" />,
   },
   {
     label: "AI-native testing agent",
