@@ -13,19 +13,25 @@ import Enterprise from "../sections/Enterprise";
 import Footer from "../sections/Footer";
 import { FoldHead } from "../pieces/compare/parts";
 import { AuthoringScreen, ParallelScreen, ROW, Scene } from "../pieces/Screens";
-import { GartnerCta, Reviews, type Review } from "../alternatives/AlternativePage";
+import { GartnerCta, Reviews, Switch, type Review } from "../alternatives/AlternativePage";
 
 /* Ad page: testmuai.com/lp/automation-testing, in the home page's style,
    built for paid traffic, the same way as /lp/browserstack-alternative.
    The ad's own words, in sentence case and without "!", in the live
    page's order:
 
-   slim ad bar, split hero (claim, sign-up, Gartner and security badges on
-   the left, the product demo on its painted scene on the right), logo
-   wall, frameworks (the kit's feature pointers, 4 x 2), the two feature
-   blocks (the home page's product rows, with the live page's checks),
-   key features (feature pointers, 3 x 2), the Gartner banner, customer
-   stories, reviews, closing call, slim footer.
+   told as an ad visitor reads it (what it is, proof, how easy it is to
+   start, then what you get): slim ad bar, split hero (claim, sign-up, the
+   free plan, Gartner and security badges; the product demo on its painted
+   scene), logo wall, customer stories (proof of the 70% right away), three
+   steps to start, frameworks (feature pointers, 4 x 2), the two feature
+   blocks (the home page's product rows, with the live page's checks), key
+   features (feature pointers, 3 x 2), the Gartner banner, reviews,
+   closing call, slim footer.
+
+   Two live key-feature texts described other features (geolocation
+   described bug logging, 24x7 support described reports); they are
+   rewritten to match their titles.
 
    The live page has no FAQ, so there is none here. */
 
@@ -51,7 +57,7 @@ function SplitHero() {
       <div className="tm-frame tm-hero__inner">
         <div className="tm-hero__grid">
           <div>
-            <h1 className="[text-wrap:balance]">The AI-native automation testing platform that runs 70% faster</h1>
+            <h1 className="[text-wrap:balance]">AI-native automation testing, 70% faster</h1>
             <p className="tm-hero__promise">
               The fastest, most reliable cloud for automated testing across every browser, device, and OS. No infrastructure to build. No grid to maintain.
             </p>
@@ -69,6 +75,7 @@ function SplitHero() {
                 Start free with Email
               </a>
             </div>
+            <p className="mt-4 text-b3 text-muted-foreground">Free plan with 100 automation minutes. No credit card needed.</p>
 
             {/* the badges: Gartner first, then the security marks */}
             <div className="mt-10 flex flex-wrap items-start gap-x-6 gap-y-6 border-t border-border pt-6">
@@ -135,7 +142,7 @@ function Frameworks() {
       <FoldHead
         lead="Works with every"
         title="test automation framework"
-        body="Point your Selenium, Playwright, Cypress, or Puppeteer suite at TestMu AI with one endpoint change. No rewrites, no migration."
+        body="Bring the framework and language your team already uses, for web and mobile apps."
       >
         <a href={START} className="btn btn-lg btn-primary btn-arrow btn-arrow-plain mt-8">
           Start free testing
@@ -249,8 +256,8 @@ const features = [
   { icon: Signal, name: "Network throttling", body: "Validate application responsiveness by simulating 3G, 4G, and 5G network profiles to ensure global performance under varying bandwidth constraints." },
   { icon: Blocks, name: "120+ integrations", body: "Connect your entire DevOps stack seamlessly with native support for project management tools, codeless automation, and CI/CD plugins." },
   { icon: KeyRound, name: "Tunnel for local testing", body: "Securely test locally or privately hosted web apps and pages using an enterprise-ready encrypted tunnel across 3,000+ browser and OS combinations." },
-  { icon: MapPin, name: "Geolocation testing", body: "Integrate with tools like Jira and Trello to automatically log defects, attaching logs and video evidence to accelerate issue resolution." },
-  { icon: Headset, name: "24x7 support", body: "Provides instant insights and detailed reports on test results, enabling faster decision-making and issue resolution." },
+  { icon: MapPin, name: "Geolocation testing", body: "Run sessions from 170+ countries and their time zones to check prices, content and flows the way local users see them." },
+  { icon: Headset, name: "24x7 support", body: "Reach our support team any time, day or night, every day of the year, whenever a run needs help." },
 ];
 
 function KeyFeatures() {
@@ -324,10 +331,6 @@ function Page() {
       <main className="relative [&_.sticky]:!top-16">
         <GuideLines />
         <TrustedBy />
-        <Frameworks />
-        <FeatureRows />
-        <KeyFeatures />
-        <GartnerCta cta={{ label: "Start free testing", href: START }} />
         <Stories
           head={{
             lead: "Teams that switched to",
@@ -336,6 +339,16 @@ function Page() {
             cta: { label: "Start free testing", href: START },
           }}
         />
+        <Switch
+          lead="Start automating"
+          title="in three steps"
+          cta="Start free testing"
+          body="Point your Selenium, Playwright, Cypress, or Puppeteer suite at TestMu AI with one endpoint change. No rewrites, no migration."
+        />
+        <Frameworks />
+        <FeatureRows />
+        <KeyFeatures />
+        <GartnerCta cta={{ label: "Start free testing", href: START }} />
         <Reviews
           reviews={{
             lead: "What engineering teams",
