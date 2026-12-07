@@ -76,8 +76,11 @@ function SplitHero() {
             {/* the badges: Gartner first, then the security marks */}
             <div className="mt-10 flex flex-wrap items-start gap-x-6 gap-y-6 border-t border-border pt-6">
               <div className="flex flex-col gap-2">
-                <p className="mono text-b4 uppercase tracking-[0.14em] text-muted-foreground">Gartner® Magic Quadrant™</p>
-                <p className="flex h-14 items-center text-b1 font-medium">A Leader in 2026</p>
+                <p className="mono text-b4 uppercase tracking-[0.14em] text-muted-foreground">Magic Quadrant™</p>
+                <div className="flex h-14 flex-col justify-center">
+                  <p className="text-[24px] font-medium leading-[32px] tracking-[-1px] text-foreground">Gartner®</p>
+                  <p className="text-b2 font-medium text-foreground">A Leader in 2026</p>
+                </div>
               </div>
               <div className="flex flex-col gap-2 sm:border-l sm:border-border sm:pl-6">
                 <p className="mono text-b4 uppercase tracking-[0.14em] text-muted-foreground">Globally secured</p>
