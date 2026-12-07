@@ -34,7 +34,17 @@
   background: var(--rg-bg);
   -webkit-font-smoothing: antialiased;
 }
+/* the site sets Manrope on every element (index.css `*`), so the product
+   font has to be set on every element inside a product screen too */
+.rg * { font-family: "SF Pro Text", -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; } /* ds-ignore: Retro Glitch UI font */
 .rg .rg-sb { font-weight: 600; } /* ds-ignore: Retro Glitch semibold */
+/* KaneAI-generated content: the Retro Glitch AI gradient (AI Button / AI Labels, light) */
+.rg {
+  --rg-ai-line: linear-gradient(120deg, #517acd 10%, #7f7ba5 40%, #ff9a66 75%, #f1cbaf 100%); /* ds-ignore: Retro Glitch AI border gradient */
+  --rg-ai-fill: linear-gradient(120deg, #eef1f8 10%, #f2f2f5 40%, #fcf4f0 75%, #faf6f4 100%); /* ds-ignore: Retro Glitch AI fill gradient */
+}
+.rg .rg-ai { border: 2px solid transparent; background: linear-gradient(var(--rg-bg), var(--rg-bg)) padding-box, var(--rg-ai-line) border-box; }
+.rg .rg-ai-fill { border: 1px solid transparent; background: var(--rg-ai-fill) padding-box, var(--rg-ai-line) border-box; }
 .rg .rg-mono, .rg .rg-mono * { font-family: "SF Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; } /* ds-ignore: Retro Glitch code font */
 .rg .rg-t1 { font-size: 32px; line-height: 48px; letter-spacing: -1px; } /* ds-ignore: Retro Glitch Title/Large */
 .rg .rg-t2 { font-size: 20px; line-height: 32px; } /* ds-ignore: Retro Glitch Title/Medium */

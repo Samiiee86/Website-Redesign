@@ -110,12 +110,12 @@ function Step({ n, children, ai, right }: { n?: number; children: ReactNode; ai?
   );
 }
 
-/* the active step: 2px inside blue border, as Retro Glitch focus */
+/* a KaneAI-generated step: the Retro Glitch AI gradient outline */
 function Active({ n, children }: { n: number; children: ReactNode }) {
   return (
     <div className="flex items-start gap-3">
       <span className={`rg-sm w-4 flex-none pt-3 text-right ${SUB}`}>{n}</span>
-      <div className="flex min-w-0 flex-1 flex-col gap-2 rounded-md border-2 border-[var(--rg-blue)] bg-[var(--rg-bg)] p-3">{children}</div>
+      <div className="rg-ai flex min-w-0 flex-1 flex-col gap-2 rounded-md p-3">{children}</div>
     </div>
   );
 }
@@ -138,7 +138,7 @@ export function CopilotScreen() {
           </p>
           <div className="flex items-center gap-2 px-4 pb-4">
             <span className={`pill flex items-center gap-1 rounded-full border p-1 pr-2 ${LINE}`}>
-              <span className="rg-md rg-sb flex items-center gap-2 rounded-full bg-[var(--rg-blue-muted)] px-3 py-1 text-[var(--rg-blue)]">
+              <span className="rg-ai-fill rg-md rg-sb flex items-center gap-2 rounded-full px-3 py-1">
                 <Sparkles size={16} strokeWidth={SW} aria-hidden /> Generate scenarios
               </span>
               <MousePointerClick size={16} strokeWidth={SW} className={ICO} aria-hidden />
@@ -574,9 +574,9 @@ export function HealScreen() {
         <p className="rg-md flex items-center gap-2">
           <Link2 size={16} strokeWidth={SW} className={GREEN} aria-hidden /> Click on Pay now
           <span className="ml-auto flex items-center gap-2">
-            <Label tone="done">
-              <Wrench size={12} strokeWidth={SW} aria-hidden /> Auto healed
-            </Label>
+            <span className="rg-ai-fill pill rg-sm rg-sb inline-flex h-5 items-center gap-1 rounded-full px-2">
+              <Wrench size={12} strokeWidth={SW} className={BLUE} aria-hidden /> Auto healed
+            </span>
             <Pass />
           </span>
         </p>
