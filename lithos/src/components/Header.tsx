@@ -370,12 +370,15 @@ export default function Header({ slim = false }: { slim?: boolean } = {}) {
 
   return (
     <>
-      <div className="flex h-10 items-center justify-center gap-2.5 bg-[#121212] text-[12px] font-medium leading-none text-white">
-        <span>{announcement.text}</span>
-        <a href="#top" className="border-b border-white/45 pb-0.5 text-white">
-          {announcement.cta}
-        </a>
-      </div>
+      {/* ad pages skip the announcement: it is a way off the page */}
+      {!slim && (
+        <div className="flex h-10 items-center justify-center gap-2.5 bg-[#121212] text-[12px] font-medium leading-none text-white">
+          <span>{announcement.text}</span>
+          <a href="#top" className="border-b border-white/45 pb-0.5 text-white">
+            {announcement.cta}
+          </a>
+        </div>
+      )}
 
       <div
         className={`sticky top-0 z-50 border-b bg-background transition-colors duration-200 ${stuck ? "border-border" : "border-transparent"}`}
@@ -440,7 +443,8 @@ export default function Header({ slim = false }: { slim?: boolean } = {}) {
                 {headerActions.signIn}
               </a>
             )}
-            <a href="#top" className="btn btn-sm btn-secondary">
+            {/* on phones the ad bar keeps only the main action, so it fits */}
+            <a href="#top" className={`btn btn-sm btn-secondary ${slim ? "max-sm:!hidden" : ""}`}>
               {headerActions.sales}
             </a>
             <a href="#top" className="btn btn-sm btn-primary">

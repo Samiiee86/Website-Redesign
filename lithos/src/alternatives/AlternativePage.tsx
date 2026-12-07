@@ -324,7 +324,7 @@ function GartnerQuadrant() {
   );
 }
 
-function GartnerCta() {
+export function GartnerCta() {
   /* no top or bottom padding: the banner meets the section lines */
   return (
     <Section className="!py-0">
