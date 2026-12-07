@@ -332,7 +332,7 @@ function Page() {
           head={{
             lead: "Teams that switched to",
             title: "TestMu AI never looked back",
-            body: "Want results like Dashlane, Lereta & Dunelm?",
+            body: "Want results like Dashlane, Boomi, Transavia & Best Egg?",
             cta: { label: "Start free testing", href: START },
           }}
         />
