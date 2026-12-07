@@ -539,9 +539,9 @@ function Page() {
         <Enterprise
           title="Switch from BrowserStack today"
           body="Keep your existing tests and save up to 40%. Update your hub URL and access key, and your suite runs on TestMu AI."
-          primary="Start free testing"
-          primaryHref={START}
-          secondary="Book a demo"
+          primary="Contact Sales"
+          primaryHref="https://www.testmuai.com/contact-us/"
+          secondary="Book a Demo"
           secondaryHref="https://www.testmuai.com/demo/"
         />
         <Footer slim />
