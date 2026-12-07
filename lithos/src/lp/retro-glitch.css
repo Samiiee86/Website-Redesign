@@ -1,0 +1,45 @@
+/* Retro Glitch product palette (the KaneAI app, Figma jxunc0ljQa3mKVki8K5kj9).
+   Used only inside drawn product screens (.rg), never for page chrome.
+   Values from the retro-glitch skill specs. Sameer asked for these exact
+   values, fonts and colours, in every product image (2026-12-07). */
+.rg {
+  --rg-fg: #24292f; /* ds-ignore: Retro Glitch text/primary */
+  --rg-fg-muted: #636c76; /* ds-ignore: Retro Glitch text/secondary */
+  --rg-fg-subtle: #6e7781; /* ds-ignore: Retro Glitch text/muted, icon/primary */
+  --rg-fg-disabled: #8c959f; /* ds-ignore: Retro Glitch text/disabled */
+  --rg-bg: #ffffff; /* ds-ignore: Retro Glitch bg/base */
+  --rg-bg-muted: #f6f8fa; /* ds-ignore: Retro Glitch bg/base-muted */
+  --rg-bg-hover: #eef1f4; /* ds-ignore: Retro Glitch neutral/75 */
+  --rg-bg-pressed: #e7ebef; /* ds-ignore: Retro Glitch bg/base-pressed */
+  --rg-border: #d0d7de; /* ds-ignore: Retro Glitch border/secondary */
+  --rg-blue: #0969da; /* ds-ignore: Retro Glitch text/info, focus border */
+  --rg-blue-muted: #ddf4ff; /* ds-ignore: Retro Glitch bg/info-muted */
+  --rg-green: #1f883d; /* ds-ignore: Retro Glitch bg/primary green CTA */
+  --rg-green-fg: #1a7f37; /* ds-ignore: Retro Glitch text/success */
+  --rg-green-muted: #dafbe1; /* ds-ignore: Retro Glitch bg/success-muted */
+  --rg-green-border: #4ac26b66; /* ds-ignore: Retro Glitch border/success-muted */
+  --rg-red: #cf222e; /* ds-ignore: Retro Glitch bg/error */
+  --rg-red-muted: #ffebe9; /* ds-ignore: Retro Glitch bg/error-muted */
+  --rg-red-border: #ff818266; /* ds-ignore: Retro Glitch border/error-muted */
+  --rg-yellow: #9a6700; /* ds-ignore: Retro Glitch text/warning */
+  --rg-orange: #ed5f00; /* ds-ignore: Retro Glitch brand-primary */
+  --rg-purple: #8250df; /* ds-ignore: Retro Glitch text/purple */
+  --rg-purple-muted: #fbefff; /* ds-ignore: Retro Glitch bg/purple-muted */
+  --rg-inverse: #24292f; /* ds-ignore: Retro Glitch bg/base-inverse */
+  --rg-shadow: 0 0 0 1px #d0d7de80, 0 6px 12px -3px #424a530a, 0 6px 18px 0 #424a531f; /* ds-ignore: Retro Glitch floating/small */
+  font-family: "SF Pro Text", -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; /* ds-ignore: Retro Glitch UI font */
+  font-size: 14px; /* ds-ignore: Retro Glitch Body/Medium */
+  line-height: 20px; /* ds-ignore: Retro Glitch Body/Medium */
+  color: var(--rg-fg);
+  background: var(--rg-bg);
+  -webkit-font-smoothing: antialiased;
+}
+.rg .rg-sb { font-weight: 600; } /* ds-ignore: Retro Glitch semibold */
+.rg .rg-mono, .rg .rg-mono * { font-family: "SF Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; } /* ds-ignore: Retro Glitch code font */
+.rg .rg-t1 { font-size: 32px; line-height: 48px; letter-spacing: -1px; } /* ds-ignore: Retro Glitch Title/Large */
+.rg .rg-t2 { font-size: 20px; line-height: 32px; } /* ds-ignore: Retro Glitch Title/Medium */
+.rg .rg-lg { font-size: 16px; line-height: 24px; } /* ds-ignore: Retro Glitch Body/Large */
+.rg .rg-md { font-size: 14px; line-height: 20px; } /* ds-ignore: Retro Glitch Body/Medium */
+.rg .rg-sm { font-size: 12px; line-height: 18px; } /* ds-ignore: Retro Glitch Body/Small */
+.rg .rg-xs { font-size: 11px; line-height: 16px; } /* ds-ignore: Retro Glitch CodeInline/Body Small */
+.rg .rg-shadow { box-shadow: var(--rg-shadow); }
