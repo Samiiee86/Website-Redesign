@@ -27,6 +27,7 @@ export default defineConfig({
         // the ad (landing) pages, at the live site's /lp/ paths
         lpBrowserstackAlternative: resolve(__dirname, 'lp/browserstack-alternative.html'),
         lpAutomationTesting: resolve(__dirname, 'lp/automation-testing.html'),
+        lpKaneAi: resolve(__dirname, 'lp/kane-ai.html'),
         saucelabsAlternative: resolve(__dirname, 'saucelabs-alternative.html'),
         perfectoAlternative: resolve(__dirname, 'perfecto-alternative.html'),
         mablAlternative: resolve(__dirname, 'mabl-alternative.html'),
