@@ -74,14 +74,14 @@ function SplitHero() {
             </div>
 
             {/* the badges: Gartner first, then the security marks */}
-            <div className="mt-10 flex flex-wrap items-center gap-x-8 gap-y-6 border-t border-border pt-6">
-              <div className="max-w-[240px]">
-                <p className="mono text-b4 uppercase tracking-[0.14em] text-muted-foreground">Gartner® Magic Quadrant™</p>
-                <p className="mt-1 text-b1 font-medium">A Leader in 2026</p>
-              </div>
+            <div className="mt-10 flex flex-wrap items-start gap-x-6 gap-y-6 border-t border-border pt-6">
               <div className="flex flex-col gap-2">
+                <p className="mono text-b4 uppercase tracking-[0.14em] text-muted-foreground">Gartner® Magic Quadrant™</p>
+                <p className="flex h-14 items-center text-b1 font-medium">A Leader in 2026</p>
+              </div>
+              <div className="flex flex-col gap-2 sm:border-l sm:border-border sm:pl-6">
                 <p className="mono text-b4 uppercase tracking-[0.14em] text-muted-foreground">Globally secured</p>
-                <div className="flex items-center gap-3 text-foreground">
+                <div className="flex items-center gap-2 text-foreground">
                   {CERTS.map((name) => (
                     <div key={name} className="h-14 w-14">
                       <CertMark name={name} />
