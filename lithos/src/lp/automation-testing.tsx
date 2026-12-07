@@ -1,4 +1,4 @@
-import { StrictMode, useEffect, useRef, type ReactNode } from "react";
+import { StrictMode, useEffect, useRef } from "react";
 import { createRoot } from "react-dom/client";
 import { MotionConfig } from "motion/react";
 import { Blocks, Check, Headset, KeyRound, Layers, MapPin, MonitorOff, Signal, Sparkles } from "lucide-react";
@@ -12,7 +12,7 @@ import Stories from "../sections/Stories";
 import Enterprise from "../sections/Enterprise";
 import Footer from "../sections/Footer";
 import { FoldHead } from "../pieces/compare/parts";
-import { AuthoringScreen, ParallelScreen, ROW, Scene } from "../pieces/Screens";
+import { LazyVideo } from "../pieces/Retro";
 import { GartnerCta, Reviews, Switch, type Review } from "../alternatives/AlternativePage";
 
 /* Ad page: testmuai.com/lp/automation-testing, in the home page's style,
@@ -169,10 +169,14 @@ function Frameworks() {
 
 const ATP = "/kit/atp";
 
-const RowShot = ({ scene, children }: { scene: string; children: ReactNode }) => (
-  <Scene scene={`${ATP}/scene-${scene}.jpg`} {...ROW}>
-    {children}
-  </Scene>
+/* the product's own demo video on its painted scene, as on the automation platform page */
+const RowVideo = ({ id, label }: { id: string; label: string }) => (
+  <div className="relative grid h-[380px] place-items-center overflow-hidden border border-border bg-[var(--tm-bg-fill)] px-6 md:h-[540px] md:px-12">
+    <img src={`${ATP}/scene-${id}.jpg`} alt="" loading="lazy" decoding="async" className="absolute inset-0 h-full w-full object-cover" />
+    <div className="relative w-full border border-border bg-surface [box-shadow:var(--tm-shadow-floating-md)]">
+      <LazyVideo className="block aspect-[1072/552] w-full" src={`${ATP}/video-${id}.mp4`} poster={`${ATP}/poster-${id}.jpg`} label={label} />
+    </div>
+  </div>
 );
 
 const rows = [
@@ -187,7 +191,7 @@ const rows = [
       "Integrated easily with native CI/CD pipeline",
       "Automated visual UI testing cloud",
     ],
-    view: <RowShot scene="par"><ParallelScreen /></RowShot>,
+    view: <RowVideo id="cbt" label="Browser testing product demo" />,
   },
   {
     label: "AI-native testing agent",
@@ -200,7 +204,7 @@ const rows = [
       "AI root cause analysis: instant failure diagnosis with video, logs and screenshots",
       "SmartWait: prevents timeout errors before they happen in dynamic workflows",
     ],
-    view: <RowShot scene="author"><AuthoringScreen /></RowShot>,
+    view: <RowVideo id="kane" label="KaneAI product demo" />,
   },
 ];
 
