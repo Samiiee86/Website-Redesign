@@ -172,10 +172,10 @@ export function Reviews({ reviews }: { reviews: AltPage["reviews"] }) {
         </a>
       </FoldHead>
       <div className="tm-reveal -mx-8">
-        <div className="tm-grid tm-grid--4 tm-rvs tm-rvs--plain">
-          {/* four reviews fill one row; otherwise the third is wide */}
+        <div className={`tm-grid ${reviews.items.length === 3 ? "tm-grid--3" : "tm-grid--4"} tm-rvs tm-rvs--plain`}>
+          {/* three or four reviews fill one row evenly; otherwise the third is wide */}
           {reviews.items.map((r, i) => (
-            <article key={r.name} className={`tm-cell tm-rv ${i === 2 && reviews.items.length !== 4 ? "tm-rv--wide" : ""}`}>
+            <article key={r.name} className={`tm-cell tm-rv ${i === 2 && reviews.items.length > 4 ? "tm-rv--wide" : ""}`}>
               <div className="tm-rv__body">
                 {/* every quote, the wide one too, in B1 (18/28, regular), as on
                     the live site: the kit's 20px and 32px are off the type scale */}
