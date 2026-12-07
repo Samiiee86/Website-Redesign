@@ -318,7 +318,7 @@ function Pricing() {
   return (
     <Section>
       <FoldHead lead="TestMu AI vs BrowserStack," title="save up to 40%" body="Monthly list prices, billed annually, as of November 2026.">
-        <div className="mt-8 flex flex-wrap items-center gap-3">
+        <div className="mt-8 flex flex-wrap items-center justify-between gap-3">
           <div className="tm-seg flex-wrap" role="group" aria-label="Product">
             {tabs.map((x, i) => (
               <button
@@ -335,7 +335,7 @@ function Pricing() {
           </div>
           {t.kind === "price" && (
             <select
-              className="tm-select"
+              className="tm-select ml-auto"
               aria-label="Select quantity"
               value={n}
               onChange={(e) => setN(Number(e.target.value))}
