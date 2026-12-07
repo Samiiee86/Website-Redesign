@@ -370,15 +370,20 @@ export default function Header({ slim = false }: { slim?: boolean } = {}) {
 
   return (
     <>
-      {/* ad pages skip the announcement: it is a way off the page */}
-      {!slim && (
-        <div className="flex h-10 items-center justify-center gap-2.5 bg-[#121212] text-[12px] font-medium leading-none text-white">
-          <span>{announcement.text}</span>
-          <a href="#top" className="border-b border-white/45 pb-0.5 text-white">
-            {announcement.cta}
-          </a>
-        </div>
-      )}
+      {/* ad pages carry the rebrand line instead of the announcement,
+          with no link off the page */}
+      <div className="flex h-10 items-center justify-center gap-2.5 bg-[#121212] text-[12px] font-medium leading-none text-white">
+        {slim ? (
+          <span>LambdaTest is now TestMu AI.</span>
+        ) : (
+          <>
+            <span>{announcement.text}</span>
+            <a href="#top" className="border-b border-white/45 pb-0.5 text-white">
+              {announcement.cta}
+            </a>
+          </>
+        )}
+      </div>
 
       <div
         className={`sticky top-0 z-50 border-b bg-background transition-colors duration-200 ${stuck ? "border-border" : "border-transparent"}`}

@@ -1,14 +1,15 @@
 import { StrictMode, useEffect, useRef, useState } from "react";
 import { createRoot } from "react-dom/client";
 import { MotionConfig } from "motion/react";
-import { Bot, Check, ClipboardList, CloudCog, Monitor, Server, Sparkles, Zap } from "lucide-react";
+import { Check } from "lucide-react";
 import "../index.css";
-import { ArrowChip, Section } from "../lib/ui";
+import { Section } from "../lib/ui";
 import GuideLines from "../components/GuideLines";
 import Header from "../components/Header";
 import { CertMark } from "../components/CertMarks";
 import TrustedBy from "../sections/TrustedBy";
 import Stories from "../sections/Stories";
+import Flow from "../sections/Flow";
 import Faq from "../sections/Faq";
 import Enterprise from "../sections/Enterprise";
 import Footer from "../sections/Footer";
@@ -24,7 +25,7 @@ import { GartnerCta, Reviews, Switch, gartnerFaq, type Review } from "../alterna
    slim ad bar, split hero (claim, sign-up, Gartner and security badges on
    the left, the migration screen on the right, all in the first screen),
    logo wall, head to head, pricing (one tab per product), switch steps,
-   the unified testing cloud, the Gartner banner, customer stories, reviews, FAQ, closing call,
+   the home page's platform flow, the Gartner banner, customer stories, reviews, FAQ, closing call,
    footer.
 
    Left out from the live ad: the six AI feature cards (a product tour that
@@ -134,13 +135,14 @@ const duel: MatrixGroup[] = [
    The first four set a price against BrowserStack's; HyperExecute, KaneAI
    and On-premise show the product and its calls, as on the live ad. */
 
+type Qty = { label: string; rival: string; ours: string; saves: string };
+
 type PriceTab = {
   kind: "price";
   tab: string;
-  per: string;
-  rival: { plan: string; price: string };
-  ours: { plan: string; price: string };
-  saves: string;
+  rival: string;
+  ours: string;
+  qty: Qty[];
   note?: string;
 };
 
@@ -155,10 +157,47 @@ type ProductTab = {
 };
 
 const tabs: (PriceTab | ProductTab)[] = [
-  { kind: "price", tab: "Live", per: "1 user", rival: { plan: "Desktop and mobile", price: "$39" }, ours: { plan: "Desktop and mobile", price: "$15" }, saves: "$288" },
-  { kind: "price", tab: "Automate", per: "1 parallel test", rival: { plan: "Desktop and mobile", price: "$175" }, ours: { plan: "Desktop and mobile", price: "$139" }, saves: "$432" },
-  { kind: "price", tab: "App Live", per: "1 user", rival: { plan: "Mobile only", price: "$39" }, ours: { plan: "Desktop and mobile", price: "$25" }, saves: "$168", note: "Plus all the benefits of the TestMu AI Live plan" },
-  { kind: "price", tab: "App Automate", per: "1 parallel test", rival: { plan: "Mobile app testing", price: "$199" }, ours: { plan: "Web and mobile app testing", price: "$139" }, saves: "$720" },
+  {
+    kind: "price",
+    tab: "Live",
+    rival: "Desktop and mobile",
+    ours: "Desktop and mobile",
+    qty: [
+      { label: "1 user", rival: "$39", ours: "$15", saves: "$288" },
+      { label: "5 users", rival: "$150", ours: "$75", saves: "$900" },
+      { label: "10 users", rival: "$300", ours: "$150", saves: "$1,800" },
+    ],
+  },
+  {
+    kind: "price",
+    tab: "Automate",
+    rival: "Desktop and mobile",
+    ours: "Desktop and mobile",
+    qty: [{ label: "1 parallel test", rival: "$175", ours: "$139", saves: "$432" }],
+  },
+  {
+    kind: "price",
+    tab: "App Live",
+    rival: "Mobile only",
+    ours: "Desktop and mobile",
+    note: "Plus all the benefits of the TestMu AI Live plan",
+    qty: [
+      { label: "1 user", rival: "$39", ours: "$25", saves: "$168" },
+      { label: "5 users", rival: "$150", ours: "$100", saves: "$600" },
+      { label: "10 users", rival: "$300", ours: "$200", saves: "$1,200" },
+    ],
+  },
+  {
+    kind: "price",
+    tab: "App Automate",
+    rival: "Mobile app testing",
+    ours: "Web and mobile app testing",
+    qty: [
+      { label: "1 parallel test", rival: "$199", ours: "$139", saves: "$720" },
+      { label: "2 parallel tests", rival: "$399", ours: "$250", saves: "$1,788" },
+      { label: "5 parallel tests", rival: "$999", ours: "$625", saves: "$4,488" },
+    ],
+  },
   {
     kind: "product",
     tab: "HyperExecute",
@@ -198,21 +237,21 @@ const Dash = () => (
   </svg>
 );
 
-function PriceCells({ p }: { p: PriceTab }) {
+function PriceCells({ p, q }: { p: PriceTab; q: Qty }) {
   return (
     <div className="tm-grid tm-grid--2 tm-pcs">
       <div className="tm-cell tm-pc">
         <div className="tm-pc__top">
           <h3>BrowserStack</h3>
           <div className="tm-pc__price">
-            <span className="tm-pixel">{p.rival.price}</span>
+            <span className="tm-pixel">{q.rival}</span>
             <small>/month, billed annually</small>
           </div>
         </div>
         <ul className="tm-pc__list">
           <li className="tm-label">{p.tab}</li>
-          <li><Dash />{p.rival.plan}</li>
-          <li><Dash />{p.per}</li>
+          <li><Dash />{p.rival}</li>
+          <li><Dash />{q.label}</li>
         </ul>
       </div>
       <div className="tm-cell tm-pc tm-pc--popular">
@@ -220,7 +259,7 @@ function PriceCells({ p }: { p: PriceTab }) {
         <div className="tm-pc__top">
           <h3>TestMu AI</h3>
           <div className="tm-pc__price">
-            <span className="tm-pixel">{p.ours.price}</span>
+            <span className="tm-pixel">{q.ours}</span>
             <small>/month, billed annually</small>
           </div>
           <div className="tm-pc__cta">
@@ -237,8 +276,9 @@ function PriceCells({ p }: { p: PriceTab }) {
         </div>
         <ul className="tm-pc__list">
           <li className="tm-label">{p.tab}</li>
-          <li><Tick />{p.ours.plan}</li>
-          <li><Tick />Your annual savings {p.saves}</li>
+          <li><Tick />{p.ours}</li>
+          <li><Tick />{q.label}</li>
+          <li><Tick />Your annual savings {q.saves}</li>
           {p.note && <li><Tick />{p.note}</li>}
         </ul>
       </div>
@@ -272,100 +312,50 @@ function ProductCells({ p }: { p: ProductTab }) {
 
 function Pricing() {
   const [on, setOn] = useState(0);
+  const [n, setN] = useState(0);
   const t = tabs[on];
+  const q = t.kind === "price" ? t.qty[Math.min(n, t.qty.length - 1)] : null;
   return (
     <Section>
       <FoldHead lead="TestMu AI vs BrowserStack," title="save up to 40%" body="Monthly list prices, billed annually, as of November 2026.">
-        <div className="tm-seg mt-8 flex-wrap" role="group" aria-label="Product">
-          {tabs.map((x, i) => (
-            <button key={x.tab} aria-pressed={i === on} onClick={() => setOn(i)}>
-              {x.tab}
-            </button>
-          ))}
+        <div className="mt-8 flex flex-wrap items-center gap-3">
+          <div className="tm-seg flex-wrap" role="group" aria-label="Product">
+            {tabs.map((x, i) => (
+              <button
+                key={x.tab}
+                aria-pressed={i === on}
+                onClick={() => {
+                  setOn(i);
+                  setN(0);
+                }}
+              >
+                {x.tab}
+              </button>
+            ))}
+          </div>
+          {t.kind === "price" && (
+            <select
+              className="tm-select"
+              aria-label="Select quantity"
+              value={n}
+              onChange={(e) => setN(Number(e.target.value))}
+            >
+              {t.qty.map((x, i) => (
+                <option key={x.label} value={i}>
+                  {x.label}
+                </option>
+              ))}
+            </select>
+          )}
         </div>
       </FoldHead>
-      {t.kind === "price" ? (
+      {t.kind === "price" && q ? (
         <div className="-mx-8">
-          <PriceCells p={t} />
+          <PriceCells p={t} q={q} />
         </div>
       ) : (
-        <ProductCells p={t} />
+        t.kind === "product" && <ProductCells p={t} />
       )}
-    </Section>
-  );
-}
-
-/* ---------- the unified testing cloud: the ad's platform diagram ----------
-   Plan, author, execute, analyse as four joined cells, then where it runs
-   and what it plugs into as two. */
-
-const stages = [
-  { icon: ClipboardList, product: "Test Manager", stage: "Planning", items: ["AI native test case management", "1-click migration from other platforms", "Link Jira issues with Test Manager"] },
-  { icon: Bot, product: "KaneAI", stage: "Authoring", items: ["Natural language based test case generation", "Multi-language code export", "Intelligent test planner"] },
-  { icon: Zap, product: "HyperExecute", stage: "Execute", items: ["Real device", "Automation", "Visual testing", "API testing", "Performance testing", "Accessibility testing"] },
-  { icon: Sparkles, product: "Test Intelligence", stage: "Analysis", items: ["Error forecasting", "Test coverage analysis", "Root cause analysis"] },
-];
-
-const deploy = [
-  { icon: Monitor, name: "Shared cloud" },
-  { icon: CloudCog, name: "Private cloud" },
-  { icon: Server, name: "On-premise" },
-];
-
-const TOOLS = ["jira", "github", "gitlab", "slack", "microsoftteams", "jenkins", "azuredevops", "linear"];
-
-function UnifiedCloud() {
-  return (
-    <Section>
-      <FoldHead lead="Experience the power of" title="unified testing cloud">
-        <a href={START} className="btn btn-lg btn-primary btn-arrow btn-arrow-plain mt-8">
-          Get started for free
-          <ArrowChip />
-        </a>
-      </FoldHead>
-      <div className="tm-reveal">
-        <ol className="tm-join">
-          {stages.map(({ icon: Icon, product, stage, items }) => (
-            <li key={product} className="flex flex-col !p-8">
-              <Icon size={20} strokeWidth={1.5} aria-hidden />
-              <h3 className="mt-4 !text-[length:var(--tm-h5-size)] !font-medium !leading-[var(--tm-h5-line)] !tracking-[var(--tm-h5-tracking)]">{product}</h3>
-              <p className="mono mt-6 border-t border-border pt-6 text-b4 uppercase tracking-[0.14em] text-muted-foreground">{stage}</p>
-              <ul className="mt-4 flex flex-col gap-2">
-                {items.map((it) => (
-                  <li key={it} className="flex items-start gap-2 text-b3">
-                    <Check size={16} strokeWidth={1.5} aria-hidden className="mt-[2px] flex-none" />
-                    {it}
-                  </li>
-                ))}
-              </ul>
-            </li>
-          ))}
-        </ol>
-        <div className="tm-join !border-t-0">
-          <div className="flex flex-col gap-4 !p-8">
-            <p className="text-b2 font-medium">Flexible deployment models on</p>
-            <ul className="flex flex-wrap gap-x-6 gap-y-3">
-              {deploy.map(({ icon: Icon, name }) => (
-                <li key={name} className="flex items-center gap-2 text-b3 text-muted-foreground">
-                  <Icon size={20} strokeWidth={1.5} aria-hidden className="text-foreground" />
-                  {name}
-                </li>
-              ))}
-            </ul>
-          </div>
-          <div className="flex flex-col gap-4 !p-8">
-            <p className="text-b2 font-medium">120+ integrations</p>
-            <ul className="flex flex-wrap items-center gap-2">
-              {TOOLS.map((t) => (
-                <li key={t} className="flex h-10 w-10 items-center justify-center rounded-full border border-border bg-surface">
-                  <img src={`/img/integrations/color/${t}.svg`} alt={t} className="h-5 w-5 object-contain" loading="lazy" />
-                </li>
-              ))}
-              <li className="ml-2 text-b3 text-muted-foreground">and more</li>
-            </ul>
-          </div>
-        </div>
-      </div>
     </Section>
   );
 }
@@ -534,7 +524,7 @@ function Page() {
           title="transition"
           body="Switching from BrowserStack to TestMu AI is straightforward. Simply update the remote WebDriver URL, access key, and TestMu AI endpoint. Define your automation capabilities to run your existing test builds smoothly."
         />
-        <UnifiedCloud />
+        <Flow />
         <GartnerCta />
         <Stories />
         <Reviews
