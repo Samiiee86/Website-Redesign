@@ -449,11 +449,12 @@ export default function Header({ slim = false }: { slim?: boolean } = {}) {
               </a>
             )}
             {/* on phones the ad bar keeps only the main action, so it fits */}
-            <a href="#top" className={`btn btn-sm btn-secondary ${slim ? "max-sm:!hidden" : ""}`}>
-              {headerActions.sales}
+            {/* the ad bar uses the ad pages' one sign-up label and real links */}
+            <a href={slim ? "https://www.testmuai.com/demo/" : "#top"} className={`btn btn-sm btn-secondary ${slim ? "max-sm:!hidden" : ""}`}>
+              {slim ? "Book a demo" : headerActions.sales}
             </a>
-            <a href="#top" className="btn btn-sm btn-primary">
-              {headerActions.start}
+            <a href={slim ? "https://accounts.testmuai.com/register" : "#top"} className="btn btn-sm btn-primary">
+              {slim ? "Start free testing" : headerActions.start}
             </a>
           </div>
         </div>

@@ -21,7 +21,31 @@ const CERTS = [
 
 const SOCIALS = ["Facebook", "X", "LinkedIn", "YouTube", "GitHub", "Pinterest"];
 
-export default function Footer() {
+/* the ad pages' footer: one line, no ways off the page but the legal links */
+const SLIM_LINKS = [
+  { label: "Privacy", href: "https://www.testmuai.com/legal/privacy/" },
+  { label: "Terms", href: "https://www.testmuai.com/legal/terms-of-service/" },
+  { label: "Security", href: "https://www.testmuai.com/security/" },
+];
+
+export default function Footer({ slim = false }: { slim?: boolean } = {}) {
+  if (slim) {
+    return (
+      <footer className="relative z-[1] bg-foreground text-background">
+        <div className="mx-auto flex w-full max-w-[1240px] flex-col gap-4 px-9 py-8 text-b4 text-background/60 sm:flex-row sm:items-center sm:justify-between sm:px-16">
+          <img src="/testmu-logo-white.svg" alt="TestMu AI" className="h-5 w-auto self-start sm:self-auto" />
+          <div className="flex flex-wrap items-center gap-x-6 gap-y-2">
+            <p>© 2026 TestMu AI. All rights reserved</p>
+            {SLIM_LINKS.map((l) => (
+              <a key={l.label} href={l.href} className="hover:text-background">
+                {l.label}
+              </a>
+            ))}
+          </div>
+        </div>
+      </footer>
+    );
+  }
   return (
     <footer className="relative z-[1] overflow-hidden bg-foreground pt-16 text-background">
       <div className="relative mx-auto w-full max-w-[1240px] px-9 sm:px-16">

@@ -54,9 +54,9 @@ function SplitHero() {
       <div className="tm-frame tm-hero__inner">
         <div className="tm-hero__grid">
           <div>
-            <h1 className="[text-wrap:balance]">The best alternative to BrowserStack</h1>
+            <h1 className="[text-wrap:balance]">Switch from BrowserStack and save up to 40%</h1>
             <p className="tm-hero__promise">
-              Blazing-fast, scalable, and secure test orchestration and execution, built for reliability and priced right.
+              Run your existing tests on TestMu AI. Change your hub URL and access key, nothing else.
             </p>
             <div className="tm-actions tm-hero__actions">
               <a className="tm-btn tm-btn--primary tm-btn--arrow" href={START}>
@@ -267,7 +267,7 @@ function PriceCells({ p, q }: { p: PriceTab; q: Qty }) {
           </div>
           <div className="tm-pc__cta">
             <a className="tm-btn tm-btn--primary tm-btn--arrow" href={START}>
-              Start testing now
+              Start free testing
               <span className="tm-chip" aria-hidden="true">
                 <span>
                   <Arrow />
@@ -513,7 +513,7 @@ function Page() {
           lead="Modernize your test stack."
           title="Run tests faster, smarter"
           body="BrowserStack is stuck with rigid, monolithic architectures that lead to unreliable test runs, sluggish performance, and higher costs, ultimately impacting the customer experience."
-          cta="Start testing for free"
+          cta="Start free testing"
           rival={{ name: "BrowserStack" }}
           groups={duel}
         />
@@ -521,6 +521,7 @@ function Page() {
         <Switch
           lead="Make a seamless"
           title="transition"
+          cta="Start free testing"
           body="Switching from BrowserStack to TestMu AI is straightforward. Simply update the remote WebDriver URL, access key, and TestMu AI endpoint. Define your automation capabilities to run your existing test builds smoothly."
         />
         <GartnerCta cta={{ label: "Start free testing", href: START }} />
@@ -543,7 +544,7 @@ function Page() {
           secondary="Book a demo"
           secondaryHref="https://www.testmuai.com/demo/"
         />
-        <Footer />
+        <Footer slim />
       </main>
     </div>
   );

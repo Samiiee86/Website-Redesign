@@ -492,8 +492,11 @@ export function Switch({
   own,
   lead = "Switch over",
   title = "in three steps",
+  cta = "Get started free",
 }: {
   body: string;
+  /* the ad pages use their one sign-up label */
+  cta?: string;
   own?: Step[];
   /* the ad pages keep their own heading ("Make a seamless transition") */
   lead?: string;
@@ -510,7 +513,7 @@ export function Switch({
           href="https://accounts.testmuai.com/register"
           className="btn btn-lg btn-primary btn-arrow btn-arrow-plain mt-8"
         >
-          Get started free
+          {cta}
           <ArrowChip />
         </a>
       </FoldHead>
