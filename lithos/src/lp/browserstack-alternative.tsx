@@ -536,8 +536,12 @@ function Page() {
         />
         <Faq items={faq} />
         <Enterprise
-          title="TestMu AI for enterprise"
-          body="Get access to solutions built on enterprise-grade security, privacy, & compliance."
+          title="Switch from BrowserStack today"
+          body="Keep your existing tests and save up to 40%. Update your hub URL and access key, and your suite runs on TestMu AI."
+          primary="Start free testing"
+          primaryHref={START}
+          secondary="Book a demo"
+          secondaryHref="https://www.testmuai.com/demo/"
         />
         <Footer />
       </main>

@@ -8,13 +8,20 @@ export default function Enterprise({
   body = enterprise.body,
   primary = enterprise.primary,
   secondary = enterprise.secondary,
+  primaryHref,
+  secondaryHref,
 }: {
   title?: string;
   body?: string;
   /* a page's own button words; the home page keeps the defaults */
   primary?: string;
   secondary?: string;
+  /* given: the button is a link (ad pages send people to sign-up) */
+  primaryHref?: string;
+  secondaryHref?: string;
 } = {}) {
+  const P = primaryHref ? "a" : "button";
+  const S = secondaryHref ? "a" : "button";
   return (
     <section className="relative z-[1] w-full overflow-hidden border-t border-border">
       <Reveal>
@@ -25,19 +32,21 @@ export default function Enterprise({
           </p>
 
           <div className="mt-9 flex flex-col items-stretch gap-3 sm:flex-row sm:items-center">
-            <button
+            <P
+              href={primaryHref}
               data-cursor="Talk to sales"
               className="btn btn-lg btn-primary btn-arrow btn-arrow-plain"
             >
               {primary}
               <ArrowChip />
-            </button>
-            <button
+            </P>
+            <S
+              href={secondaryHref}
               data-cursor="Book a slot"
               className="btn btn-lg btn-secondary"
             >
               {secondary}
-            </button>
+            </S>
           </div>
 
         </div>
