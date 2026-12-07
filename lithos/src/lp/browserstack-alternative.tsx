@@ -526,7 +526,14 @@ function Page() {
         />
         <GartnerCta cta={{ label: "Start free testing", href: START }} />
         <Flow />
-        <Stories />
+        <Stories
+          head={{
+            lead: "Teams that switched to",
+            title: "TestMu AI never looked back",
+            body: "Want results like Dashlane, Lereta & Dunelm?",
+            cta: { label: "Start free testing", href: START },
+          }}
+        />
         <Reviews
           reviews={{
             lead: "Why teams choose TestMu AI",

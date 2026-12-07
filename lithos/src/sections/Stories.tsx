@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "motion/react";
 import { ArrowUpRight, Play, Quote, X } from "lucide-react";
 import { customerStrip, storiesGrid } from "../lib/content";
-import { Reveal, Section } from "../lib/ui";
+import { ArrowChip, Reveal, Section } from "../lib/ui";
 
 const CUSTOMER_VIDEO = "/video/customer.mp4";
 /* caption-free b-roll from the same film, for the silent card loop */
@@ -77,7 +77,10 @@ export type StoriesContent = {
   quotes?: { quote: string; name: string; role: string; img: string; round?: boolean }[];
 };
 
-export default function Stories({ content }: { content?: StoriesContent } = {}) {
+/* head: a page's own heading, line and call (the ad pages send people to sign-up) */
+type StoriesHead = { lead: string; title: string; body?: string; cta?: { label: string; href: string } };
+
+export default function Stories({ content, head }: { content?: StoriesContent; head?: StoriesHead } = {}) {
   const hero = content?.hero ?? { ...storiesGrid.hero, brandAlt: "Dashlane", image: undefined, href: undefined };
   const wide = content?.wide ?? { ...storiesGrid.wide, brandAlt: "Best Egg" };
   const cells = content?.cells ?? storiesGrid.cells;
@@ -90,17 +93,24 @@ export default function Stories({ content }: { content?: StoriesContent } = {}) 
         <div className="grid gap-6 lg:grid-cols-[1.4fr_0.9fr] lg:items-center lg:gap-14">
           <h2>
             <span className="block text-muted-foreground">
-              {storiesGrid.lead}
+              {head?.lead ?? storiesGrid.lead}
             </span>
-            <span className="block">TestMu AI (formerly LambdaTest)</span>
+            <span className="block">{head?.title ?? "TestMu AI (formerly LambdaTest)"}</span>
           </h2>
           <p className="max-w-[430px] text-b1 leading-relaxed text-muted-foreground">
-            {content?.body ?? storiesGrid.body}
+            {head?.body ?? content?.body ?? storiesGrid.body}
           </p>
         </div>
-        <button className="btn btn-lg btn-secondary mt-8">
-          {storiesGrid.cta}
-        </button>
+        {head?.cta ? (
+          <a href={head.cta.href} className="btn btn-lg btn-primary btn-arrow btn-arrow-plain mt-8">
+            {head.cta.label}
+            <ArrowChip />
+          </a>
+        ) : (
+          <button className="btn btn-lg btn-secondary mt-8">
+            {storiesGrid.cta}
+          </button>
+        )}
       </Reveal>
 
       <Reveal delay={0.08}>
