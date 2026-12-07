@@ -332,7 +332,7 @@ function Page() {
           head={{
             lead: "Teams that switched to",
             title: "TestMu AI never looked back",
-            body: "Want results like Dashlane, Boomi, Transavia & Best Egg?",
+            body: "Dashlane cut test execution time in half, Boomi tripled its test coverage, and Best Egg runs tests 4X faster. Your team can start free today.",
             cta: { label: "Start free testing", href: START },
           }}
         />
