@@ -96,7 +96,7 @@ function SplitHero() {
           </div>
 
           <div className="tm-hero__stage">
-            <img className="tm-scene" src="/img/hero-sea.jpg" alt="" />
+            <img className="tm-scene" src="/kit/hero/kobiton-alternative/hero-bg.jpg" alt="" />
             {/* the picture is see-through: it sits on the scene itself */}
             <div className="tm-hero__screen !overflow-visible !bg-transparent">
               <img
