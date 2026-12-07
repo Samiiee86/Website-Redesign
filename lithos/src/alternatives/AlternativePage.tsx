@@ -67,7 +67,7 @@ export type AltPage = {
     notes: { text: string; link: string; href: string }[];
   };
   /* lead defaults to "What reviewers say about" */
-  reviews: { lead?: string; title: string; body: string; items: Review[] };
+  reviews: { lead?: string; title: string; body?: string; items: Review[] };
   faq: { q: string; a: ReactNode }[];
   enterprise: { title: string; body: string };
 };
