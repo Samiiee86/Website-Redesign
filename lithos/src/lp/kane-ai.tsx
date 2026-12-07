@@ -12,9 +12,9 @@ import Stories from "../sections/Stories";
 import Enterprise from "../sections/Enterprise";
 import Footer from "../sections/Footer";
 import { FoldHead } from "../pieces/compare/parts";
-import { Fit, ROW, Scene, TAB } from "../pieces/Screens";
+import { Fit, Scene } from "../pieces/Screens";
 import Faq from "../sections/Faq";
-import { ApiScreen, AuthorScreen, CasesScreen, ConditionScreen, CopilotScreen, HealScreen, JiraScreen, RunScreen, VersionScreen } from "./KaneAdScreens";
+import { SHOT, WIDE, ApiScreen, AuthorScreen, CasesScreen, ConditionScreen, CopilotScreen, HealScreen, JiraScreen, RunScreen, VersionScreen } from "./KaneAdScreens";
 import { GartnerCta, Reviews, type Review } from "../alternatives/AlternativePage";
 
 /* Ad page: testmuai.com/lp/kane-ai, in the home page's style, built for
@@ -126,7 +126,7 @@ const rows = [
       "Multi-language code export",
     ],
     view: (
-      <Scene scene={`${ATP}/scene-author.jpg`} {...ROW}>
+      <Scene scene={`${ATP}/scene-author.jpg`} {...SHOT}>
         <CopilotScreen />
       </Scene>
     ),
@@ -138,7 +138,7 @@ const rows = [
     body: "Easily author tests through natural language processing (NLP) in all major frameworks and languages, with the flexibility to export code in your preferred language. Unlock seamless automation and boost efficiency without writing code.",
     checks: [],
     view: (
-      <Scene scene={`${ATP}/scene-pw.jpg`} {...ROW}>
+      <Scene scene={`${ATP}/scene-pw.jpg`} {...SHOT}>
         <AuthorScreen />
       </Scene>
     ),
@@ -150,7 +150,7 @@ const rows = [
     body: "Oversee automated and manual testing with an AI-native test case manager that streamlines workflows, reduces errors, centralizes execution, and simplifies test plan creation.",
     checks: ["Smart version control for every change", "Automated bug discovery during execution", "Milestone-driven tracking for releases"],
     view: (
-      <Scene scene={`${ATP}/scene-rep.jpg`} {...ROW}>
+      <Scene scene={`${ATP}/scene-rep.jpg`} {...SHOT}>
         <CasesScreen />
       </Scene>
     ),
@@ -162,7 +162,6 @@ function FeatureRows() {
     <Section>
       <div className="-mx-8">
         {rows.map((r, i) => {
-          const Icon = r.icon;
           const flip = i % 2 === 1;
           return (
             <div
@@ -172,11 +171,7 @@ function FeatureRows() {
               }`}
             >
               <Reveal className={`flex flex-col justify-center ${flip ? "lg:order-2" : ""}`}>
-                <p className="mono flex items-center gap-2.5 text-b4 uppercase tracking-[0.18em] text-muted-foreground">
-                  <Icon size={16} strokeWidth={1.5} className="text-foreground" aria-hidden />
-                  {r.label}
-                </p>
-                <h3 className="mt-5 [text-wrap:balance]">{r.title}</h3>
+                <h3 className="[text-wrap:balance]">{r.title}</h3>
                 <p className="mt-4 max-w-[480px] text-b1 text-muted-foreground">{r.body}</p>
                 {r.checks.length > 0 && (
                 <ul className="mt-6 flex flex-col gap-3">
@@ -247,7 +242,7 @@ function Capabilities() {
                 <img className="tm-fit" src={`${ATP}/scene-${t.scene}.jpg`} alt="" decoding="async" />
                 <div className="absolute inset-0 flex items-center justify-center p-8 lg:p-10">
                   <div className="w-full border border-border bg-surface [box-shadow:var(--tm-shadow-floating-md)]">
-                    <Fit {...TAB}>{t.screen}</Fit>
+                    <Fit {...WIDE}>{t.screen}</Fit>
                   </div>
                 </div>
               </div>

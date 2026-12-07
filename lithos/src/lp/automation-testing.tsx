@@ -213,7 +213,6 @@ function FeatureRows() {
     <Section>
       <div className="-mx-8">
         {rows.map((r, i) => {
-          const Icon = r.icon;
           const flip = i % 2 === 1;
           return (
             <div
@@ -223,11 +222,7 @@ function FeatureRows() {
               }`}
             >
               <Reveal className={`flex flex-col justify-center ${flip ? "lg:order-2" : ""}`}>
-                <p className="mono flex items-center gap-2.5 text-b4 uppercase tracking-[0.18em] text-muted-foreground">
-                  <Icon size={16} strokeWidth={1.5} className="text-foreground" aria-hidden />
-                  {r.label}
-                </p>
-                <h3 className="mt-5 [text-wrap:balance]">{r.title}</h3>
+                <h3 className="[text-wrap:balance]">{r.title}</h3>
                 <p className="mt-4 max-w-[480px] text-b1 text-muted-foreground">{r.body}</p>
                 <ul className="mt-6 flex flex-col gap-3">
                   {r.checks.map((c) => (
