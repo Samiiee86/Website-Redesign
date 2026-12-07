@@ -291,7 +291,7 @@ function PriceCells({ p, q }: { p: PriceTab; q: Qty }) {
 
 function ProductCells({ p }: { p: ProductTab }) {
   return (
-    <div className="tm-join tm-pcs">
+    <div className="tm-join tm-pcs !mx-0">
       <div className="flex flex-col gap-2 !p-8">
         <span className="tag self-start rounded-sm bg-[var(--tm-bg-fill)] px-2 py-0.5 text-b4 font-medium">{p.tab}</span>
         <h3 className="mt-2 !text-[length:var(--tm-h4-size)] !font-medium !leading-[var(--tm-h4-line)] !tracking-[var(--tm-h4-tracking)] [text-wrap:balance]">{p.title}</h3>
@@ -352,13 +352,9 @@ function Pricing() {
           )}
         </div>
       </FoldHead>
-      {t.kind === "price" && q ? (
-        <div className="-mx-8">
-          <PriceCells p={t} q={q} />
-        </div>
-      ) : (
-        t.kind === "product" && <ProductCells p={t} />
-      )}
+      <div className="-mx-8">
+        {t.kind === "price" && q ? <PriceCells p={t} q={q} /> : t.kind === "product" && <ProductCells p={t} />}
+      </div>
     </Section>
   );
 }
