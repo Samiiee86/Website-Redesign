@@ -523,8 +523,8 @@ function Page() {
           title="transition"
           body="Switching from BrowserStack to TestMu AI is straightforward. Simply update the remote WebDriver URL, access key, and TestMu AI endpoint. Define your automation capabilities to run your existing test builds smoothly."
         />
+        <GartnerCta cta={{ label: "Start free testing", href: START }} />
         <Flow />
-        <GartnerCta />
         <Stories />
         <Reviews
           reviews={{

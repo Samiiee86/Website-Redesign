@@ -324,7 +324,8 @@ function GartnerQuadrant() {
   );
 }
 
-export function GartnerCta() {
+/* cta: swap the report button for the page's own action (ad pages) */
+export function GartnerCta({ cta }: { cta?: { label: string; href: string } } = {}) {
   /* no top or bottom padding: the banner meets the section lines */
   return (
     <Section className="!py-0">
@@ -348,14 +349,20 @@ export function GartnerCta() {
             <p className={`${MQ_SUB} font-[family-name:var(--tm-font-pixel)] leading-10 [text-wrap:balance]`}>
               in the Gartner® Magic Quadrant™
             </p>
-            <a
-              className="tm-btn tm-btn--secondary mt-10 self-start"
-              href="https://www.testmuai.com/gartner-magic-quadrant-agentic-software-quality-assurance-platforms/"
-            >
-              Get the report
-              {/* Lucide, at the text's size; stroke 2 matches the 500 text weight */}
-              <SquareArrowOutUpRight size={16} strokeWidth={2} aria-hidden />
-            </a>
+            {cta ? (
+              <a className="tm-btn tm-btn--secondary mt-10 self-start" href={cta.href}>
+                {cta.label}
+              </a>
+            ) : (
+              <a
+                className="tm-btn tm-btn--secondary mt-10 self-start"
+                href="https://www.testmuai.com/gartner-magic-quadrant-agentic-software-quality-assurance-platforms/"
+              >
+                Get the report
+                {/* Lucide, at the text's size; stroke 2 matches the 500 text weight */}
+                <SquareArrowOutUpRight size={16} strokeWidth={2} aria-hidden />
+              </a>
+            )}
           </div>
 
           {/* the quadrant, drawn in the banner's own style (rings and line
