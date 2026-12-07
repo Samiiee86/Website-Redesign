@@ -20,14 +20,14 @@ import { GartnerCta, Reviews, Switch, type Review } from "../alternatives/Altern
    The ad's own words, in sentence case and without "!", in the live
    page's order:
 
-   told as an ad visitor reads it (what it is, proof, how easy it is to
-   start, then what you get): slim ad bar, split hero (claim, sign-up, the
-   free plan, Gartner and security badges; the product demo on its painted
-   scene), logo wall, customer stories (proof of the 70% right away), three
-   steps to start, frameworks (feature pointers, 4 x 2), the two feature
-   blocks (the home page's product rows, with the live page's checks), key
-   features (feature pointers, 3 x 2), the Gartner banner, reviews,
-   closing call, slim footer.
+   told as an ad visitor reads it (understand the product first, then the
+   proof): slim ad bar, split hero (claim, sign-up, the free plan, Gartner
+   and security badges; the product demo on its painted scene), logo wall,
+   three steps to start, frameworks (feature pointers, 4 x 2), the two
+   feature blocks (the home page's product rows, with the live page's
+   checks), customer stories in the middle, key features (feature
+   pointers, 3 x 2), the Gartner banner, reviews, closing call, slim
+   footer.
 
    Two live key-feature texts described other features (geolocation
    described bug logging, 24x7 support described reports); they are
@@ -331,14 +331,6 @@ function Page() {
       <main className="relative [&_.sticky]:!top-16">
         <GuideLines />
         <TrustedBy />
-        <Stories
-          head={{
-            lead: "Teams that switched to",
-            title: "TestMu AI never looked back",
-            body: "Dashlane cut test execution time in half, Boomi tripled its test coverage, and Best Egg runs tests 4X faster. Your team can start free today.",
-            cta: { label: "Start free testing", href: START },
-          }}
-        />
         <Switch
           lead="Start automating"
           title="in three steps"
@@ -347,6 +339,14 @@ function Page() {
         />
         <Frameworks />
         <FeatureRows />
+        <Stories
+          head={{
+            lead: "Teams that switched to",
+            title: "TestMu AI never looked back",
+            body: "Dashlane cut test execution time in half, Boomi tripled its test coverage, and Best Egg runs tests 4X faster. Your team can start free today.",
+            cta: { label: "Start free testing", href: START },
+          }}
+        />
         <KeyFeatures />
         <GartnerCta cta={{ label: "Start free testing", href: START }} />
         <Reviews
