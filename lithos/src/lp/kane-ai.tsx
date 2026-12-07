@@ -319,7 +319,7 @@ const faq = [
   },
 ];
 
-/* ---------- reviews: the live page's three ---------- */
+/* ---------- reviews: the live page's three plus the ad pages' set, seven in all ---------- */
 
 const reviews: Review[] = [
   {
@@ -331,11 +331,11 @@ const reviews: Review[] = [
     on: "x",
   },
   {
-    name: "Stephan Smuts",
-    by: "@spsmuts",
-    quote: "Anyone who needs to test their code on different platforms try TestMu AI. Great service from this company.",
-    img: `${IMG}/spsmuts-tweet-review.png`,
-    url: "https://twitter.com/spsmuts",
+    name: "Michelle Walstra",
+    by: "@michellesjames",
+    quote: "Within 5 minutes of using @testmuai, I can already tell this product is going to add immense value.",
+    img: `${IMG}/michellesjames.png`,
+    url: "https://twitter.com/michellesjames",
     on: "x",
   },
   {
@@ -344,6 +344,38 @@ const reviews: Review[] = [
     quote: "See how TestMu AI is #Futureready to enable blazing-fast test orchestration seamlessly integrated with organizations' existing CI/CD platforms, using #Microsoft Azure.",
     img: `${IMG}/MicrosoftIndia-tweet-review.png`,
     url: "https://twitter.com/MicrosoftIndia",
+    on: "x",
+  },
+  {
+    name: "Stephan Smuts",
+    by: "@spsmuts",
+    quote: "Anyone who needs to test their code on different platforms try TestMu AI. Great service from this company.",
+    img: `${IMG}/spsmuts-tweet-review.png`,
+    url: "https://twitter.com/spsmuts",
+    on: "x",
+  },
+  {
+    name: "Ben Pritchard",
+    by: "@yesiamben",
+    quote: "Super top notch customer support from @testmuai- just throwing it out there if you're looking for a decent browser testing platform, they get my full double thumbs up. 👍👍",
+    img: `${IMG}/ben.png`,
+    url: "https://twitter.com/yesiamben",
+    on: "x",
+  },
+  {
+    name: "Matthew Bryson",
+    by: "@mbrysonuk",
+    quote: "Second day using @testmuai and it's already proven itself a lot faster than Cross Browser Testing and BrowserStack, at half the price!",
+    img: `${IMG}/matthew-bryson-review.jpg`,
+    url: "https://twitter.com/mbrysonuk/status/1238148964693803009",
+    on: "x",
+  },
+  {
+    name: "Hiroyuki Maruno",
+    by: "@hirokyMaruno",
+    quote: "For cross browser testing, BrowserStack seems to be the default, but it's too heavy, difficult to use, and expensive. So I'm trying out other testing tools. So far, TestMu AI seems to be the best.",
+    img: `${IMG}/peroyuki_-review.png`,
+    url: "https://twitter.com/peroyuki_/status/1269886996693962752",
     on: "x",
   },
 ];
