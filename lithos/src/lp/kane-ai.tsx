@@ -1,7 +1,7 @@
-import { StrictMode, useEffect, useRef, type ReactNode } from "react";
+import { StrictMode, useEffect, useRef } from "react";
 import { createRoot } from "react-dom/client";
 import { MotionConfig } from "motion/react";
-import { Bot, Check, FileStack, GitBranch, ListTree, MousePointerClick, PenLine, Ticket, Webhook, Wrench } from "lucide-react";
+import { Bot, Check, FileStack, PenLine } from "lucide-react";
 import "../index.css";
 import { ArrowChip, Reveal, Section } from "../lib/ui";
 import GuideLines from "../components/GuideLines";
@@ -12,7 +12,9 @@ import Stories from "../sections/Stories";
 import Enterprise from "../sections/Enterprise";
 import Footer from "../sections/Footer";
 import { FoldHead } from "../pieces/compare/parts";
-import { AuthoringScreen, ROW, Scene } from "../pieces/Screens";
+import { Fit, ROW, Scene, TAB } from "../pieces/Screens";
+import Faq from "../sections/Faq";
+import { ApiScreen, AuthorScreen, CasesScreen, ConditionScreen, CopilotScreen, HealScreen, JiraScreen, RunScreen, VersionScreen } from "./KaneAdScreens";
 import { GartnerCta, Reviews, type Review } from "../alternatives/AlternativePage";
 
 /* Ad page: testmuai.com/lp/kane-ai, in the home page's style, built for
@@ -35,7 +37,6 @@ const TRY_KANE = "https://www.testmuai.com/register/?redirectTo=https://kaneai.l
 const DEMO = "https://www.testmuai.com/demo/";
 const IMG = "https://assets.testmuai.com/resources/images";
 const ATP = "/kit/atp";
-const OWN = "/lp/kane-ai";
 
 /* ---------- hero: the kit's split hero ---------- */
 
@@ -112,14 +113,6 @@ function SplitHero() {
 
 /* ---------- the three product blocks: the home page's product rows ---------- */
 
-/* a product picture on its painted scene, the same frame as the drawn screens */
-const RowShot = ({ scene, children }: { scene: string; children: ReactNode }) => (
-  <div className="relative grid h-[380px] place-items-center overflow-hidden border border-border bg-[var(--tm-bg-fill)] px-6 md:h-[540px] md:px-12">
-    <img src={`${ATP}/scene-${scene}.jpg`} alt="" loading="lazy" decoding="async" className="absolute inset-0 h-full w-full object-cover" />
-    <div className="relative w-full overflow-hidden border border-border bg-surface [box-shadow:var(--tm-shadow-floating-md)]">{children}</div>
-  </div>
-);
-
 const rows = [
   {
     label: "KaneAI co-pilot",
@@ -133,9 +126,9 @@ const rows = [
       "Multi-language code export",
     ],
     view: (
-      <RowShot scene="author">
-        <img src={`${OWN}/test-authoring-agent.png`} alt="KaneAI asks what your objective is today, with a box for a feature description, Jira links or files" loading="lazy" className="block w-full" />
-      </RowShot>
+      <Scene scene={`${ATP}/scene-author.jpg`} {...ROW}>
+        <CopilotScreen />
+      </Scene>
     ),
   },
   {
@@ -146,7 +139,7 @@ const rows = [
     checks: [],
     view: (
       <Scene scene={`${ATP}/scene-pw.jpg`} {...ROW}>
-        <AuthoringScreen />
+        <AuthorScreen />
       </Scene>
     ),
   },
@@ -157,9 +150,9 @@ const rows = [
     body: "Oversee automated and manual testing with an AI-native test case manager that streamlines workflows, reduces errors, centralizes execution, and simplifies test plan creation.",
     checks: ["Smart version control for every change", "Automated bug discovery during execution", "Milestone-driven tracking for releases"],
     view: (
-      <RowShot scene="rep">
-        <img src={`${OWN}/unified-test-case-management.png`} alt="KaneAI test cases generated from a prompt, with their steps and a create and automate button" loading="lazy" className="block w-full" />
-      </RowShot>
+      <Scene scene={`${ATP}/scene-rep.jpg`} {...ROW}>
+        <CasesScreen />
+      </Scene>
     ),
   },
 ];
@@ -212,15 +205,17 @@ function FeatureRows() {
 }
 
 
-/* ---------- capabilities: the kit's feature pointers, 3 x 2 ---------- */
+/* ---------- capabilities: the kit's tour, six tabs, as on the live page ---------- */
 
-const features = [
-  { icon: ListTree, name: "Sophisticated testing", body: "Express complex conditions and assertions in natural language." },
-  { icon: Webhook, name: "API testing", body: "Add API calls and their checks to the same test as your UI steps, in plain words." },
-  { icon: Ticket, name: "Jira integration", body: "Tag KaneAI in a Jira ticket to plan, build and run tests straight from it." },
-  { icon: MousePointerClick, name: "Single click test execution", body: "Schedule and run your tests across browsers and devices with one click." },
-  { icon: GitBranch, name: "Smart versioning", body: "Keep every change to a test and go back to any earlier version." },
-  { icon: Wrench, name: "Auto healing", body: "Fix broken locators at runtime, so tests keep passing when the UI changes." },
+const TAB_BAR = "tm-tour__tabs [&>button]:!py-3 [&>button]:!text-b2 [&>button]:whitespace-nowrap";
+
+const tabs = [
+  { tab: "Sophisticated testing", body: "Express complex conditions and assertions in natural language.", scene: "cbt", screen: <ConditionScreen /> },
+  { tab: "API testing", body: "Add API calls and their checks to the same test as your UI steps, in plain words.", scene: "pipe", screen: <ApiScreen /> },
+  { tab: "Jira integration", body: "Tag KaneAI in a Jira ticket to plan, build and run tests straight from it.", scene: "gov", screen: <JiraScreen /> },
+  { tab: "Single click test execution", body: "Schedule and run your tests across browsers and devices with one click.", scene: "he", screen: <RunScreen /> },
+  { tab: "Smart versioning", body: "Keep every change to a test and go back to any earlier version.", scene: "vt", screen: <VersionScreen /> },
+  { tab: "Auto healing", body: "Fix broken locators at runtime, so tests keep passing when the UI changes.", scene: "rdc", screen: <HealScreen /> },
 ];
 
 function Capabilities() {
@@ -232,22 +227,102 @@ function Capabilities() {
           <ArrowChip />
         </a>
       </FoldHead>
-      <div className="tm-reveal -mx-8">
-        <div className="tm-grid tm-grid--3">
-          {features.map(({ icon: Icon, name, body }) => (
-            <div key={name} className="tm-cell tm-pt">
-              <span className="tm-pt__ico">
-                <Icon aria-hidden />
-              </span>
-              <h3>{name}</h3>
-              <p>{body}</p>
-            </div>
+      <div className="tm-reveal -mx-8" data-tm-step-root data-autoplay>
+        <div className={`${TAB_BAR} lg:[grid-auto-columns:auto] lg:[&>button]:!px-3`} role="tablist">
+          {tabs.map((t) => (
+            <button key={t.tab} role="tab" data-step>
+              {t.tab}
+              <span className="tm-progress" aria-hidden="true" />
+            </button>
           ))}
         </div>
+        {tabs.map((t, i) => (
+          <div key={t.tab} className="tm-tour__panel" role="tabpanel" data-step-panel={i} data-hide hidden={i > 0}>
+            <div className="tm-tour__main">
+              <div className="tm-tour__copy">
+                <h3>{t.tab}</h3>
+                <p>{t.body}</p>
+              </div>
+              <div className="tm-tour__media">
+                <img className="tm-fit" src={`${ATP}/scene-${t.scene}.jpg`} alt="" decoding="async" />
+                <div className="absolute inset-0 flex items-center justify-center p-8 lg:p-10">
+                  <div className="w-full border border-border bg-surface [box-shadow:var(--tm-shadow-floating-md)]">
+                    <Fit {...TAB}>{t.screen}</Fit>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        ))}
       </div>
     </Section>
   );
 }
+
+/* ---------- how it works: the kit's steps, the live KaneAI workflow ---------- */
+
+const flow = [
+  { title: "Plan and author", body: "Turn a ticket, a PRD or a prompt into test scenarios, then author the steps in plain English." },
+  { title: "Run and heal", body: "Run on real browsers and devices with HyperExecute, while auto healing fixes broken locators." },
+  { title: "Analyze and manage", body: "Trace every failure to its root cause and keep every test, run and version in one place." },
+];
+
+function Workflow() {
+  return (
+    <Section>
+      <FoldHead
+        lead="From scenario"
+        title="to root cause"
+        body="KaneAI closes the whole testing loop: one agent from the first ticket to the last failed step."
+      >
+        <a href={START} className="btn btn-lg btn-primary btn-arrow btn-arrow-plain mt-8">
+          Start free testing
+          <ArrowChip />
+        </a>
+      </FoldHead>
+      <div className="tm-reveal -mx-8">
+        <ol className="tm-grid tm-grid--3 tm-steps2">
+          {flow.map((w, i) => (
+            <li key={w.title} className="tm-cell tm-step">
+              <span className="tm-step__n">{i + 1}</span>
+              <h3 className="!mt-4 !text-[length:var(--tm-h5-size)] !leading-[var(--tm-h5-line)] !tracking-[var(--tm-h5-tracking)]">{w.title}</h3>
+              <p className="!mt-1 !text-b2">{w.body}</p>
+            </li>
+          ))}
+        </ol>
+      </div>
+    </Section>
+  );
+}
+
+/* ---------- FAQ: the KaneAI page's answers to an ad visitor's questions ---------- */
+
+const faq = [
+  {
+    q: "What is KaneAI?",
+    a: "KaneAI is a GenAI-native end-to-end testing agent from TestMu AI. Teams use it to create, run and maintain tests for their web and mobile apps in natural language instead of hand-coding them.",
+  },
+  {
+    q: "How do I get started with KaneAI?",
+    a: "Getting started takes only a few minutes. Sign in to your TestMu AI account, create your first KaneAI web or app test, and author steps in natural language. KaneAI converts them into executable test cases automatically.",
+  },
+  {
+    q: "Is KaneAI fully autonomous?",
+    a: "KaneAI plans, authors, runs and heals tests on its own, but you review and approve every test plan before it runs. You can pause a run, correct a step and hand control back to the agent. Your input always takes priority.",
+  },
+  {
+    q: "Which frameworks can KaneAI export to?",
+    a: "KaneAI exports generated tests to Selenium, Playwright and Appium in multiple languages, so your team keeps its existing code with no lock-in.",
+  },
+  {
+    q: "Can I write my instructions in any language?",
+    a: "Yes. If you write your instructions in Spanish, for example, KaneAI translates them to understand the context and then performs the actions.",
+  },
+  {
+    q: "What plans are available?",
+    a: "KaneAI is licensed per agent on credit plans. Starter is $17 per agent per month billed annually, Pro is $89 and Max is $179, each with more credits and authoring options. Enterprise pricing is custom.",
+  },
+];
 
 /* ---------- reviews: the live page's three ---------- */
 
@@ -294,6 +369,7 @@ function Page() {
       <main className="relative [&_.sticky]:!top-16">
         <GuideLines />
         <TrustedBy />
+        <Workflow />
         <FeatureRows />
         <Capabilities />
         <Stories
@@ -312,6 +388,7 @@ function Page() {
             items: reviews,
           }}
         />
+        <Faq items={faq} />
         <Enterprise
           title="Built for enterprise"
           body="KaneAI is enterprise-ready from day one. With SSO, RBAC, audit logs, and compliance controls, it meets the toughest organizational standards. Manage teams with confidence, integrate with the tools you already use, and rely on SLA-backed performance and enterprise-grade security."
