@@ -390,8 +390,8 @@ function Page() {
         />
         <Faq items={faq} />
         <Enterprise
-          title="Built for enterprise"
-          body="KaneAI is enterprise-ready from day one. With SSO, RBAC, audit logs, and compliance controls, it meets the toughest organizational standards. Manage teams with confidence, integrate with the tools you already use, and rely on SLA-backed performance and enterprise-grade security."
+          title="Let KaneAI test your next release"
+          body="Describe what to test in plain English, and KaneAI plans, writes and runs it on real browsers and devices. Ready for enterprise with SSO, RBAC, audit logs and SLA-backed support."
           primary="Book a Demo"
           primaryHref={DEMO}
           secondary="Try KaneAI"
