@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "title": "Selenium automation testing on cloud | TestMu AI",
+    "description": "Run your Selenium automation testing scripts on the TestMu AI cloud grid. Test on 3000+ desktop and mobile environments. Try it for free."
+  },
+  "hero": {
+    "title": "Selenium automation testing on cloud",
+    "body": "Access TestMu AI's Selenium Grid Cloud with 50,000+ browsers and real devices to run parallel tests with Selenium, ensuring reliable testing outcomes.",
+    "media": "ac"
+  },
+  "rows": [
+    {
+      "title": "Run automated Selenium tests online",
+      "body": "Automate Selenium tests using TestMu AI's advanced cloud testing platform. Ensure end-to-end functionality and compatibility across all browsers and real devices.",
+      "checks": [
+        "Supports Chrome, Safari, Firefox, IE and Opera",
+        "Parallel testing across Windows, Linux, and macOS on latest Selenium versions",
+        "Mobile browser testing on Android and iOS real devices"
+      ],
+      "media": "ac"
+    },
+    {
+      "title": "Debug in real time with TestMu AI test analytics",
+      "body": "Get rid of the dependency on external reporting. Access rich artifacts and get a detailed report on failure reasons to find out exactly what went wrong and get step-by-step drill-downs for fast resolution. You can also easily share your detailed reports with your team saving a lot of time and effort.",
+      "media": "ac"
+    },
+    {
+      "title": "Easy debugging with Hawkeye insights",
+      "body": "Analyze detailed Selenium testing logs to help you debug on the go. Dive into exception logs, command logs, network logs, raw Selenium logs, and an entire video log which reflects end-to-end test execution.",
+      "media": "ac"
+    }
+  ],
+  "features": {
+    "lead": "Features of",
+    "title": "TestMu AI Selenium online grid",
+    "items": [
+      { "icon": "Code", "name": "Support all automation frameworks and languages", "body": "TestMu AI supports Selenium, Appium, and Cypress frameworks, with Java, Python, JavaScript, and more languages, offering versatile testing capabilities." },
+      { "icon": "ChartBar", "name": "Test analytics and reporting of test runs", "body": "Effortlessly integrate data sources, craft insightful dashboards, and pinpoint quality issues with detailed Test Analytics and Observability Suite." },
+      { "icon": "Plug", "name": "120+ integrations with TestMu AI", "body": "Easily integrate 120+ frameworks, codeless automation, project management tools, CI/CD plugins into TestMu AI with quick setup and thorough documentation." },
+      { "icon": "Lock", "name": "Enterprise-ready tunnel for local testing", "body": "Test locally hosted or privately hosted web apps and web pages securely and encrypted with TestMu AI tunnel, designed for enterprise-ready testing." },
+      { "icon": "MapPin", "name": "Out-of-the-box IP and geolocation testing", "body": "TestMu AI comes with an out-of-the-box built-in IP and GPS based geolocation testing feature that enables you to test on 120+ country locations and regions." },
+      { "icon": "Headset", "name": "Reliable assistance, backed by 24x7 support", "body": "Got questions? Reach our 24/7 in-app chat or email support@testmuai.com for swift assistance, ensuring prompt resolution and support." }
+    ]
+  },
+  "reviews": {
+    "lead": "Some love from",
+    "title": "our customers"
+  },
+  "close": {
+    "title": "Start testing with TestMu AI today",
+    "body": "Get access to solutions built on enterprise-grade security, privacy, and compliance.",
+    "primary": "Contact Sales",
+    "secondary": "Book a Demo"
+  }
+}

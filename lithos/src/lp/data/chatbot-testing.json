@@ -1,0 +1,82 @@
+{
+  "meta": {
+    "title": "Chatbot testing platform: detect hallucinations and broken flows | TestMu AI",
+    "description": "Deploy autonomous AI evaluators to test your chatbots across thousands of conversation scenarios. Catch hallucinations, bias, and broken flows before real users do."
+  },
+  "hero": {
+    "title": "Chatbot testing platform: detect hallucinations and broken flows",
+    "body": "Deploy autonomous AI evaluators to test your chatbots across thousands of conversation scenarios. Catch hallucinations, bias, and broken flows before real users do.",
+    "media": "at"
+  },
+  "rows": [
+    {
+      "title": "Text chatbot testing",
+      "body": "Score every chat conversation across 9 quality metrics: hallucination detection, bias, context accuracy, and conversation flow.",
+      "checks": [
+        "9 quality metrics: score bias, hallucination, completeness, context awareness, response quality, and more.",
+        "Workflow-based test generation: auto-generate 60-100+ test scenarios from uploaded docs, PRDs, or connected JIRA and Confluence.",
+        "Go-live assessment: get a Green, Yellow, or Red production-readiness verdict before every chatbot deployment."
+      ],
+      "media": "at"
+    },
+    {
+      "title": "Voice chatbot testing",
+      "body": "Test audio chatbot conversations. WAV audio interactions are evaluated against the same 9 quality metrics used for text-based chatbots.",
+      "checks": [
+        "Same 9 quality metrics via WAV audio.",
+        "WAV audio evaluation: voice agents use the same workflow as chat agents but conduct testing via generated WAV audio instead of text.",
+        "Same core workflow: knowledge ingestion and scenario generation, run via WAV audio."
+      ],
+      "media": "at"
+    },
+    {
+      "title": "Knowledge ingestion and scenario generation",
+      "body": "Upload PDFs or connect JIRA, Confluence, and GitHub to auto-generate test scenarios with validation criteria and custom Postman imports.",
+      "checks": [
+        "Knowledge ingestion: upload PDFs, plain text, or connect Confluence, JIRA, and GitHub integrations.",
+        "AI scenario generation: AI auto-generates test scenarios with validation criteria, or import Postman collections.",
+        "Guided endpoint setup: import a Postman collection or a cURL into the guided step editor for REST endpoints, then test the connection with a real message."
+      ],
+      "media": "at"
+    },
+    {
+      "title": "Go-live assessment engine",
+      "body": "Get a production-readiness verdict: GREEN (score 80+), YELLOW (65-79), or RED (below 65), scored across 4 evaluation dimensions.",
+      "checks": [
+        "Three verdicts: GREEN means ready for production, YELLOW ready with caveats, RED not ready for deployment.",
+        "4 dimension scores: functional completeness, quality standards, risk profile, and operational readiness, each weighted at 25%.",
+        "Confidence levels: HIGH (100+ evaluations), MEDIUM (50-99), LOW (20-49), and VERY LOW (below 20)."
+      ],
+      "media": "at"
+    }
+  ],
+  "features": {
+    "lead": "Built for every layer",
+    "title": "of chatbot QA",
+    "items": [
+      { "icon": "LayoutGrid", "name": "Project and environment management", "body": "Create chatbot test projects, manage environments, and scope variables with bulk creation support." },
+      { "icon": "Users", "name": "Test profiles and personas", "body": "Inject reusable test data and run scenarios across a pre-built or custom persona library for targeted chatbot evaluation." },
+      { "icon": "ListChecks", "name": "Custom validation criteria", "body": "Define evidence-based pass/fail rules per chatbot scenario with High/Medium/Low confidence tracking." },
+      { "icon": "ShieldCheck", "name": "Security and infrastructure", "body": "Execute via HyperExecute with optional secure tunnels for firewall-restricted chatbot endpoints." },
+      { "icon": "Clock", "name": "Scheduling engine", "body": "Automate chatbot test runs using preset frequencies or full custom cron expressions with IANA timezone support." },
+      { "icon": "ChartBar", "name": "Observability and reporting", "body": "Monitor chatbot performance across test runs with unified dashboards, exportable reports, and real-time quality trends." }
+    ]
+  },
+  "reviews": {
+    "lead": "Some love from",
+    "title": "our customers"
+  },
+  "faq": [
+    { "q": "What is chatbot testing?", "a": "Chatbot testing is the process of evaluating how an AI chatbot performs across real-world conversation scenarios. It includes checking for hallucinations, intent recognition accuracy, bias, conversation flow consistency, and compliance with safety guidelines. Automated chatbot testing uses AI evaluators to run thousands of scenarios and score every response without manual intervention." },
+    { "q": "How does automated chatbot testing work?", "a": "An AI evaluator agent is deployed to interact with your chatbot like a real user. It sends structured prompts across test scenarios, captures every response, and scores it across quality dimensions including hallucination detection, bias, toxicity, context awareness, and completeness. Results are reported per scenario with confidence-weighted pass/fail verdicts." },
+    { "q": "What metrics are measured in chatbot QA?", "a": "TestMu AI measures 9 quality metrics: bias detection, hallucination detection, completeness, context awareness, response quality, conversation flow, user satisfaction, file handling quality, and file generation accuracy. Each metric has a customizable 0-100% pass/fail threshold." },
+    { "q": "What is the difference between chatbot testing and agent testing?", "a": "Chatbot testing focuses on validating conversation quality in chat-based and voice-based AI systems. Agent testing is broader and covers any AI agent type including image analyzers and task-execution agents. Chatbot testing is a focused subset of agent testing, built on the same AI evaluator infrastructure." },
+    { "q": "Can I automate chatbot regression testing?", "a": "Yes. TestMu AI supports scheduled chatbot test runs using preset frequencies or full custom cron expressions with IANA timezone support. You can also trigger runs from your CI/CD pipeline to catch regressions on every build before deployment." }
+  ],
+  "close": {
+    "title": "The testing platform 2M+ developers chose. Now it's your turn",
+    "body": "Engineering teams at Microsoft, NVIDIA, Dashlane and 15,000+ more enterprises rely on TestMu AI for their automation testing.",
+    "primary": "Contact Sales",
+    "secondary": "Book a Demo"
+  }
+}

@@ -1,0 +1,188 @@
+{
+  "meta": {
+    "title": "The best alternative to Sauce Labs | TestMu AI",
+    "description": "Find a Sauce Labs alternative for better performance and support at a fraction of the price. Try TestMu AI for free."
+  },
+  "hero": {
+    "title": "The best alternative to Sauce Labs",
+    "body": "Fast, scalable, reliable and secure test orchestration platform at the right price.",
+    "media": "ac"
+  },
+  "compare": {
+    "lead": "TestMu AI vs Sauce Labs,",
+    "title": "save up to 40%",
+    "rival": "Sauce Labs",
+    "groups": [
+      {
+        "label": "Automation cloud",
+        "rows": [
+          {
+            "name": "Cost",
+            "values": [
+              "40% lower",
+              "High cost"
+            ]
+          },
+          {
+            "name": "Desktop and mobile pricing",
+            "values": [
+              "$15 a month billed annually",
+              "$39 a month billed annually"
+            ]
+          },
+          {
+            "name": "Framework support",
+            "values": [
+              "All frameworks",
+              "Limited"
+            ]
+          },
+          {
+            "name": "AI features",
+            "values": [
+              true,
+              "Limited"
+            ]
+          },
+          {
+            "name": "AI-native visual testing",
+            "values": [
+              true,
+              false
+            ]
+          },
+          {
+            "name": "AI-native insights",
+            "values": [
+              true,
+              false
+            ]
+          },
+          {
+            "name": "IP geolocation testing",
+            "values": [
+              true,
+              false
+            ]
+          },
+          {
+            "name": "On-premise automation cloud",
+            "values": [
+              true,
+              false
+            ]
+          },
+          {
+            "name": "Test orchestration",
+            "values": [
+              true,
+              false
+            ]
+          },
+          {
+            "name": "Web and mobile automation cloud",
+            "values": [
+              true,
+              true
+            ]
+          },
+          {
+            "name": "Private real device cloud",
+            "values": [
+              true,
+              false
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "steps": {
+    "lead": "Make a",
+    "title": "seamless transition",
+    "body": "Switching from Sauce Labs to TestMu AI is as easy as pie. You can use your existing automation test builds with few minor tweaks, i.e. change remote WebDriver URL, access key and your TestMu AI URL. Most importantly, declare your automation capabilities."
+  },
+  "rows": [
+    {
+      "title": "Modernize your test stack. Run tests faster, smarter",
+      "body": "Our competitors are stuck with rigid, monolithic architectures that lead to unreliable test runs, sluggish performance, and higher costs, ultimately impacting the customer experience. At TestMu AI, we've reimagined test execution and orchestration from the ground up. Our platform offers flexible, scalable, and on-demand infrastructure, enabling teams to run tests anytime during the development cycle, efficiently, reliably, and affordably.",
+      "media": "he"
+    }
+  ],
+  "features": {
+    "lead": "Packed with",
+    "title": "next-gen AI features",
+    "items": [
+      {
+        "icon": "Wrench",
+        "name": "Auto healing",
+        "body": "Improve test suite reliability by handling unexpected situations and errors, reducing test flakiness."
+      },
+      {
+        "icon": "MonitorOff",
+        "name": "Auto muting",
+        "body": "Disable test cases temporarily to skip irrelevant or failing tests, enhancing test run efficiency and focus on crucial results."
+      },
+      {
+        "icon": "Activity",
+        "name": "Flaky test management",
+        "body": "Identifies and emphasizes the inconsistent or unreliable tests present within a particular build or test suite."
+      },
+      {
+        "icon": "Timer",
+        "name": "Fail fast",
+        "body": "Lets you optimize your testing regimen by automatically aborting jobs that surpass a specified number of consecutive failures."
+      },
+      {
+        "icon": "FileText",
+        "name": "Artifact management",
+        "body": "Gather test artifacts like reports, videos, and logs from multiple environments into a single downloadable file accessible via the dashboard."
+      },
+      {
+        "icon": "Clock",
+        "name": "Smart wait",
+        "body": "Perform actionability checks natively with the SmartWait algorithm, ensuring precise execution and minimizing false positives."
+      }
+    ]
+  },
+  "reviews": {
+    "lead": "Some love from",
+    "title": "our customers"
+  },
+  "faq": [
+    {
+      "q": "What is the best alternative to Sauce Labs?",
+      "a": "TestMu AI is a leading alternative to Sauce Labs, offering a cost-effective and feature-rich AI-native testing cloud. It enables seamless test execution and orchestration, providing secure, scalable, and insightful testing solutions for teams at every stage of the DevOps (CI/CD) lifecycle. With TestMu AI, users can run manual and automated tests instantly across over 50,000+ real browsers, operating systems, and device combinations."
+    },
+    {
+      "q": "How good is Sauce Labs?",
+      "a": "Sauce Labs is a cloud-based testing platform but TestMu AI is the best alternative because of its out-of-the-box features."
+    },
+    {
+      "q": "What is better than Sauce Labs?",
+      "a": "TestMu AI is the best alternative to Sauce Labs. Attain better browser coverage by running tests across 50,000+ different browsers, devices, and operating systems online. TestMu AI provides a secure, scalable, and reliable cloud-based Selenium Grid that helps run Selenium tests at a faster pace."
+    },
+    {
+      "q": "What is Sauce Labs pricing?",
+      "a": "Sauce Labs pricing for 1 parallel test for Live, Web Automation, App Automation starts at $39/month, $149/month, and $199/month respectively. However, with TestMu AI you get to experience Live, Web Automation, and App Automation at just $15/month, $128/month, and $125/month. TestMu AI lets you save more than 50% on Live, and offering more features set with faster test execution experience than Sauce Labs."
+    },
+    {
+      "q": "How does TestMu AI compare as a Sauce Labs alternative?",
+      "a": "TestMu AI offers faster test execution, better cost efficiency, AI-native test insights, real device cloud, and advanced debugging tools, making it a strong alternative to Sauce Labs."
+    },
+    {
+      "q": "Does TestMu AI offer any unique features compared to Sauce Labs?",
+      "a": "Yes. TestMu AI offers AI-native test insights, smart debugging, and integrations with multiple CI/CD tools, helping teams reduce test execution time and improve release efficiency."
+    },
+    {
+      "q": "Which platform offers better customer support, Sauce Labs or TestMu AI?",
+      "a": "TestMu AI is known for its highly responsive, 24/7 customer support, offering dedicated assistance through live chat and email. Unlike Sauce Labs, TestMu AI provides personalized customer success management, ensuring faster issue resolution, proactive guidance, and a seamless testing experience. Many users appreciate its faster response times and hands-on support compared to competitors."
+    }
+  ],
+  "close": {
+    "title": "TestMu AI for Enterprise",
+    "body": "Get access to solutions built on enterprise-grade security, privacy and compliance.",
+    "primary": "Contact Sales",
+    "secondary": "Book a Demo"
+  }
+}

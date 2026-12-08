@@ -1,0 +1,49 @@
+{
+  "meta": {
+    "title": "Seamless accessibility automation for every build | TestMu AI",
+    "description": "Enhance your website's usability with TestMu AI Accessibility Automation. It seamlessly integrates with builds for efficient testing and simplified reporting."
+  },
+  "hero": {
+    "title": "Seamless accessibility automation for every build",
+    "body": "TestMu AI Accessibility Automation streamlines accessibility testing, integrates with builds, and simplifies maintenance.",
+    "primary": "Book a Demo",
+    "media": "cbt"
+  },
+  "rows": [
+    {
+      "title": "Automate accessibility testing with Selenium and Cypress",
+      "body": "Seamlessly integrate accessibility testing into your development workflow and automate with Selenium and Cypress. Automatic DOM monitoring ensures continuous compliance, enhancing overall testing efficiency.",
+      "media": "cbt"
+    },
+    {
+      "title": "Accessibility testing with MCP Server",
+      "body": "MCP Server connects AI to your project and interacts directly, instantly detecting, explaining, and fixing accessibility issues all in your IDE or editor.",
+      "checks": [
+        "Analyze public and local apps for accessibility issues",
+        "Generate shareable accessibility reports",
+        "Suggest fixes for a11y issues in local apps"
+      ],
+      "media": "cbt"
+    },
+    {
+      "title": "Customize testing for targeted results",
+      "body": "Customize your accessibility checks effortlessly. Choose from different WCAG versions for compliance, control how issues are reported, and define test scopes using tags for precise coverage.",
+      "media": "cbt"
+    },
+    {
+      "title": "Monitoring and detailed reports",
+      "body": "Efficiently monitor accessibility with a centralized dashboard, providing detailed reports, trend analysis, and actionable insights for continuous improvement.",
+      "media": "cbt"
+    }
+  ],
+  "reviews": {
+    "lead": "Some love from",
+    "title": "our customers"
+  },
+  "close": {
+    "title": "Automate accessibility testing effortlessly",
+    "body": "Ensure web accessibility and achieve compliance with automated tests using TestMu AI Accessibility Automation.",
+    "primary": "Book a Demo",
+    "secondary": "Contact Sales"
+  }
+}

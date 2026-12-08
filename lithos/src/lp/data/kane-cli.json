@@ -1,0 +1,71 @@
+{
+  "meta": {
+    "title": "Vibe test your AI builds | TestMu AI",
+    "description": "Kane CLI is an agentic quality verifier. It runs your app the way a user would, on web and mobile, and returns an evidence-backed pass or fail you can defend."
+  },
+  "dark": true,
+  "hero": {
+    "title": "Vibe test your AI builds",
+    "body": "Kane CLI is an \"agentic quality verifier\" which executes software the way a user would, in a real browser and on mobile, and returns an evidence-backed pass or fail you can defend.",
+    "media": "kane"
+  },
+  "rows": [
+    {
+      "title": "From spec to proof",
+      "body": "One requirement, traced through all four: Users can reset a forgotten password.",
+      "checks": [
+        "Reads your spec and lists what must be true. You approve it.",
+        "Writes one test per scenario, each linked to its requirement. You review them.",
+        "Runs on your machine or the TestMu AI cloud, and seals the evidence.",
+        "Shows what's proven, what failed, and what's still open."
+      ],
+      "media": "kane"
+    },
+    {
+      "title": "Your sentence, run on the real app",
+      "body": "Kane CLI plans the steps, performs each one in a real browser, checks the result, and returns a pass or fail with screenshots and logs.",
+      "checks": [
+        "Evidence pack: steps, screenshots, logs, verdict",
+        "Test Manager uploads by default",
+        "PR comment with the GitHub Action",
+        "Playwright code on export"
+      ],
+      "media": "kane"
+    },
+    {
+      "title": "Web. API. Emulator. Simulator. Real device",
+      "body": "Validate all five in plain English, straight from your terminal.",
+      "checks": [
+        "Web: real Chrome",
+        "API: requests and responses",
+        "Android Emulator and iOS Simulator: native apps",
+        "Real device: physical phones"
+      ],
+      "media": "kane"
+    }
+  ],
+  "features": {
+    "lead": "A testing agent for you",
+    "title": "A co-agent for your coding agent",
+    "items": [
+      { "icon": "SquareTerminal", "name": "Drive web and mobile in one sentence", "body": "Plain English for the browser or your native app, with no selectors to write." },
+      { "icon": "Video", "name": "Replay the crash, step by step", "body": "Every step, screenshot and log is recorded, so you can walk back through any failure." },
+      { "icon": "ListChecks", "name": "Prove it, requirement by requirement", "body": "Link tests to your requirements. See which ones a real run has proven." }
+    ]
+  },
+  "faq": [
+    { "q": "What is Kane CLI?", "a": "Kane CLI is an AI testing tool for you and your coding agents. You describe what should happen in plain English, for example \"log in as an admin, open the billing page, and verify the plan shows Enterprise\", and Kane CLI checks it in a real Chrome browser or your mobile app. You do not write selectors or scripts, and there is no framework to learn." },
+    { "q": "What evidence does Kane CLI keep, and who can open it?", "a": "Every run saves the steps with their screenshots, the console and network logs, and the verdict in a .evidence file. Open it in the online evidence viewer (opening it there uploads nothing), in TestMu AI Test Manager, where runs upload by default, or from the pull request comment the GitHub Action posts." },
+    { "q": "What exactly counts as a pass?", "a": "A pass means every acceptance criterion for that scenario is satisfied. One passing assertion is not enough, and neither is the model's own account of what happened. You write the criteria, and Kane CLI checks whether they hold. Kane CLI's reasoning decides how to get through the flow. A separate verification step decides the verdict." },
+    { "q": "When does auto-healing become dangerous?", "a": "Healing has two tiers. Step-heal is the common case: one step's target moved or its markup changed, so Kane CLI re-finds that element by what it is, wherever it now sits. Every other step is untouched. Flow-heal runs only when a step can't be healed at all, and it re-reasons the path, never the acceptance criteria. A wrong total is reported as a bug and is never healed into a pass. Healing works best when an element's address changes and its meaning stays the same. When a button keeps its label but now does something else, Kane CLI is built to fail the step." },
+    { "q": "How is this different from Playwright, Cypress or Selenium?", "a": "Those are frameworks you write and maintain by hand, and the maintenance grows with the app. With Kane CLI you describe the flow, it checks it against your live app, keeps passing tests, and repairs them when the UI drifts. When you want code, export any flow to Playwright." },
+    { "q": "Does it work with Claude Code, Cursor and Codex?", "a": "Yes, that's one of the main reasons it exists. Every run supports an --agent flag that switches output to structured NDJSON, so an agent can parse results, read screenshots on failure, and decide what to do next. Point your agent to testmuai.com/kane-cli-agent/AGENTS.md and it learns when and how to call Kane CLI." },
+    { "q": "Can I use it in CI?", "a": "Yes. Run with --headless and --timeout, and add --agent for structured NDJSON you can parse in a post-step. Kane CLI exits with 0 on pass, 1 on fail, 2 on setup or auth errors, and 3 on timeout, so your pipeline can gate on it." },
+    { "q": "Is Kane CLI free?", "a": "The CLI is free to install. Runs use KaneAI credits from your TestMu AI account, on your own machine or on the TestMu AI cloud grid. You can start free with 10,000 credits, valid for 7 days." }
+  ],
+  "close": {
+    "title": "Build. Validate. Prove. Repeat",
+    "body": "Everything your AI coding agent builds should go through this loop. It ends with a confidence score for the build.",
+    "primary": "Contact Sales"
+  }
+}

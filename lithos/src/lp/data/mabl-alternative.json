@@ -1,0 +1,142 @@
+{
+  "meta": {
+    "title": "The best alternative to mabl | TestMu AI",
+    "description": "Discover the best alternative to mabl with TestMu AI's GenAI-native testing agent to plan, author, and evolve tests using natural language."
+  },
+  "hero": {
+    "title": "The best alternative to mabl",
+    "body": "TestMu AI is the best mabl alternative for teams that need 50,000+ real iOS and Android devices, Safari on macOS, KaneAI tests exported as Selenium, Playwright or Appium code, and listed prices. mabl runs cloud tests on Linux and virtual devices and quotes every plan.",
+    "media": "kane"
+  },
+  "compare": {
+    "lead": "Real devices and listed prices,",
+    "title": "against mabl",
+    "rival": "mabl",
+    "groups": [
+      {
+        "label": "Cloud testing",
+        "rows": [
+          {
+            "name": "Real iOS and Android devices in the cloud",
+            "values": [
+              true,
+              "Virtual devices only"
+            ]
+          },
+          {
+            "name": "Cloud mobile devices",
+            "values": [
+              "50,000+ real devices",
+              "16 virtual device models"
+            ]
+          },
+          {
+            "name": "Cloud desktop OS",
+            "values": [
+              "Windows, macOS, Linux",
+              "Linux only"
+            ]
+          },
+          {
+            "name": "Safari on real macOS",
+            "values": [
+              true,
+              "WebKit on Linux"
+            ]
+          },
+          {
+            "name": "Code export (web and mobile)",
+            "values": [
+              "Selenium, Playwright, Appium",
+              "Browser tests only"
+            ]
+          },
+          {
+            "name": "Self-healing",
+            "values": [
+              "Heals reviewed before saving",
+              "GenAI auto-heal in cloud runs"
+            ]
+          },
+          {
+            "name": "Built-in test case management",
+            "values": [
+              true,
+              "Syncs to Xray, TestRail, Zephyr"
+            ]
+          },
+          {
+            "name": "Published pricing",
+            "values": [
+              "KaneAI $17, $89, $179",
+              "Quote only"
+            ]
+          },
+          {
+            "name": "Free plan after trial",
+            "values": [
+              "Free tiers, no card",
+              "14-day trial only"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rows": [
+    {
+      "title": "Experience the future of test automation with KaneAI",
+      "body": "Write tests from natural language, Jira tickets, PDFs, images or video, and KaneAI turns them into automated steps.",
+      "checks": [
+        "Test generation",
+        "Multi-language code export",
+        "Single click test execution",
+        "Inline test failure triaging",
+        "Audit and analyse"
+      ],
+      "media": "kane"
+    },
+    {
+      "title": "Modernize your test stack. Run tests faster, smarter",
+      "body": "mabl runs cloud tests on Linux and virtual devices and quotes every plan. TestMu AI runs Safari on macOS and native apps on 50,000+ real devices, at listed prices. At TestMu AI we've reimagined test execution and orchestration from the ground up. Our platform offers flexible, scalable, and on-demand infrastructure, enabling teams to run tests anytime during the development cycle, efficiently, reliably, and affordably.",
+      "media": "he"
+    }
+  ],
+  "features": {
+    "lead": "TestMu AI's",
+    "title": "approach to AI",
+    "body": "AI runs through every stage of the platform: Test Manager for planning, KaneAI for authoring, HyperExecute for orchestration and Test Intelligence for failure analysis.",
+    "items": [
+      {
+        "icon": "ListChecks",
+        "name": "Test Manager",
+        "body": "Oversee automated and manual tests with our AI-native test case manager. Create, manage, and execute test cases on TestMu AI while tracking test run status all in one place."
+      },
+      {
+        "icon": "Sparkles",
+        "name": "KaneAI",
+        "body": "GenAI-native testing agent that plans, authors and evolves end-to-end tests in natural language and exports them as Selenium, Playwright or Appium code."
+      },
+      {
+        "icon": "Zap",
+        "name": "HyperExecute",
+        "body": "HyperExecute optimizes test distribution with YAML, enabling real-time logging and up to 70% faster execution than traditional grids."
+      },
+      {
+        "icon": "ChartBar",
+        "name": "Test Intelligence",
+        "body": "AI-driven insights help identify flaky tests, analyze failures, and provide actionable recommendations, ensuring more stable, reliable, and efficient test cycles."
+      }
+    ]
+  },
+  "reviews": {
+    "lead": "Some love from",
+    "title": "our customers"
+  },
+  "close": {
+    "title": "TestMu AI for Enterprise",
+    "body": "Get access to solutions built on enterprise-grade security, privacy and compliance.",
+    "primary": "Contact Sales",
+    "secondary": "Book a Demo"
+  }
+}

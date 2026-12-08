@@ -1,0 +1,70 @@
+{
+  "meta": {
+    "title": "Performance testing with HyperExecute | TestMu AI",
+    "description": "Run extensive performance testing audits of web and apps. Identify bottlenecks, analyze performance metrics, simulate realistic user loads, and execute scalability analysis."
+  },
+  "hero": {
+    "title": "Performance testing with HyperExecute",
+    "body": "Run extensive performance testing audits of web and apps. Identify bottlenecks, analyze performance metrics, simulate realistic user loads, and execute scalability analysis.",
+    "media": "he"
+  },
+  "rows": [
+    {
+      "title": "Run JMX and Gatling test plans on HyperExecute",
+      "body": "No separate infrastructure needed. Upload and execute your JMeter or Gatling test plans directly on HyperExecute.",
+      "checks": [
+        "Support for JMeter and Gatling test plan formats.",
+        "Fully managed cloud with zero setup or maintenance.",
+        "Seamless CI/CD integration for automated performance runs."
+      ],
+      "media": "he"
+    },
+    {
+      "title": "Scale performance tests as per your need",
+      "body": "Robust and scalable load generation with HyperExecute on-demand infrastructure. Fully managed for your testing needs.",
+      "media": "he"
+    },
+    {
+      "title": "Load generation from multiple regions",
+      "body": "Generate load from multiple regions across the globe to mimic actual customer traffic patterns.",
+      "media": "he"
+    },
+    {
+      "title": "Real-time monitoring and reporting",
+      "body": "Track performance metrics, identify bottlenecks, and analyze results as your tests are running.",
+      "checks": [
+        "Live dashboards with load details and response times.",
+        "Drill into test stats using filters and analysis.",
+        "Take immediate action to optimize performance in real-time."
+      ],
+      "media": "he"
+    }
+  ],
+  "features": {
+    "lead": "How HyperExecute powers",
+    "title": "performance testing at scale",
+    "items": [
+      { "icon": "Zap", "name": "AI-native orchestration", "body": "Up to 70% faster than legacy cloud testing platforms with intelligent test distribution and resource allocation." },
+      { "icon": "Lock", "name": "Tunnel for local testing", "body": "Securely test internal staging and pre-production environments behind your firewall without exposing them publicly." },
+      { "icon": "Globe", "name": "Multi-region load", "body": "Distribute load across global data centers to validate performance for real customer traffic patterns worldwide." }
+    ]
+  },
+  "reviews": {
+    "lead": "Some love from",
+    "title": "our customers"
+  },
+  "faq": [
+    { "q": "What is performance testing?", "a": "Performance testing measures how an application behaves under different load conditions. It validates response times, throughput, scalability, and stability when the system is exposed to expected and peak traffic. The goal is to surface bottlenecks, weak infrastructure components, and resource limits before users experience them in production, ensuring the application performs reliably under real-world usage." },
+    { "q": "What is the difference between load testing and performance testing?", "a": "Performance testing is the broader practice that includes load, stress, spike, and endurance tests. Load testing is one specific type that measures system behavior under expected concurrent user volumes. Performance testing as a whole evaluates speed, scalability, resource usage, and stability, while load testing focuses specifically on whether the system handles a defined number of users within acceptable response times." },
+    { "q": "Can I run JMeter and Gatling test plans on TestMu AI?", "a": "Yes. TestMu AI's HyperExecute supports both JMeter (.jmx) and Gatling test plans natively. You can upload your existing test plans without rewriting them and run them on fully managed cloud infrastructure with zero setup, no separate load generation servers, and full CI/CD integration." },
+    { "q": "How does load generation from multiple regions help?", "a": "Generating load from multiple geographic regions simulates real customer traffic distribution. This reveals region-specific latency, CDN behavior, and infrastructure performance that single-region tests miss. You can configure load percentages per data center to closely match production traffic patterns and validate consistent performance across all the markets you serve." },
+    { "q": "Is my test data secure during performance testing?", "a": "TestMu AI applies enterprise-grade security across all performance test runs. Test plans, results, and data in transit are encrypted, and the platform is compliant with GDPR and major data protection regulations. Access controls, audit logs, and isolated execution environments protect your data and test artifacts at every stage of the testing lifecycle." },
+    { "q": "Do I need separate infrastructure to run performance tests?", "a": "No. With TestMu AI's HyperExecute, all performance test infrastructure is fully managed and scales on demand. You upload your JMeter or Gatling test plan, configure regions and load distribution, and the platform handles provisioning, execution, and teardown. There's nothing to install, maintain, or scale on your end." }
+  ],
+  "close": {
+    "title": "The testing platform 2M+ developers chose. Now it's your turn",
+    "body": "Engineering teams at Microsoft, NVIDIA, Dashlane and 15,000+ more enterprises rely on TestMu AI for their automation testing.",
+    "primary": "Contact Sales",
+    "secondary": "Book a Demo"
+  }
+}

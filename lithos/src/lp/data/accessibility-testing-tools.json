@@ -1,0 +1,35 @@
+{
+  "meta": {
+    "title": "Accessibility testing tool for web and apps | TestMu AI",
+    "description": "Use the TestMu AI Accessibility Testing Tool suite to verify your website's compliance with web accessibility standards, including WCAG and ADA."
+  },
+  "hero": {
+    "title": "Accessibility testing tool for web and apps",
+    "body": "Ensure seamless web and app accessibility with TestMu AI's Accessibility Testing Tool, automating compliance with WCAG, ADA, and Section 508 standards.",
+    "primary": "Book a Demo",
+    "media": "cbt"
+  },
+  "rows": [
+    {
+      "title": "Achieve compliance with accessibility testing tool",
+      "body": "Ensure accessibility with the Axe-core-powered DevTools Chrome extension. Test and report issues easily.",
+      "media": "cbt"
+    },
+    {
+      "title": "Android accessibility scanner for manual testing",
+      "body": "Access a robust Accessibility Scanner for native Android apps, seamlessly integrated into our manual app testing environment enabling QA teams and developers to detect accessibility issues in real time during testing sessions.",
+      "media": "cbt"
+    },
+    {
+      "title": "Android and iOS accessibility support",
+      "body": "Ensure consistent accessibility across Android and iOS, maintaining high standards for your entire mobile app portfolio. Test with confidence, knowing your apps provide inclusive experiences for all users, regardless of platform preference.",
+      "media": "cbt"
+    }
+  ],
+  "close": {
+    "title": "Start testing with TestMu AI today",
+    "body": "Get access to solutions built on enterprise-grade security, privacy, and compliance.",
+    "primary": "Contact Sales",
+    "secondary": "Book a Demo"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "title": "Faster release with web automation testing | TestMu AI",
+    "description": "Perform browser automation testing on the most powerful cloud infrastructure. Leverage TestMu AI automation testing for faster, reliable and scalable experience on cloud."
+  },
+  "hero": {
+    "title": "Faster release with web automation testing",
+    "body": "Enhance your deployment speed with TestMu AI's seamless web automation testing, guaranteeing flawless performance on over 50,000+ browsers and devices.",
+    "media": "ac"
+  },
+  "rows": [
+    {
+      "title": "Powerful features for web automation",
+      "body": "Run Selenium, Cypress, Puppeteer and Playwright scripts for web automation testing on TestMu AI. With 120+ integrations, TestMu AI fits seamlessly into your testing stack with out-of-the-box integrations.",
+      "media": "ac"
+    },
+    {
+      "title": "AI-native test automation cloud",
+      "body": "Optimize your test suite for robustness and reliability with an AI-native testing cloud for testing websites for automation.",
+      "checks": [
+        "Detect, retry, auto-heal, and RCA flaky tests",
+        "Use SmartWait to avoid timeout errors",
+        "AI-native CoPilot and test intelligence"
+      ],
+      "media": "ac"
+    },
+    {
+      "title": "World's first end to end testing assistant",
+      "body": "KaneAI is an advanced AI native platform built on modern large language models (LLMs). Unique approach to plan, author and evolve end to end tests using natural language.",
+      "media": "kane"
+    }
+  ],
+  "reviews": {
+    "lead": "Some love from",
+    "title": "our customers"
+  },
+  "close": {
+    "title": "Start testing with TestMu AI today",
+    "body": "Get access to solutions built on enterprise-grade security, privacy, and compliance.",
+    "primary": "Contact Sales",
+    "secondary": "Book a Demo"
+  }
+}

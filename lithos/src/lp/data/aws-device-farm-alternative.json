@@ -1,0 +1,219 @@
+{
+  "meta": {
+    "title": "The best AWS Device Farm alternative | TestMu AI",
+    "description": "Test your web and mobile apps on over 50,000+ real iOS and Android devices, with faster device launches, longer sessions, and pricing you can actually forecast with TestMu AI."
+  },
+  "hero": {
+    "title": "The best AWS Device Farm alternative",
+    "body": "Test your web and mobile apps on over 50,000+ real iOS and Android devices, with faster device launches, longer sessions, and pricing you can actually forecast with TestMu AI.",
+    "note": "No credit card required. Free tier included.",
+    "media": "rdc"
+  },
+  "compare": {
+    "lead": "How TestMu AI compares",
+    "title": "to AWS Device Farm",
+    "body": "Where the two platforms land on billing, feedback speed, device reach, and what switching actually costs you.",
+    "rival": "AWS Device Farm",
+    "groups": [
+      {
+        "label": "Real device cloud",
+        "rows": [
+          {
+            "name": "Pricing model",
+            "values": [
+              "Fixed, session-based subscription",
+              "Metered at $0.17 per device minute, or $250 per slot a month"
+            ]
+          },
+          {
+            "name": "Entry price",
+            "values": [
+              "Free tier, then from $39 a month",
+              "Metered from the first minute after trial"
+            ]
+          },
+          {
+            "name": "Real device and automation",
+            "values": [
+              "$39 live, $199 automation, per parallel a month",
+              "$250 per device slot a month; private from $200"
+            ]
+          },
+          {
+            "name": "Free tier",
+            "values": [
+              "Free plan, no card required",
+              "1,000 device minutes, one-time"
+            ]
+          },
+          {
+            "name": "Real device scale",
+            "values": [
+              "50,000+ iOS and Android",
+              "Hundreds; no exact figure published"
+            ]
+          },
+          {
+            "name": "Global geolocation",
+            "values": [
+              "170+ countries",
+              "International devices from India only"
+            ]
+          },
+          {
+            "name": "Max session length",
+            "values": [
+              "Up to 4 hours",
+              "150 minutes"
+            ]
+          },
+          {
+            "name": "Session isolation",
+            "values": [
+              "Full device wipe between sessions",
+              "Data may persist"
+            ]
+          },
+          {
+            "name": "Artifact retention",
+            "values": [
+              "Configurable with enterprise data controls",
+              "Apps removed after 30 days"
+            ]
+          },
+          {
+            "name": "Parallel execution",
+            "values": [
+              "Up to 70% faster via HyperExecute",
+              "Limited by purchased device slots"
+            ]
+          },
+          {
+            "name": "Camera testing",
+            "values": [
+              "Real camera capture on device",
+              "Images and video may look dark"
+            ]
+          },
+          {
+            "name": "AI-native authoring",
+            "values": [
+              "Yes, KaneAI plain-English tests",
+              "Not available"
+            ]
+          },
+          {
+            "name": "Deployment models",
+            "values": [
+              "Public, Dedicated, On-premise",
+              "Public shared, private as add-on"
+            ]
+          },
+          {
+            "name": "Migration effort",
+            "values": [
+              "Existing suites run with one endpoint change",
+              "Upload app and test package per run"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rows": [
+    {
+      "title": "Predictable pricing with TestMu AI real device cloud",
+      "body": "TestMu AI prices by parallel session rather than by the device minute, so your spend is tied to how many tests you run at once, which is something you control. You can start on the free tier with no credit card required, move to real device testing from $39 per month, and scale real-device access as your team grows. When you outgrow standard tiers, Enterprise plans add Dedicated and Private Real Device Cloud with SLAs and premium support.",
+      "media": "rdc"
+    },
+    {
+      "title": "AI-native test creation with KaneAI",
+      "body": "Write what you want to check the way you'd explain it to a teammate, and KaneAI turns it into a real, runnable test. No scripting, no locators to hunt down.",
+      "checks": [
+        "Describe the test in plain English",
+        "Run it across 50,000+ real devices",
+        "Self-healing test scripts"
+      ],
+      "media": "kane"
+    }
+  ],
+  "features": {
+    "lead": "Everything you need",
+    "title": "to move off AWS Device Farm",
+    "items": [
+      {
+        "icon": "Smartphone",
+        "name": "Real devices, not a small managed pool",
+        "body": "Test on 50,000+ real iOS and Android devices, from the latest flagships to legacy models your users still run."
+      },
+      {
+        "icon": "Timer",
+        "name": "Faster launches, longer sessions",
+        "body": "Devices come online in about 10 seconds, and sessions run longer than AWS Device Farm's 150-minute cap, so long suites finish in one go."
+      },
+      {
+        "icon": "Zap",
+        "name": "Parallel execution that scales",
+        "body": "TestMu AI's HyperExecute runs suites up to 70% faster than traditional grids, keeping your feedback loop short as test counts grow."
+      },
+      {
+        "icon": "Bug",
+        "name": "Deep debugging on every session",
+        "body": "Each run captures crash logs, ANR reports, network waterfalls, console output, and full session video."
+      },
+      {
+        "icon": "MapPin",
+        "name": "Real-world conditions on demand",
+        "body": "Test biometrics, GPS, network throttling, and image injection on genuine hardware, not an emulator's approximation."
+      },
+      {
+        "icon": "Plug",
+        "name": "One endpoint change, no rewrites",
+        "body": "Point your existing Appium, XCUITest, Espresso, Detox, or Maestro suite at the cloud and run."
+      }
+    ]
+  },
+  "stories": {
+    "lead": "Trusted by",
+    "title": "leading teams worldwide"
+  },
+  "faq": [
+    {
+      "q": "What is AWS Device Farm?",
+      "a": "AWS Device Farm is an Amazon Web Services testing service that runs automated and manual tests on real mobile devices hosted in Amazon data centers. It supports Appium, Instrumentation, XCTest and XCUITest, bills at $0.17 per device minute or $250 per device slot per month, and runs in a single AWS region, US West (Oregon)."
+    },
+    {
+      "q": "How much does AWS Device Farm cost?",
+      "a": "AWS Device Farm charges $0.17 per device minute on pay-as-you-go, or $250 per device slot per month for unmetered use. Private device fleets start at $200 per device per month and desktop browser testing is billed separately at $0.005 per instance minute. TestMu AI prices per parallel session instead, so real-device plans start at $39 per parallel per month with no per-minute metering. Compare the current plans on our pricing page."
+    },
+    {
+      "q": "Is AWS Device Farm free?",
+      "a": "AWS Device Farm includes 1,000 free device minutes as a one-time trial that does not renew. Every minute after that is billed. TestMu AI offers a free plan with no credit card required, so you can evaluate the real device cloud before you commit."
+    },
+    {
+      "q": "What is the best alternative to AWS Device Farm?",
+      "a": "TestMu AI is the strongest alternative for teams that want predictable pricing and broader device coverage. It provides 50,000+ real Android and iOS devices, AI-native test authoring with KaneAI, and up to 70% faster execution through HyperExecute. TestMu AI is rated 4.6 out of 5 from 546 reviews on Capterra. If you are shortlisting other managed device farms at the same time, the closest comparisons are BitBar, SmartBear's real device cloud, and Sauce Labs."
+    },
+    {
+      "q": "What are the session and concurrency limits on AWS Device Farm?",
+      "a": "AWS documents a 150-minute hard limit on both automated test runs and remote access sessions, and that limit is not adjustable. Metered accounts default to five concurrent devices for automation tests and two for remote access, both raisable through AWS Service Quotas. On unmetered pricing your concurrency equals the number of device slots you buy."
+    },
+    {
+      "q": "Which regions does AWS Device Farm run in?",
+      "a": "AWS Device Farm runs in one region only, US West (Oregon) us-west-2. Private device fleets and desktop browser testing are limited to the same region, so there are no EU or APAC data-residency options."
+    },
+    {
+      "q": "Can I migrate my Appium tests from AWS Device Farm?",
+      "a": "Yes. Appium, Espresso, XCUITest and Detox suites move across by pointing them at the TestMu AI grid endpoint, so your existing test code and framework stay the same. There is no proprietary rewrite step. See our Appium mobile testing and mobile app test automation guides for setup."
+    },
+    {
+      "q": "How does TestMu AI compare to AWS Device Farm on speed and session length?",
+      "a": "TestMu AI launches devices in approximately 10 seconds, compared with around 45 seconds on AWS Device Farm, and supports sessions of up to 4 hours against roughly 1 hour. Parallel execution runs up to 70% faster through HyperExecute, which shortens full-suite run times as test counts grow."
+    }
+  ],
+  "close": {
+    "title": "Stop paying by the minute",
+    "body": "Start testing on real devices in the next few minutes, free, with no credit card. See for yourself why teams switch from AWS Device Farm and stay.",
+    "primary": "Book a Demo"
+  }
+}

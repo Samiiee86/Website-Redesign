@@ -1,0 +1,141 @@
+{
+  "meta": {
+    "title": "Why teams leave TestRail for TestMu AI Test Manager | TestMu AI",
+    "description": "Switch from TestRail to TestMu AI Test Manager: built-in AI test case generation, manual and automated runs in one cycle, and one-click TestRail import."
+  },
+  "hero": {
+    "title": "Why teams leave TestRail for TestMu AI Test Manager",
+    "body": "AI-native test management that imports your TestRail projects in one click, then authors, runs, and reports manual and automated tests from one dashboard.",
+    "media": "kane"
+  },
+  "compare": {
+    "lead": "Why choose",
+    "title": "TestMu AI over TestRail",
+    "body": "Test Manager versions every test case, with AI generation in Premium from $49 per seat. TestRail keeps versioning on its $78-per-user Enterprise plan.",
+    "rival": "TestRail",
+    "groups": [
+      {
+        "label": "Test management",
+        "rows": [
+          {
+            "name": "Centralized test case management",
+            "values": [
+              "One dashboard",
+              "Separate flows"
+            ]
+          },
+          {
+            "name": "AI test case generation",
+            "values": [
+              "Native",
+              "Included, admin enables it"
+            ]
+          },
+          {
+            "name": "Test case versioning",
+            "values": [
+              "Built-in",
+              "Enterprise plan only"
+            ]
+          },
+          {
+            "name": "Reusable test modules",
+            "values": [
+              true,
+              false
+            ]
+          },
+          {
+            "name": "Exploratory live testing",
+            "values": [
+              "Built-in",
+              false
+            ]
+          },
+          {
+            "name": "Native automation cloud execution",
+            "values": [
+              "Built-in",
+              "Plugin or API"
+            ]
+          },
+          {
+            "name": "Test execution history and logs",
+            "values": [
+              "Detailed",
+              "Limited"
+            ]
+          },
+          {
+            "name": "AI-native insights and reporting",
+            "values": [
+              "Advanced",
+              false
+            ]
+          },
+          {
+            "name": "Compliance and AI regulation",
+            "values": [
+              "SOC 2 Type II, ISO 27001, ISO 42001, GDPR, CCPA, EU AI Act",
+              "SOC 2, ISO 27001, GDPR"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "steps": {
+    "lead": "Import TestRail",
+    "title": "in one click",
+    "body": "Enter your TestRail host and API key, pick one or more projects, and Test Manager imports them. You get an email when the import is done."
+  },
+  "rows": [
+    {
+      "title": "AI test authoring built in",
+      "body": "Generate cases from text, PDFs, images, audio, video, and Jira tickets. The AI drafts positive, negative, and edge scenarios in seconds, and every generated case is versioned.",
+      "media": "kane"
+    },
+    {
+      "title": "Manual and automated in one cycle",
+      "body": "Scripted runs, exploratory sessions, and CI results land in the same cycle and dashboard, so a release view needs no CSV exports from a second tool.",
+      "media": "kane"
+    },
+    {
+      "title": "Enterprise controls included",
+      "body": "SOC 2 Type II, ISO 27001, GDPR, and CCPA, with SAML or OIDC single sign-on, role-based access, audit trails, and a private cloud option.",
+      "media": "kane"
+    }
+  ],
+  "reviews": {
+    "lead": "Why teams choose",
+    "title": "TestMu AI over TestRail"
+  },
+  "faq": [
+    {
+      "q": "Can I migrate my TestRail projects to TestMu AI?",
+      "a": "Yes. Connect with your TestRail API key and import one or more projects in one click. The TestRail migration guide covers each step."
+    },
+    {
+      "q": "How does TestMu AI pricing compare with TestRail?",
+      "a": "Test Manager Premium costs $49 per seat per month, billed annually, with AI test case generation included. TestRail Professional is $39 per user, but test case versioning needs TestRail Enterprise at $78 per user."
+    },
+    {
+      "q": "Is TestMu AI ready for enterprise QA teams?",
+      "a": "Yes. The platform is SOC 2 Type II and ISO 27001 certified, supports SAML and OIDC single sign-on, and logs every create, update, and execution in an audit trail."
+    },
+    {
+      "q": "Does TestMu AI run the tests as well?",
+      "a": "Yes. Manual cases launch live sessions on real browsers and 50,000+ real devices, and automated suites run on HyperExecute, up to 70% faster than traditional grids."
+    },
+    {
+      "q": "Which is better, TestRail or TestMu AI?",
+      "a": "TestRail stores and tracks test cases while execution happens in other tools. TestMu AI Test Manager adds built-in AI authoring and runs cases on its own browser, device, and HyperExecute cloud, so plans, runs, and defects stay in one place."
+    }
+  ],
+  "close": {
+    "title": "Move your TestRail suite to TestMu AI",
+    "body": "Talk to our team to plan the import and set up your first test cycle.",
+    "primary": "Contact Sales",
+    "secondary": "Book a Demo"
+  }
+}

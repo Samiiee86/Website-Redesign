@@ -1,0 +1,51 @@
+{
+  "meta": {
+    "title": "Online browser testing on desktop and mobile | TestMu AI",
+    "description": "Easily perform online browser testing for a seamless experience across 50,000+ real devices, browsers and OS."
+  },
+  "hero": {
+    "title": "Online browser testing on desktop and mobile",
+    "body": "Easily perform online browser testing for seamless experience across 50,000+ real devices, browsers and OS.",
+    "media": "cbt"
+  },
+  "rows": [
+    {
+      "title": "Integrated native developer tools for debugging",
+      "body": "Be it Chrome, Safari, Microsoft Edge, Yandex or even mobile browsers, every browser on TestMu AI cloud comes with pre-installed native developer tools to help you debug.",
+      "media": "cbt"
+    },
+    {
+      "title": "File upload capability in online browser testing",
+      "body": "Simply upload your required file (txt, pdf, doc, xls, docx, xlsx) using Google Drive or any data storage cloud and open it in the remote VM. After downloading the file, it would be available for browser testing.",
+      "media": "cbt"
+    },
+    {
+      "title": "Online browser test with extensions",
+      "body": "The pre-loaded extension feature lets you add Chrome extensions to the test environment before initiating a session. This way, you won't need to log in and add extensions repeatedly inside virtual machines.",
+      "media": "cbt"
+    },
+    {
+      "title": "Accessibility browser testing",
+      "body": "Harness the power of Screen Reader for Windows and Mac sessions to test digital content accessibility and visual recognition of your websites. Test your website and web apps on TestMu AI to ensure accessibility for a seamless user experience.",
+      "media": "cbt"
+    }
+  ],
+  "features": {
+    "lead": "Key features of",
+    "title": "TestMu AI online browser testing",
+    "items": [
+      { "icon": "Smartphone", "name": "Test on real device cloud", "body": "For the most accurate test results, run your cross-browser testing across a variety of real Android and iOS devices." },
+      { "icon": "Globe", "name": "3000+ combinations of browsers", "body": "Check cross browser compatibility on legacy to latest versions of browsers on any device in any OS." },
+      { "icon": "Lock", "name": "Test staging and localhost webpages", "body": "Access browsers online to test your locally hosted web apps through TestMu AI Tunnel." },
+      { "icon": "ShieldCheck", "name": "Enterprise-grade security", "body": "Secure cloud-based testing platform certified by leading regulatory bodies including HIPAA, GDPR, CSA, CCPA and BSI, ISO." },
+      { "icon": "Plug", "name": "120+ integrations", "body": "Integrate effortlessly with your testing stack through a wide array of 120+ out-of-the-box integrations." },
+      { "icon": "MapPin", "name": "Geolocation testing", "body": "Test your website from different geoIPs to make sure your users get the perfect experience across all locations." }
+    ]
+  },
+  "close": {
+    "title": "Start testing with TestMu AI today",
+    "body": "Get access to solutions built on enterprise-grade security, privacy, and compliance.",
+    "primary": "Contact Sales",
+    "secondary": "Book a Demo"
+  }
+}

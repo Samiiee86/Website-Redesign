@@ -18,6 +18,13 @@ export default defineConfig({
             return [`product-${slug}`, resolve(__dirname, `${slug}.html`)]
           }),
         ),
+        // the /lp/ ad pages built from data (src/lp/data/<slug>.json)
+        ...Object.fromEntries(
+          readdirSync(resolve(__dirname, 'src/lp/data')).map((f) => {
+            const slug = f.replace(/\.json$/, '')
+            return [`lp-${slug}`, resolve(__dirname, `lp/${slug}.html`)]
+          }),
+        ),
         main: resolve(__dirname, 'index.html'),
         options: resolve(__dirname, 'options.html'),
         // library.html shows each building block on its own

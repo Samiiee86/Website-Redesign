@@ -1,0 +1,71 @@
+{
+  "meta": {
+    "title": "#1 agent testing platform | TestMu AI",
+    "description": "World's first platform specifically built to validate AI agent behavior across conversation flows, audit logging, security research, and more."
+  },
+  "hero": {
+    "title": "#1 agent testing platform",
+    "body": "Deploy autonomous AI evaluators to test your chatbots, voice assistants, and calling agents for hallucinations, bias, toxicity, compliance, and more.",
+    "media": "at"
+  },
+  "rows": [
+    {
+      "title": "An AI agent for testing AI agents",
+      "body": "AI agents don't produce the same output twice. Agent testing deploys an AI evaluator that engages your agent like a real user, scoring every response for accuracy, safety, and compliance.",
+      "checks": [
+        "Detect hallucinations and fabricated claims automatically.",
+        "Uncover bias across demographics and personas.",
+        "Screen for toxicity and compliance violations."
+      ],
+      "media": "at"
+    },
+    {
+      "title": "Validate your AI agents from your terminal",
+      "body": "Use agent-testing-cli to trigger agent evaluations directly from your terminal. Connect your AI agent and get scored results across nine quality dimensions including bias detection, hallucination, context awareness, and more.",
+      "media": "at"
+    },
+    {
+      "title": "True multi-modal understanding",
+      "body": "Go beyond text. Define detail requirements, or upload PRDs of diverse inputs like images, audio, and video to help gauge expected output of the agent under test, mirroring real-world scenarios.",
+      "media": "at"
+    },
+    {
+      "title": "Autonomous test scenario generation",
+      "body": "Access the library of hundreds of scenarios or create custom scenarios to help judge the agent under test, including:",
+      "checks": [
+        "Personality tone agent",
+        "Data privacy agent",
+        "Intent recognition agent and more"
+      ],
+      "media": "at"
+    }
+  ],
+  "features": {
+    "lead": "Built for every layer",
+    "title": "of agent testing",
+    "items": [
+      { "icon": "LayoutGrid", "name": "Project and environment management", "body": "Create agents, manage test environments, and scope variables with bulk creation support." },
+      { "icon": "Users", "name": "Test profiles and personas", "body": "Inject reusable key-value test data (string, JSON, boolean). Utilize a pre-built or custom persona library for targeted scenario execution." },
+      { "icon": "ListChecks", "name": "Validation criteria", "body": "Define custom, evidence-based pass/fail rules per scenario with High/Medium/Low confidence tracking." },
+      { "icon": "ShieldCheck", "name": "Security and infrastructure", "body": "Execute via TestMu AI's HyperExecute with optional secure tunnels for firewall-restricted agents." },
+      { "icon": "Clock", "name": "Scheduling engine", "body": "Automate runs using preset frequencies or full custom cron expressions with IANA timezone support." },
+      { "icon": "ChartBar", "name": "Observability and reporting", "body": "Monitor test runs with unified dashboards, exportable reports, and real-time pass/fail trends across agents and environments." }
+    ]
+  },
+  "reviews": {
+    "lead": "Some love from",
+    "title": "our customers"
+  },
+  "faq": [
+    { "q": "What is agent testing?", "a": "Agent testing refers to a testing approach where two or more AI agents interact with each other in a controlled environment to simulate real-world scenarios. This type of testing is used to evaluate how AI systems or agents, such as chatbots or virtual assistants, perform when they communicate or work together. The goal is to test their ability to understand, react to, and collaborate with each other in complex, dynamic environments, ensuring they can operate effectively in various use cases." },
+    { "q": "What is a testing agent?", "a": "An agent is a software component or module that functions autonomously to carry out specific testing tasks. These tasks may involve executing test scripts, gathering data, and generating reports." },
+    { "q": "What is agentic testing?", "a": "Agentic testing leverages autonomous AI agents to autonomously generate, execute, and refine tests throughout the entire software testing lifecycle." },
+    { "q": "What are the tech stack powering these AI capabilities for agent testing? Are these your or third-party models?", "a": "The AI capabilities are powered by a combination of third-party models and a sophisticated in-house agentic framework. Core AI models: the system is primarily built upon multiple large language models (LLMs). The agents use these models for their core reasoning and generation tasks." }
+  ],
+  "close": {
+    "title": "TestMu AI for enterprise",
+    "body": "Get access to solutions built on enterprise-grade security, privacy, and compliance.",
+    "primary": "Contact Sales",
+    "secondary": "Book a Demo"
+  }
+}

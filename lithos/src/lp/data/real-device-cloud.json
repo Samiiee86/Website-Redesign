@@ -1,0 +1,84 @@
+{
+  "meta": {
+    "title": "Test across 50,000+ real devices instantly | TestMu AI",
+    "description": "Test your native app and website on real iOS and Android devices hosted on the cloud. TestMu AI is a convenient, cost-effective and centralised solution for running realtime and automated test on real device cloud."
+  },
+  "hero": {
+    "title": "Test across 50,000+ real devices instantly",
+    "body": "Test and debug on 50,000+ real Android & iOS devices - no lab maintenance, no guesswork, just faster, reliable releases.",
+    "media": "rdc"
+  },
+  "rows": [
+    {
+      "title": "Test on real Android and iOS devices on cloud",
+      "body": "No emulators. No waitlists. Test on real Android and iOS devices with all sensors, OS versions, and form factors covered.",
+      "checks": [
+        "Test instantly on real devices",
+        "Supports manual & automated testing",
+        "Detailed logs and video recordings"
+      ],
+      "media": "rdc"
+    },
+    {
+      "title": "Run web and mobile test automation on real devices",
+      "body": "Run tests at scale on real devices with Appium, XCUITest, Espresso, and more. Connect to your CI/CD pipeline and deploy with speed and confidence",
+      "media": "mat"
+    },
+    {
+      "title": "Inspect mobile apps with intelligent UI Inspector",
+      "body": "Debug native apps using advanced UI inspection capabilities to quickly fix app issues related to layout, functionality, and responsiveness.",
+      "checks": [
+        "Reliable custom XPath",
+        "Effortless app relaunch",
+        "Inspect hybrid applications easily"
+      ],
+      "media": "rdc"
+    }
+  ],
+  "features": {
+    "lead": "Test on real devices",
+    "title": "with efficiency and speed",
+    "items": [
+      {
+        "icon": "Wrench",
+        "name": "Pre-installed DevTools",
+        "body": "Use faster DevTools to debug mobile apps across multiple devices with different screen sizes"
+      },
+      {
+        "icon": "Signal",
+        "name": "Network throttling",
+        "body": "Ensure seamless user experience by checking your app's responsiveness on various network profiles, such as 3G, 4G, 5G etc"
+      },
+      {
+        "icon": "Rocket",
+        "name": "Quick app uploads",
+        "body": "Install multiple apps in one session and easily upload .aab, .apk, .ipa files, or install directly from the Play Store/App Store"
+      },
+      {
+        "icon": "Languages",
+        "name": "Multiple locale support",
+        "body": "Ensure your app supports multiple locales to provide a seamless user experience for diverse language and regional settings"
+      },
+      {
+        "icon": "MapPin",
+        "name": "Geolocation testing",
+        "body": "Test your website or mobile app from different geoIPs to make sure your users get the perfect experience across all locations"
+      },
+      {
+        "icon": "KeyRound",
+        "name": "Biometric authentication",
+        "body": "Test biometric authentication in your app with our Beta - Secure and streamline user verification"
+      }
+    ]
+  },
+  "reviews": {
+    "lead": "Some love from",
+    "title": "our customers"
+  },
+  "close": {
+    "title": "Test on real devices, ship with confidence",
+    "body": "Get access to solutions built on enterprise-grade security, privacy, and compliance.",
+    "primary": "Contact Sales",
+    "secondary": "Book a Demo"
+  }
+}

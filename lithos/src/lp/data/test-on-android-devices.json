@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "title": "Test your apps across Android devices | TestMu AI",
+    "description": "Perform android device test on TestMu AI real device cloud online. Test and release your android apps and websites with confidence."
+  },
+  "hero": {
+    "title": "Test your apps across Android devices",
+    "body": "Test your apps and websites on real 50,000+ Android devices and browsers including legacy to latest models from Samsung, OnePlus, Xiaomi, Oppo, Vivo and more.",
+    "note": "Test on latest Samsung Galaxy S26 and Android 17",
+    "media": "rdc"
+  },
+  "rows": [
+    {
+      "title": "Instant access to real Android devices online",
+      "body": "Run at scale automation tests on our online Appium grid or debug your web and mobile apps manually on the most powerful Android device cloud. Get instant access to real Android devices online. No installation, no configuration required.",
+      "media": "rdc"
+    },
+    {
+      "title": "Android devices for web testing online",
+      "body": "Perform cross browser testing on real android devices online. Ditch android browser emulator and test your website on cloud with real android devices.",
+      "media": "rdc"
+    },
+    {
+      "title": "Native app testing on real Android devices",
+      "body": "Perform native app testing on real android smartphones and tablets. Test the functionality, UI, and other features of your application on 50,000+ real android device environments. Test on all latest and legacy versions of the android OS.",
+      "media": "rdc"
+    },
+    {
+      "title": "Appium automated testing on Android device cloud",
+      "body": "Run mobile test with Appium and catch bugs early by testing your native apps and mobile websites on a vast range of real Android devices. Scale effortlessly with our cloud-based Android Appium grid, available at the click of a button.",
+      "media": "mat"
+    }
+  ],
+  "reviews": {
+    "lead": "Some love from",
+    "title": "our customers"
+  },
+  "close": {
+    "title": "Start testing with TestMu AI today",
+    "body": "Get access to solutions built on enterprise-grade security, privacy, and compliance.",
+    "primary": "Contact Sales",
+    "secondary": "Book a Demo"
+  }
+}

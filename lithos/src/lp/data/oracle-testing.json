@@ -1,0 +1,80 @@
+{
+  "meta": {
+    "title": "Automate Oracle testing with KaneAI Agent | TestMu AI",
+    "description": "Automate Oracle Cloud, EBS, HCM, SCM, and ERP testing in plain English. Run across 3,000+ browsers and 50,000+ real devices. No scripting required."
+  },
+  "hero": {
+    "title": "Automate Oracle testing with KaneAI Agent",
+    "body": "Automate Oracle Cloud, EBS, HCM, SCM, and ERP testing in plain English. Run across 3,000+ browsers and 50,000+ real devices. No scripting required.",
+    "media": "kane"
+  },
+  "steps": {
+    "lead": "How to get started with",
+    "title": "Oracle testing on KaneAI",
+    "body": "Sign up and connect your Oracle environment, describe your Oracle workflow in plain English, then run your full Oracle regression suite in parallel across 3,000+ browsers and real devices before every update."
+  },
+  "rows": [
+    {
+      "title": "One platform for every Oracle app",
+      "body": "Test Oracle Cloud Fusion, EBS, HCM, SCM, CRM, and ERP from a single automated testing platform.",
+      "checks": [
+        "Validate full Oracle ERP business processes across modules, integrations, and third-party connections in one automated flow.",
+        "Test Oracle HCM, SCM, CRM, Financials, and Manufacturing simultaneously across sandboxes to production.",
+        "Test Oracle REST and SOAP API endpoints in the same flow as your UI tests without switching tools."
+      ],
+      "media": "kane"
+    },
+    {
+      "title": "Catch regressions before every Oracle update",
+      "body": "KaneAI runs full regression suites against staging so you catch issues before production.",
+      "checks": [
+        "Day-one staging tests before updates go live",
+        "Self-healing tests when modules change",
+        "End-to-end regression from sandbox to production"
+      ],
+      "media": "kane"
+    },
+    {
+      "title": "Keep your Oracle test suite healthy automatically",
+      "body": "KaneAI surfaces failure trends, root causes, and release readiness signals so your team knows exactly what needs attention before every Oracle deployment.",
+      "checks": [
+        "AI-powered root cause analysis on every failure",
+        "Real-time test reporting and dashboards",
+        "Flaky test detection and automatic flagging"
+      ],
+      "media": "kane"
+    }
+  ],
+  "features": {
+    "lead": "Oracle validation,",
+    "title": "from sandbox to production",
+    "items": [
+      { "icon": "MessageSquare", "name": "Plain-English test authoring", "body": "Describe any Oracle workflow in plain English. KaneAI writes the full test sequence across Cloud Fusion, EBS, HCM, and ERP automatically." },
+      { "icon": "RefreshCw", "name": "Auto-healing", "body": "Auto-healing AI agents adapt when Oracle modules change after a patch or update, cutting test maintenance." },
+      { "icon": "Video", "name": "Rich execution evidence", "body": "Access screenshots, logs, network traces, and video recordings to accelerate root cause analysis on every Oracle failure." },
+      { "icon": "Layers", "name": "Full module coverage", "body": "Test Oracle ERP, HCM, SCM, CRM, Financials, and Manufacturing including third-party integrations in one automated flow." },
+      { "icon": "GitBranch", "name": "Quarterly update testing", "body": "Run full Oracle regression suites against staging environments before every quarterly update goes live." },
+      { "icon": "Lock", "name": "Secure tunnel", "body": "Connect to Oracle Cloud, EBS, and on-premise environments via encrypted tunneling with no infrastructure overhead." }
+    ]
+  },
+  "reviews": {
+    "lead": "What engineering teams",
+    "title": "say about TestMu AI"
+  },
+  "faq": [
+    { "q": "What is Oracle testing?", "a": "Oracle testing is the process of validating the functionality, performance, and reliability of Oracle-based applications such as Oracle Cloud, EBS, HCM, SCM, and ERP. It ensures that business-critical workflows operate correctly. Testing is especially important after updates, patches, or configuration changes." },
+    { "q": "What are the best Oracle testing tools?", "a": "The best Oracle testing tools include platforms like KaneAI, Tricentis Tosca, Opkey, and ACCELQ, which support end-to-end automation for Oracle Cloud, EBS, and ERP systems. KaneAI stands out as an AI-powered testing agent that enables natural language test creation and self-healing automation. These tools help reduce manual effort, improve test accuracy, and scale testing across complex enterprise Oracle environments." },
+    { "q": "What is Oracle automated testing?", "a": "Oracle automated testing uses automation tools to execute test cases without manual intervention. It helps validate business workflows quickly and consistently. This approach reduces testing time, improves coverage, and ensures stability after frequent Oracle updates." },
+    { "q": "How do you test Oracle EBS applications?", "a": "Testing Oracle EBS applications involves validating key business processes like finance, HR, and supply chain operations. It includes functional testing, regression testing, and data validation. The goal is to ensure that workflows remain accurate and reliable after system changes." },
+    { "q": "What is Oracle Cloud testing?", "a": "Oracle Cloud testing focuses on validating applications running on Oracle Cloud platforms such as ERP, HCM, and SCM. It ensures that updates, integrations, and configurations do not disrupt critical business functions. This helps maintain system stability and performance." },
+    { "q": "Why automate Oracle testing?", "a": "Automating Oracle testing reduces manual effort and minimizes human error. It enables faster testing cycles and improves test coverage across applications. This is crucial for organizations managing frequent Oracle updates and complex business workflows." },
+    { "q": "What is a test oracle in software testing?", "a": "A test oracle is a mechanism used to determine whether a test has passed or failed. It compares the actual output of a system with the expected result. Test oracles can be based on requirements, business rules, or predefined data." },
+    { "q": "What is functional testing in Oracle applications?", "a": "Functional testing in Oracle applications ensures that all features and workflows work according to business requirements. It validates processes such as order management, payroll, and procurement. This helps ensure the system behaves as expected for end users." }
+  ],
+  "close": {
+    "title": "TestMu AI for enterprise",
+    "body": "Get access to solutions built on enterprise-grade security, privacy, and compliance.",
+    "primary": "Contact Sales",
+    "secondary": "Book a Demo"
+  }
+}

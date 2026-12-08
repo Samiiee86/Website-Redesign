@@ -1,0 +1,88 @@
+{
+  "meta": {
+    "title": "#1 Salesforce test automation tool: KaneAI | TestMu AI",
+    "description": "KaneAI Agent authors, executes and auto-heals Salesforce tests across Selenium, Playwright, Cypress, Appium & more. 90% less maintenance."
+  },
+  "cta": "Try KaneAI now",
+  "hero": {
+    "title": "#1 Salesforce test automation tool: KaneAI",
+    "body": "KaneAI Agent authors, executes and auto-heals Salesforce tests across Selenium, Playwright, Cypress, Appium & more. 90% less maintenance.",
+    "media": "kane"
+  },
+  "logos": {
+    "lead": "Run Salesforce tests on any",
+    "title": "open source framework",
+    "body": "KaneAI is not limited to one framework. Generate and execute your Salesforce test scripts across the open source frameworks your team already uses. Works across 15+ languages including Java, Python, JavaScript and C#, on TestMu AI infrastructure with zero setup.",
+    "items": [
+      { "name": "Selenium", "logo": "https://assets.testmuai.com/resources/images/agents/Selenium.svg", "body": "Run Salesforce test scripts on Selenium." },
+      { "name": "Playwright", "logo": "https://assets.testmuai.com/resources/images/agents/Playwright.svg", "body": "Run Salesforce test scripts on Playwright." },
+      { "name": "Appium", "logo": "https://assets.testmuai.com/resources/images/agents/Appium.svg", "body": "Run Salesforce test scripts on Appium." },
+      { "name": "Cypress", "logo": "https://assets.testmuai.com/resources/images/agents/Cypress.svg", "body": "Run Salesforce test scripts on Cypress." }
+    ]
+  },
+  "rows": [
+    {
+      "title": "Automate testing across every Salesforce cloud",
+      "body": "From Sales Cloud to CPQ, KaneAI covers every Salesforce Cloud in a single automated test suite.",
+      "checks": [
+        "Full coverage across Sales Cloud, Service Cloud, CPQ and Experience Cloud",
+        "Test UI, API and data layers in one automated flow",
+        "End to end regression from sandbox to production"
+      ],
+      "media": "kane"
+    },
+    {
+      "title": "Salesforce test automation that actually works",
+      "body": "Dynamic IDs, Shadow DOM and MFA break standard scripts after every Salesforce release. KaneAI handles all of it automatically.",
+      "checks": [
+        "Dynamic IDs and Shadow DOM break standard locators",
+        "MFA handled natively without workarounds",
+        "Prebuilt support for lead conversion and approval processes",
+        "Tests generated automatically from plain English"
+      ],
+      "media": "kane"
+    },
+    {
+      "title": "Salesforce automation tests that survive every release",
+      "body": "KaneAI prevents Salesforce tests from breaking in the first place.",
+      "checks": [
+        "AI-native auto-healing when Salesforce UI changes",
+        "Metadata-aware locators for Shadow DOM and dynamic IDs",
+        "SFDC-specific dynamic wait times eliminate false failures"
+      ],
+      "media": "kane"
+    }
+  ],
+  "features": {
+    "lead": "Salesforce validation,",
+    "title": "from sandbox to production",
+    "items": [
+      { "icon": "Layers", "name": "Dynamic ID and Shadow DOM handling", "body": "KaneAI uses Salesforce metadata and APIs for seamless adaptability when elements change." },
+      { "icon": "RefreshCw", "name": "Auto-healing", "body": "Auto-healing AI agents adapt to UI changes and cut 90% test maintenance." },
+      { "icon": "Lock", "name": "Secure tunnel", "body": "Securely connect to Salesforce environments with encrypted tunneling for safe, compliant testing." },
+      { "icon": "Workflow", "name": "Custom workflows and automations", "body": "Test standard features, custom components, and integrations with intelligent AI automation." },
+      { "icon": "Video", "name": "Rich execution evidence", "body": "Access screenshots, logs, network traces, and video recordings to accelerate root cause analysis." },
+      { "icon": "Cloud", "name": "Salesforce upgrade testing", "body": "Ensure apps maintain performance and reliability after every Salesforce Tri-Annual Release or update." }
+    ]
+  },
+  "reviews": {
+    "lead": "Why teams choose",
+    "title": "TestMu AI"
+  },
+  "faq": [
+    { "q": "What is Salesforce test automation?", "a": "Salesforce test automation uses tools and frameworks to automatically validate Salesforce applications including UI, APIs, flows, Apex code, and integrations. KaneAI takes this further by letting teams author Salesforce automation tests in natural language and execute them across Selenium, Playwright, Cypress, and Appium with AI-native auto-healing." },
+    { "q": "Which open source frameworks can I use for Salesforce test automation?", "a": "You can use Selenium, Playwright, Cypress, and Appium for Salesforce test automation. KaneAI supports all of these frameworks and lets you generate Salesforce test scripts across them in natural language without writing code manually." },
+    { "q": "Why does Salesforce test automation keep breaking?", "a": "Salesforce test automation breaks primarily because of dynamic element IDs, Shadow DOM in Lightning components, MFA blocking standard login flows, and three annual platform releases that change UI and metadata. KaneAI handles all of these automatically using AI-native locator strategies and auto-healing." },
+    { "q": "How does KaneAI handle Shadow DOM in Salesforce automation testing?", "a": "KaneAI uses Salesforce metadata and AI-powered locator strategies to navigate Shadow DOM in Salesforce Lightning components automatically. Your test scripts do not break when elements change because KaneAI resolves dynamic IDs and Shadow DOM at runtime." },
+    { "q": "Can I automate testing across multiple Salesforce Clouds?", "a": "Yes. KaneAI supports automated testing across Sales Cloud, Service Cloud, CPQ, Experience Cloud, and more. You can test UI, APIs, and data layers across all Salesforce Clouds in a single automated flow." },
+    { "q": "How does KaneAI integrate with CI/CD pipelines for Salesforce automation?", "a": "KaneAI integrates with Jenkins, GitHub Actions, Azure DevOps, and other CI/CD tools. You can trigger Salesforce automation test runs as part of your deployment pipeline and get release readiness signals before every production deployment." },
+    { "q": "What is AI-native auto-healing in Salesforce test automation?", "a": "AI-native auto-healing means KaneAI automatically detects and fixes broken test locators when Salesforce UI changes after a release. Your test suite stays healthy without any manual intervention, cutting test maintenance by up to 90%." },
+    { "q": "How does KaneAI improve Salesforce automation test stability?", "a": "KaneAI improves Salesforce automation test stability through SFDC-specific dynamic wait times, metadata-aware locator strategies, AI-native auto-healing, and flaky test detection. Together these eliminate false failures and ensure consistent results across every Salesforce release." }
+  ],
+  "close": {
+    "title": "Run your Salesforce test automation with KaneAI Agent",
+    "body": "KaneAI Agent generates, executes and auto-heals your Salesforce automation tests across Selenium, Playwright, Cypress and Appium. Automatically.",
+    "primary": "Contact Sales",
+    "secondary": "Book a Demo"
+  }
+}

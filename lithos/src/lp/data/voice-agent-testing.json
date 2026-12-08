@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "title": "Test AI voice agents across every call | TestMu AI",
+    "description": "Test AI voice agents, audio chatbots, and inbound and outbound phone agents. Score conversations on 9 quality metrics and calls on 40+ telephony metrics with TestMu AI."
+  },
+  "hero": {
+    "title": "Test AI voice agents across every call",
+    "body": "Deploy autonomous evaluators that test your audio chatbots, inbound phone agents, and outbound dialers, scoring conversations on 9 quality metrics and calls on 40+ telephony metrics, then handing you a clear go-live verdict.",
+    "media": "at"
+  },
+  "rows": [
+    {
+      "title": "Voice agent testing",
+      "body": "Evaluate audio chatbot conversations against the same 9 quality metrics as chat, conducted via generated WAV audio instead of text across real multi-turn exchanges.",
+      "checks": [
+        "9 quality metrics: score bias, hallucination, completeness, context awareness, response quality, conversation flow, user satisfaction, and file handling on every turn.",
+        "Same workflow, WAV audio: ingest PDFs and text or connect Confluence, Jira, and GitHub, auto-generate scenarios, then test via generated WAV audio with real-time streaming.",
+        "Go-live assessment: get a Green, Yellow, or Red production-readiness verdict with customizable 0-100% pass/fail thresholds."
+      ],
+      "media": "at"
+    },
+    {
+      "title": "Inbound phone agent testing",
+      "body": "Test voice agents that receive calls with live pre-evaluation calls and post-evaluation analysis of production recordings, scored across 40+ telephony metrics.",
+      "checks": [
+        "Live test calls: simulate live customer traffic with speaker-identified transcripts and DTMF keypad detection on every call.",
+        "40+ call metrics: measure latency, words per minute, FCR, intent recognition, CSAT, containment rate, and STT accuracy.",
+        "Production recording analysis: batch-upload historical MP3/WAV recordings with transcripts for automated speaker-identified playback and scoring."
+      ],
+      "media": "at"
+    },
+    {
+      "title": "Outbound phone agent testing",
+      "body": "Evaluate voice agents that make calls with dedicated outbound number pooling and passive monitoring that never disrupts a live conversation.",
+      "checks": [
+        "Outbound number pool: reserve masked outbound numbers with 20+ country-code support for realistic dialing scenarios.",
+        "Passive listening mode: monitor live outbound calls for QA without interrupting the agent or the caller.",
+        "Voice and noise simulation: pick from a voice library with multiple accents, apply 15 background-noise presets, and set call-flow controls like max duration and response timing."
+      ],
+      "media": "at"
+    }
+  ],
+  "features": {
+    "lead": "Built on universal",
+    "title": "testing foundations",
+    "items": [
+      { "icon": "LayoutGrid", "name": "Project and environment management", "body": "Create agents, manage test environments, and scope variables with bulk creation support." },
+      { "icon": "Users", "name": "Test profiles and personas", "body": "Inject reusable key-value test data (string, JSON, boolean) and use a pre-built or custom persona library for targeted scenarios." },
+      { "icon": "ListChecks", "name": "Validation criteria", "body": "Define custom, evidence-based pass/fail rules per scenario with High/Medium/Low confidence tracking." },
+      { "icon": "ShieldCheck", "name": "Security and infrastructure", "body": "Run audio voice agent tests on HyperExecute with an optional tunnel for firewalled agents. Phone tests use real calls." },
+      { "icon": "Clock", "name": "Scheduling engine", "body": "Automate call runs using preset frequencies or full custom cron expressions with IANA timezone support." },
+      { "icon": "CircleCheck", "name": "Go-live assessment", "body": "Get a Green, Yellow, or Red verdict from four weighted dimensions with AI-powered failure-pattern analysis and prioritized action items." }
+    ]
+  },
+  "reviews": {
+    "lead": "Some love from",
+    "title": "our customers"
+  },
+  "faq": [
+    { "q": "What is voice agent testing?", "a": "Voice agent testing validates AI agents that talk to people, from audio chatbots to inbound and outbound phone agents. It evaluates audio conversations against quality metrics like hallucination, context awareness, and conversation flow, and scores telephony calls on latency, intent recognition, speech-to-text accuracy, and more, before the agent ever reaches a customer." },
+    { "q": "What types of voice agents can I test?", "a": "You can test voice agents, inbound and outbound phone agents, and IVR systems. The Voice Agent tests audio chatbot conversations using generated WAV audio. The Inbound Phone Agent tests voice agents that receive calls. The Outbound Phone Agent tests voice agents that make calls, with dedicated number pooling and passive monitoring. The IVR Agent places calls to IVR systems. Phone caller and IVR agents are available once they are enabled for your organization." },
+    { "q": "What are the 9 quality metrics for voice agents?", "a": "Audio conversations are scored on the same nine metrics as chat: bias detection, hallucination detection, completeness, context awareness, response quality, conversation flow, user satisfaction (CSAT), file handling quality, and file generation accuracy. Each is customizable with 0-100% pass/fail thresholds. The same approach powers TestMu AI's agent testing across every modality." },
+    { "q": "How does TestMu AI test phone (telephony) voice agents?", "a": "Through two paradigms. Pre-evaluation places live test calls that simulate real inbound and outbound customer traffic, with passive monitoring and an outbound reservation pool. Post-evaluation batch-analyzes historical MP3/WAV recordings alongside transcripts, with automated speaker-identified playback and DTMF detection. Both score each call across 40+ metrics." },
+    { "q": "What audio and speech-to-text metrics are tracked?", "a": "Audio analytics include an average pitch tracker (normal range 85-300 Hz), a Voice Quality Index (0-5 composite scale, where below 2.5 is poor), and signal-to-noise ratio. Speech-to-text accuracy is mapped with precise mismatch example logging. Conversation dynamics such as average latency, words per minute, and talk/interruption ratios are tracked alongside accuracy metrics like FCR, intent recognition, and task completion." },
+    { "q": "What issues does automated detection flag?", "a": "Every call is scanned for issues and tagged automatically, including patchy audio, latency issues, hallucination in call flow, transcript issues, running in a loop, incorrect STT, interruption handling, number issues, background noise, no response, and blank or empty STT." },
+    { "q": "How does the Go-Live assessment work?", "a": "Each run produces a verdict: Green (score 80 or above) is ready for production, Yellow (65-79) is ready with caveats, and Red (below 65) is not ready. The score combines four equally weighted dimensions, namely functional completeness, quality standards, risk profile, and operational readiness, and is paired with a confidence level scaled to evaluation volume. AI-powered failure-pattern analysis provides prioritized action items, which you can track over time with test intelligence." }
+  ],
+  "close": {
+    "title": "The testing platform 2M+ developers chose. Now it's your turn",
+    "body": "Engineering teams at Microsoft, NVIDIA, Dashlane and 15,000+ more enterprises rely on TestMu AI for their automation testing.",
+    "primary": "Contact Sales",
+    "secondary": "Book a Demo"
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "meta": {
+    "title": "Automated end-to-end testing tool | TestMu AI",
+    "description": "Discover the ultimate end-to-end testing tools for seamless automation. Easily test web and mobile apps across multiple browsers and devices on TestMu AI's cloud platform."
+  },
+  "hero": {
+    "title": "Automated end-to-end testing tool",
+    "body": "Plan, author & execute E2E tests on the most reliable cloud testing platform to ensure flawless web & app performance across devices & browsers.",
+    "media": "kane"
+  },
+  "rows": [
+    {
+      "title": "Supercharge automation with KaneAI",
+      "body": "KaneAI is an AI native QA Agent-as-a-Service platform built using modern Large Language Models (LLMs). Unique approach to plan, author and evolve end to end tests using natural language.",
+      "media": "kane"
+    },
+    {
+      "title": "Blazing-fast test orchestration cloud",
+      "body": "Next-gen, blazing fast testing cloud to accelerate your test execution up to 70% than traditional cloud grids. Experience the speed of local testing.",
+      "media": "he"
+    },
+    {
+      "title": "AI-native test automation cloud",
+      "body": "End-to-end automation with an AI-native testing cloud. Scale test configurations effortlessly, test across 50,000+ real devices, and 50+ frameworks with parallel testing on Windows, Linux, and macOS.",
+      "media": "ac"
+    }
+  ],
+  "features": {
+    "lead": "Features that make",
+    "title": "your E2E testing stronger",
+    "items": [
+      {
+        "icon": "Layers",
+        "name": "Support all frameworks",
+        "body": "TestMu AI supports Selenium, Appium, Cypress, and multiple languages like Java, Python, and JavaScript for versatile testing."
+      },
+      {
+        "icon": "Globe",
+        "name": "3000+ browser combinations",
+        "body": "Test your web apps on browsers and devices ensure seamless user experience and catch compatibility issues before deployment."
+      },
+      {
+        "icon": "ChartBar",
+        "name": "Reports & insights",
+        "body": "Access detailed test reports, track real-time notifications, gain insights, and integrate analytics for custom reports."
+      },
+      {
+        "icon": "Code",
+        "name": "Multi language code export",
+        "body": "Allows you to seamlessly convert your automated tests into all major programming languages and testing frameworks."
+      },
+      {
+        "icon": "Zap",
+        "name": "Single click test execution",
+        "body": "Using seamless integration with HyperExecute. Run your tests in the most efficient manner, 70% faster than traditional cloud."
+      },
+      {
+        "icon": "Sparkles",
+        "name": "Test generation",
+        "body": "Effortlessly using natural language inputs, simplifying the testing process with intelligent automation."
+      }
+    ]
+  },
+  "reviews": {
+    "lead": "Some love from",
+    "title": "our customers"
+  },
+  "faq": [
+    {
+      "q": "What is visual regression testing?",
+      "a": "Visual regression test verifies the changes in the final representation of the website after any code changes have been pushed. Testing platform takes screenshots before and after code modification and compare them to visualize changes."
+    },
+    {
+      "q": "What are the benefits of visual regression testing?",
+      "a": "Visual regression test detects the visual changes and bugs generated from any code changes. It gives an assurance of bug detection and also ensures the best user interface to end user."
+    },
+    {
+      "q": "How can I automate with Selenium using TestMu AI?",
+      "a": "With the help of TestMu AI you can incorporate visual regression testing in your existing CI/CD pipeline. It not only saves time but ensure the detection of any possible human error. TestMu AI will generate the report with differences between screenshots taken before and after the code changes."
+    },
+    {
+      "q": "Why is visual testing important?",
+      "a": "Smart website UI testing ensures user interfaces meet the expected design and usability standards. Any visual defects or inconsistencies can impact the user experience and lead to frustration, reduced productivity, or even application abandonment."
+    },
+    {
+      "q": "What is visual UI testing?",
+      "a": "Visual UI testing, also known as user interface (UI) testing in software development is a method of ensuring that a web or mobile application appears to the end-user as it was originally intended."
+    },
+    {
+      "q": "What is the difference between UI and visual testing?",
+      "a": "Visual testing is a key component of ensuring that the user interface (UI) of the developed product appears as intended for users. It accomplishes this through several benefits: identifying defects or issues in the UI, detecting variations in the UI that do not match baseline snapshots, and uncovering usability problems."
+    }
+  ],
+  "close": {
+    "title": "Experience the power of unified testing cloud",
+    "body": "Get access to solutions built on enterprise-grade security, privacy, & compliance.",
+    "primary": "Contact Sales",
+    "secondary": "Book a Demo"
+  }
+}

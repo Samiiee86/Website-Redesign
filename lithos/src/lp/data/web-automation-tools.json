@@ -1,0 +1,70 @@
+{
+  "meta": {
+    "title": "Leading web automation testing tool | TestMu AI",
+    "description": "Perform browser automation testing on the most powerful cloud infrastructure. Leverage TestMu AI automation testing for faster, reliable and scalable experience on cloud."
+  },
+  "hero": {
+    "title": "Leading web automation testing tool",
+    "body": "Speed up your website launch with Website Automated Testing Tool. Test on 50,000+ browsers and devices using our automated testing tool for seamless performance without setup or maintenance.",
+    "media": "ac"
+  },
+  "logos": {
+    "lead": "Works with every",
+    "title": "test automation framework",
+    "body": "Point your Selenium, Playwright, Cypress, or Puppeteer suite at TestMu AI with one endpoint change. No rewrites, no migration.",
+    "items": [
+      { "name": "Selenium", "logo": "https://assets.testmuai.com/resources/images/selenium-automation-cloud.svg", "body": "Run tests across browsers in Java, Python, JS, and more." },
+      { "name": "Playwright", "logo": "https://assets.testmuai.com/resources/images/playwright-automation-cloud.svg", "body": "Cross-browser automation across Chromium, Firefox, and WebKit." },
+      { "name": "Puppeteer", "logo": "https://assets.testmuai.com/resources/images/puppeteer-automation-cloud.svg", "body": "Headless Chrome and Chromium automation via Node.js." },
+      { "name": "Cypress", "logo": "https://assets.testmuai.com/resources/images/cypress-automation-cloud.svg", "body": "End-to-end web app testing with real browser access." },
+      { "name": "Appium", "logo": "https://assets.testmuai.com/resources/images/appium-automation-cloud.svg", "body": "Automate native and hybrid apps on iOS and Android." },
+      { "name": "Espresso", "logo": "https://assets.testmuai.com/resources/images/espresso-automation-cloud.svg", "body": "Native Android UI tests with built-in synchronization." },
+      { "name": "XCUITest", "logo": "https://assets.testmuai.com/resources/images/xcuitest-automation-cloud.svg", "body": "Native UI test automation for iOS and macOS apps." },
+      { "name": "Jest", "logo": "https://assets.testmuai.com/resources/images/jest-automation-cloud.svg", "body": "Write and run JavaScript tests with built-in mocking and coverage." }
+    ]
+  },
+  "rows": [
+    {
+      "title": "Powerful features for test automation",
+      "body": "#1 automated website testing tool with 50,000+ different browsers and real devices. Highly scalable and reliable test infrastructure with zero flakiness.",
+      "media": "ac"
+    },
+    {
+      "title": "AI-native test automation cloud",
+      "body": "Optimize your test suite for robustness and reliability with an AI-native testing cloud for testing websites for automation.",
+      "checks": [
+        "Detect, retry, auto-heal, and RCA flaky tests",
+        "Use SmartWait to avoid timeout errors",
+        "AI-native CoPilot and test intelligence"
+      ],
+      "media": "ac"
+    },
+    {
+      "title": "World's first end to end testing assistant",
+      "body": "KaneAI is an advanced AI native platform built on modern large language models (LLMs). Unique approach to plan, author and evolve end to end tests using natural language.",
+      "media": "kane"
+    }
+  ],
+  "features": {
+    "lead": "Boost your website automation",
+    "title": "efficiency with TestMu AI Cloud",
+    "items": [
+      { "icon": "Monitor", "name": "Headless browser testing", "body": "Perform headless browser testing effortlessly on TestMu AI's cloud-based Selenium by enabling the desired capability for headless browsing." },
+      { "icon": "ChartBar", "name": "Test analytics", "body": "Effortlessly integrate data sources, craft insightful dashboards, and pinpoint quality issues with detailed Test Analytics and Observability Suite." },
+      { "icon": "Plug", "name": "120+ integrations", "body": "Easily integrate 120+ frameworks, codeless automation, project management tools, CI/CD plugins into TestMu AI with quick setup and thorough documentation." },
+      { "icon": "Lock", "name": "Tunnel for local testing", "body": "Test locally hosted or privately hosted web apps and web pages securely and encrypted with TestMu AI tunnel, designed for enterprise-ready testing." },
+      { "icon": "MapPin", "name": "Geolocation testing", "body": "TestMu AI comes with an out-of-the-box built-in IP and GPS based geolocation testing feature that enables you to test on 120+ country locations and regions." },
+      { "icon": "Headset", "name": "24x7 support", "body": "Got questions? Reach our 24/7 in-app chat or email support@testmuai.com for swift assistance, ensuring prompt resolution and support." }
+    ]
+  },
+  "reviews": {
+    "lead": "Some love from",
+    "title": "our customers"
+  },
+  "close": {
+    "title": "Start testing with TestMu AI today",
+    "body": "Get access to solutions built on enterprise-grade security, privacy, and compliance.",
+    "primary": "Contact Sales",
+    "secondary": "Book a Demo"
+  }
+}

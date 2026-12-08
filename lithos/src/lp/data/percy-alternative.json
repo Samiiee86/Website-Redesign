@@ -1,0 +1,122 @@
+{
+  "meta": {
+    "title": "The #1 alternative to Percy | TestMu AI",
+    "description": "Discover TestMu AI's SmartUI, the advanced Percy alternative with enhanced features, better support, and competitive pricing. Experience it free today."
+  },
+  "hero": {
+    "title": "The #1 alternative to Percy",
+    "body": "Fast, scalable, reliable and secure test orchestration and execution platform at the right price.",
+    "media": "vt"
+  },
+  "compare": {
+    "lead": "Modernize your test stack.",
+    "title": "Run tests faster, smarter",
+    "body": "We've reimagined the test execution and orchestration needs to help customers of all sizes be more successful. TestMu AI provides a scalable on-demand testing infrastructure for customers to run their tests at any point in the development cycle.",
+    "rival": "Percy",
+    "groups": [
+      {
+        "label": "Visual testing",
+        "rows": [
+          {
+            "name": "Annotations",
+            "values": [
+              true,
+              false
+            ]
+          },
+          {
+            "name": "PDF comparison",
+            "values": [
+              true,
+              false
+            ]
+          },
+          {
+            "name": "Figma support",
+            "values": [
+              true,
+              false
+            ]
+          },
+          {
+            "name": "Smart baseline",
+            "values": [
+              true,
+              false
+            ]
+          },
+          {
+            "name": "Component testing (Storybook)",
+            "values": [
+              "2X faster",
+              true
+            ]
+          },
+          {
+            "name": "AI based insights",
+            "values": [
+              "Advanced",
+              "Limited"
+            ]
+          },
+          {
+            "name": "Cost",
+            "values": [
+              "Up to 50% cost saving",
+              false
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rows": [
+    {
+      "title": "Deliver visually perfect digital experience",
+      "body": "TestMu AI's Visual Regression Cloud ensures that the visual appearance and functionality of your web applications remain consistent and error-free, ultimately improving the digital experience and business performance.",
+      "checks": [
+        "Ensure consistent layouts, designs and functionality of apps",
+        "Automated Visual Regression tests on 50,000+ different desktop and real devices",
+        "Perform Pixel-to-Pixel Image and DOM comparison",
+        "Integrate with your CI/CD pipeline and trigger visual regression tests on every deployment"
+      ],
+      "media": "vt"
+    }
+  ],
+  "reviews": {
+    "lead": "Some love from",
+    "title": "our customers"
+  },
+  "faq": [
+    {
+      "q": "What is Percy?",
+      "a": "Percy helps teams automate visual testing. It captures screenshots, compares them against the baseline, and highlights visual changes. This allows teams to deploy code changes with confidence, knowing that they have visual coverage on every commit."
+    },
+    {
+      "q": "What is the best alternative to Percy?",
+      "a": "TestMu AI's SmartUI is the best alternative when it comes to BrowserStack's Percy. With SmartUI, you can perform visual regression testing in just one click and find Visual UI Regression bugs easily with the help of Smart Testing over 50,000+ different browsers, operating systems, and real device combinations."
+    },
+    {
+      "q": "Which is better, BrowserStack or TestMu AI?",
+      "a": "BrowserStack is a cloud-based testing tool for web and mobile applications. We can test a web application across multiple browsers, and Android and iOS mobile apps. TestMu AI, on the other hand, is faster, smarter with more capabilities than BrowserStack Automate. Its HyperExecute cloud is 70% faster than any traditional cloud grid. Exclusive on-premises selenium grid solutions for enterprises. In addition, it provides free lifetime access to the LT Browser."
+    },
+    {
+      "q": "Which is better, BrowserStack Live or TestMu AI Live?",
+      "a": "Both BrowserStack Live and TestMu AI live plans allow you to test your web application across 3000+ different browsers environment. However TestMu AI Live plan comes with additional features. All TestMu AI plans come with features like geolocation testing, and integrations with 120+ tools, whereas BrowserStack Live provides that only at 5+ parallel. In addition TestMu AI live comes with additional features like mobile app testing on emulators and simulators, free responsive testing with LT Browser, free tools like LT Debug and many more."
+    },
+    {
+      "q": "How good is Percy?",
+      "a": "Percy is a cloud-based visual testing tool but SmartUI is the best alternative because of its out-of-the-box features."
+    },
+    {
+      "q": "What is better than BrowserStack?",
+      "a": "TestMu AI is the best alternative to BrowserStack. Attain better browser coverage by running tests across 3,000+ different browsers, devices, and operating systems online. TestMu AI provides a secure, scalable, and reliable cloud-based Selenium Grid that helps run Selenium tests at a faster pace."
+    }
+  ],
+  "close": {
+    "title": "Experience the power of unified testing cloud",
+    "body": "Get access to solutions built on enterprise-grade security, privacy, and compliance.",
+    "primary": "Contact Sales",
+    "secondary": "Book a Demo"
+  }
+}

@@ -1,0 +1,262 @@
+{
+  "meta": {
+    "title": "Pricing | TestMu AI",
+    "description": "Plans for KaneAI, live testing, automation, SmartUI and HyperExecute. Start free, move up when you need more."
+  },
+  "hero": {
+    "title": "The AI testing platform for your apps and AI agents",
+    "body": "Start free on every product. Move up when you need more agents, parallel tests and real devices.",
+    "media": "ac"
+  },
+  "plans": {
+    "lead": "Choose the right plan",
+    "title": "for your team",
+    "body": "Monthly prices, billed annually. Every product has a free plan.",
+    "groups": [
+      {
+        "name": "KaneAI",
+        "plans": [
+          {
+            "name": "Free trial",
+            "price": "$0",
+            "per": "7-day trial",
+            "cta": "Free Trial",
+            "items": [
+              "Author tests in plain English",
+              "Run on the TestMu AI cloud"
+            ]
+          },
+          {
+            "name": "KaneAI Starter",
+            "price": "$17",
+            "per": "/month",
+            "cta": "Choose Plan",
+            "body": "An agent authors a test case and generates automated test scripts. More agents author more test cases at once.",
+            "items": [
+              "Natural language test authoring",
+              "Export to code"
+            ]
+          },
+          {
+            "name": "KaneAI Pro",
+            "price": "$89",
+            "per": "/month",
+            "popular": true,
+            "cta": "Choose Plan",
+            "body": "More agents authoring in parallel for growing teams.",
+            "items": [
+              "Everything in Starter",
+              "More authoring agents"
+            ]
+          },
+          {
+            "name": "KaneAI Max",
+            "price": "$179",
+            "per": "/month",
+            "cta": "Choose Plan",
+            "body": "The most agents for teams that author at scale.",
+            "items": [
+              "Everything in Pro",
+              "Most authoring agents"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Live testing",
+        "plans": [
+          {
+            "name": "Free",
+            "price": "$0",
+            "per": "1 parallel test",
+            "cta": "Free Forever",
+            "items": [
+              "Live interactive testing on 200+ browser and OS combinations",
+              "Official Apple and Android emulators and simulators",
+              "5 real device sessions of 2 minutes a month"
+            ]
+          },
+          {
+            "name": "Virtual Live",
+            "price": "$15",
+            "per": "/month",
+            "cta": "Choose Plan",
+            "label": "Everything in Free, plus",
+            "items": [
+              "10,000+ browser and OS combinations",
+              "Geolocation testing across 150+ countries",
+              "Integrated debugging tools"
+            ]
+          },
+          {
+            "name": "Real Device Plus Live",
+            "price": "$39",
+            "per": "/month",
+            "popular": true,
+            "cta": "Choose Plan",
+            "items": [
+              "50,000+ real Android and iOS devices",
+              "Network profiles like 3G, 4G, 5G and offline",
+              "Biometric, camera and Apple Pay testing"
+            ]
+          },
+          {
+            "name": "Enterprise",
+            "price": "Custom",
+            "body": "Get access to solutions built on enterprise-grade security, privacy, and compliance.",
+            "cta": "Contact Sales",
+            "label": "All plans, plus",
+            "items": [
+              "Unlimited users in your organization",
+              "Single sign-on and advanced access control",
+              "Advanced data retention rules",
+              "Test locally or privately hosted apps",
+              "Dedicated account manager",
+              "Private Slack channel"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Automation",
+        "plans": [
+          {
+            "name": "Free",
+            "price": "$0",
+            "per": "100 free minutes",
+            "cta": "Free Forever",
+            "items": [
+              "All browsers and OS for Selenium, Playwright, Puppeteer and Cypress"
+            ]
+          },
+          {
+            "name": "Web Automation on Desktop",
+            "price": "$79",
+            "per": "/month",
+            "cta": "Choose Plan",
+            "label": "Everything in Free, plus",
+            "items": [
+              "3,000+ browser environments",
+              "CI/CD integrations with GitHub, GitLab, CircleCI",
+              "Network logs, video, Lighthouse reports"
+            ]
+          },
+          {
+            "name": "Virtual Automation Cloud",
+            "price": "$139",
+            "per": "/month",
+            "popular": true,
+            "cta": "Choose Plan",
+            "label": "Everything in Desktop, plus",
+            "items": [
+              "Mobile web on official emulators and simulators",
+              "Native app automation on virtual devices",
+              "All Appium versions"
+            ]
+          },
+          {
+            "name": "Real Device Plus Automation Cloud",
+            "price": "$199",
+            "per": "/month",
+            "cta": "Choose Plan",
+            "items": [
+              "App automation on real Android and iOS devices",
+              "Appium, Espresso and XCUITest"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "SmartUI",
+        "plans": [
+          {
+            "name": "Free",
+            "price": "$0",
+            "per": "2,000 screenshots",
+            "cta": "Free Forever",
+            "items": [
+              "AI-based visual image comparison engine",
+              "30 days of build history",
+              "Eliminate false positives"
+            ]
+          },
+          {
+            "name": "SmartUI Visual Regression",
+            "price": "$199",
+            "per": "/month",
+            "popular": true,
+            "cta": "Choose Plan",
+            "items": [
+              "365 days of screenshot history",
+              "Cypress, Selenium, CDP and Storybook",
+              "Pull request checks on GitHub",
+              "CLI through the NPM package"
+            ]
+          },
+          {
+            "name": "Enterprise",
+            "price": "Custom",
+            "body": "Get access to solutions built on enterprise-grade security, privacy, and compliance.",
+            "cta": "Contact Sales",
+            "label": "All plans, plus",
+            "items": [
+              "Unlimited users in your organization",
+              "Single sign-on and advanced access control",
+              "Advanced data retention rules",
+              "Test locally or privately hosted apps",
+              "Dedicated account manager",
+              "Private Slack channel"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "HyperExecute",
+        "plans": [
+          {
+            "name": "Free",
+            "price": "$0",
+            "per": "300 minutes",
+            "cta": "Free Forever",
+            "items": [
+              "Up to 2 concurrent Windows or Linux VMs"
+            ]
+          },
+          {
+            "name": "HyperExecute Public Cloud",
+            "price": "$159",
+            "per": "/month",
+            "popular": true,
+            "cta": "Choose Plan",
+            "items": [
+              "Selenium, Playwright and Cypress at high speed",
+              "Multi OS: Windows, macOS and Linux",
+              "Performance tests at scale"
+            ]
+          },
+          {
+            "name": "Enterprise",
+            "price": "Custom",
+            "body": "Get access to solutions built on enterprise-grade security, privacy, and compliance.",
+            "cta": "Contact Sales",
+            "label": "All plans, plus",
+            "items": [
+              "Unlimited users in your organization",
+              "Single sign-on and advanced access control",
+              "Advanced data retention rules",
+              "Test locally or privately hosted apps",
+              "Dedicated account manager",
+              "Private Slack channel"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "close": {
+    "title": "Next-gen testing cloud for mobile and web apps",
+    "body": "Experience first hand how TestMu AI can accelerate your release velocity.",
+    "primary": "Book a Demo",
+    "secondary": "Start free testing"
+  }
+}

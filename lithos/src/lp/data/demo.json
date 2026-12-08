@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "title": "Book a demo | TestMu AI",
+    "description": "Schedule a demo to see how you can perform cross browser testing with TestMu AI."
+  },
+  "hero": {
+    "title": "Let our experts show you TestMu AI in action",
+    "body": "Get help with pricing and plans, explore use-cases for your team, schedule a demo and more.",
+    "media": "ac",
+    "noButtons": true,
+    "checks": [
+      "No commitment, just a conversation with our solutions team",
+      "Learn how teams ship 3x faster with agentic test automation",
+      "30-minute guided demo customized to your testing challenges",
+      "See real results, teams report 70%+ faster test execution"
+    ],
+    "form": {
+      "title": "Schedule a demo",
+      "fields": [
+        "Full name",
+        "Work email",
+        "Company",
+        "Phone number"
+      ],
+      "button": "Schedule Demo"
+    }
+  },
+  "features": {
+    "lead": "Have a question?",
+    "title": "We are here to help",
+    "body": "Be it pre-sales, onboarding, or queries in general. We're here to help you at every stage.",
+    "items": [
+      {
+        "icon": "Headset",
+        "name": "24/7 technical support",
+        "body": "Our technical experts would love to help you with any question around the platform."
+      },
+      {
+        "icon": "FileText",
+        "name": "Documentation",
+        "body": "Read our step-by-step documentation to help you onboard easily."
+      },
+      {
+        "icon": "Users",
+        "name": "Ask the community",
+        "body": "Connect, ask, and learn with tech-savvy folks on TestMu AI Community."
+      }
+    ]
+  },
+  "close": {
+    "title": "Experience the power of unified testing cloud",
+    "body": "Deep dive into TestMu AI's platform capabilities in a 45-minute demo and see how it can accelerate your existing testing process and workflow.",
+    "primary": "Contact Sales"
+  }
+}

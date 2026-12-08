@@ -1,0 +1,97 @@
+{
+  "meta": {
+    "title": "Test on iOS devices online | TestMu AI",
+    "description": "Upload your app on TestMu AI for iOS application testing. Make the most of iOS app testing with official iOS simulators or real iPhones, and iPads on TestMu AI. Run manual and automated iOS app tests from anywhere in the world."
+  },
+  "hero": {
+    "title": "Test on iOS devices online",
+    "body": "Test your native iOS applications using TestMu AI's online real device cloud and official iOS simulators. Test in real time or automate iOS app testing with your favorite iOS app testing framework.",
+    "media": "rdc"
+  },
+  "rows": [
+    {
+      "title": "Test with real iPhone & iPad on cloud",
+      "body": "Access your favorite iPhone or iPad right from the convenience of your browser. Test your iOS app's responsiveness and compatibility using our real device farm with latest and legacy iOS devices. Perform real-time or automated testing of your live, and in-development iOS apps.",
+      "media": "rdc"
+    },
+    {
+      "title": "Test on official iOS simulators",
+      "body": "TestMu AI streamlines iOS app testing with a suite of online simulators. You can eliminate the hassle of maintaining an in-house device library or creating simulators. Simply choose the iPhone or iPad simulator you want to test on.",
+      "media": "rdc"
+    },
+    {
+      "title": "Automated iOS app tests with Appium and XCUITest",
+      "body": "Test your native iOS apps with Appium and XCUITest. Test on a wide range of simulators and real devices to ensure a seamless user experience. Accelerate your testing velocity by setting up easy test automation with in your CI/CD pipeline.",
+      "media": "mat"
+    },
+    {
+      "title": "No download, no setup, zero maintenance",
+      "body": "Start testing in a swift. No downloads, installations, or configurations required. Give your team the ability to access simulators and real devices with a few clicks.",
+      "media": "rdc"
+    }
+  ],
+  "features": {
+    "lead": "Features of TestMu AI",
+    "title": "iOS app testing cloud",
+    "items": [
+      {
+        "icon": "Rocket",
+        "name": "One-click upload",
+        "body": "Upload your .apk, .app, or .zip files directly on the TestMu AI platform and start testing instantly."
+      },
+      {
+        "icon": "Lock",
+        "name": "Test locally or privately",
+        "body": "Test your privately or locally hosted apps for compatibility before pushing them to a live environment."
+      },
+      {
+        "icon": "Plug",
+        "name": "Seamless integration",
+        "body": "Integrate end to end with all your complete test stack."
+      },
+      {
+        "icon": "Bug",
+        "name": "Enhanced debugging with real time logs",
+        "body": "Identify and debug native apps in real-time using device logs, network logs, app logs, screenshots and videos. Identify UI anomaly using inspect element."
+      },
+      {
+        "icon": "CircleCheck",
+        "name": "Mark bugs",
+        "body": "Assign bugs directly from the TestMu AI platform or integrate with a project management tool of your choice."
+      },
+      {
+        "icon": "FileText",
+        "name": "Test logs and detailed insights",
+        "body": "Increase test execution speed and productivity with one-click bug logging, detailed test logs and insights that will help you deliver quality builds faster."
+      }
+    ]
+  },
+  "reviews": {
+    "lead": "Some love from",
+    "title": "our customers"
+  },
+  "faq": [
+    {
+      "q": "What is iOS app testing?",
+      "a": "Testing an iOS app for functionality, responsiveness, consistency, and usability across different iOS devices is called iOS App Testing. TestMu AI offers a way to test your iOS App in real devices and official iOS simulators, so you can avoid frustration by making sure that your app works perfectly on various iPhones and iPads."
+    },
+    {
+      "q": "What are native iOS apps?",
+      "a": "Native iOS apps are developed to run on only the iOS operating system. Since they are developed specifically for the iOS operating system, they perform faster and are optimized for that system. You can install them by downloading them from the App Store."
+    },
+    {
+      "q": "How to test iOS apps?",
+      "a": "The easiest and fastest way is through TestMu AI's online platform. Users gain access to official iOS simulators, as well as real iOS devices, all on demand. Users no longer need to buy or maintain any devices or simulators themselves. Additionally, TestMu AI's app testing platform allows users both real time and automated testing capabilities with their favorite iOS app test automation framework eg. Appium and XCUITest."
+    },
+    {
+      "q": "What is UI testing in iOS?",
+      "a": "When you test the user interface of an iOS app, you're making sure the app looks and works the way users expect it to across generation of iPhone/iPad devices and versions of iOS. You can use official iOS simulators or real devices to perform UI testing for iOS."
+    }
+  ],
+  "close": {
+    "title": "Start testing with TestMu AI today",
+    "body": "Get access to solutions built on enterprise-grade security, privacy, and compliance.",
+    "primary": "Contact Sales",
+    "secondary": "Book a Demo"
+  }
+}

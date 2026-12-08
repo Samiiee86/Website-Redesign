@@ -1,0 +1,91 @@
+{
+  "meta": {
+    "title": "Digital experience testing cloud built for enterprises | TestMu AI",
+    "description": "Our unified testing cloud enables you to deliver world class digital experience with quality releases and accelerate your release velocity."
+  },
+  "hero": {
+    "title": "Digital experience testing cloud built for enterprises",
+    "body": "Our unified testing cloud enables you to deliver world class digital experience with quality releases and help accelerate your release velocity.",
+    "primary": "Contact Sales",
+    "secondary": "Book a Demo",
+    "media": "ac"
+  },
+  "rows": [
+    {
+      "title": "Real device cloud to test mobile experience",
+      "body": "Test unhandled errors, UI/UX, performance, and functionality of your apps before they reach production, on the widest range of mobile and OTT devices: iOS, Android, iPad, Amazon Fire TV, Roku TV and Apple TV.",
+      "checks": [
+        "Dedicated real devices cloud for enterprises",
+        "Network throttling for 2G, 3G, 4G and 5G",
+        "Manual and automated app testing to debug real world scenarios"
+      ],
+      "media": "rdc"
+    },
+    {
+      "title": "Continuous testing cloud for quality digital experience",
+      "body": "Rapidly test and deploy changes to your web and mobile applications up to 70% faster, to accelerate development and improve time-to-market.",
+      "checks": [
+        "Cross browser testing on 3,000+ browsers and OS",
+        "Hyper scalable test execution",
+        "Deep insights and observability"
+      ],
+      "media": "he"
+    },
+    {
+      "title": "Deliver visually perfect digital experience",
+      "body": "Keep the visual appearance and functionality of your web applications consistent and error-free, release after release.",
+      "checks": [
+        "Automated visual regression tests on 3,000+ desktop and real devices",
+        "Pixel-to-pixel image and DOM comparison",
+        "Visual regression tests on every deployment through CI/CD"
+      ],
+      "media": "vt"
+    }
+  ],
+  "features": {
+    "lead": "Why digital businesses",
+    "title": "love TestMu AI",
+    "items": [
+      {
+        "icon": "KeyRound",
+        "name": "Single sign-on",
+        "body": "Easily enable SSO with TestMu AI and integrate with tools like Okta, Active Directory, and OneLogin to onboard your teams seamlessly."
+      },
+      {
+        "icon": "Headset",
+        "name": "Multi-channel support",
+        "body": "Access free in-product training, detailed documentation, a learning hub, a dedicated account manager, and 24x7 customer support."
+      },
+      {
+        "icon": "Plug",
+        "name": "Powerful integrations",
+        "body": "Boost productivity with 120+ out-of-the-box integrations, covering CI/CD, project management, codeless automation, test management, and reporting tools."
+      },
+      {
+        "icon": "Settings",
+        "name": "Tailor-made plans",
+        "body": "Customize plans to fit your unique business needs by selecting the features you want, no questions asked."
+      },
+      {
+        "icon": "Server",
+        "name": "High performance infrastructure",
+        "body": "Our single-use VMs provide optimal testing conditions every time, eliminating the need for costly in-house infrastructure."
+      },
+      {
+        "icon": "ChartBar",
+        "name": "Actionable insights",
+        "body": "Access detailed reports on test runs, platform usage, execution logs, and videos, or integrate with your analytics tool to create custom insights."
+      }
+    ]
+  },
+  "stories": {
+    "lead": "Success stories of",
+    "title": "TestMu AI"
+  },
+  "close": {
+    "title": "Testing built for the enterprise",
+    "body": "Get access to solutions built on enterprise-grade security, privacy and compliance, with advanced access controls, data retention rules and premium support.",
+    "primary": "Contact Sales",
+    "secondary": "Book a Demo"
+  }
+}

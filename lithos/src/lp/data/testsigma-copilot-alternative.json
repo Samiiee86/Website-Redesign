@@ -1,0 +1,153 @@
+{
+  "meta": {
+    "title": "The best alternative to Testsigma Copilot | TestMu AI",
+    "description": "Discover the best alternative to Testsigma Copilot with TestMu AI's GenAI-native testing agent to plan, author, and evolve tests using natural language."
+  },
+  "hero": {
+    "title": "The best alternative to Testsigma Copilot",
+    "body": "Switch to an AI native E2E testing agent with fast, scalable test orchestration, real-time insights, and effortless test creation, a reliable alternative to Testsigma Copilot.",
+    "media": "kane"
+  },
+  "compare": {
+    "lead": "Modernize your test stack.",
+    "title": "Run tests faster, smarter",
+    "body": "We've reimagined the test execution and orchestration needs to help customers of all sizes be more successful. TestMu AI provides a scalable on-demand testing infrastructure for customers to run their tests at any point in the development cycle.",
+    "rival": "Testsigma Copilot",
+    "groups": [
+      {
+        "label": "Test authoring",
+        "rows": [
+          {
+            "name": "GenAI native test authoring",
+            "values": [
+              true,
+              true
+            ]
+          },
+          {
+            "name": "GenAI native automated test case generation",
+            "values": [
+              true,
+              true
+            ]
+          },
+          {
+            "name": "End-to-end testing",
+            "values": [
+              true,
+              true
+            ]
+          },
+          {
+            "name": "GenAI based auto-healing",
+            "values": [
+              true,
+              true
+            ]
+          },
+          {
+            "name": "Auto-healing locators",
+            "values": [
+              true,
+              true
+            ]
+          },
+          {
+            "name": "Intelligent test maintenance",
+            "values": [
+              true,
+              true
+            ]
+          },
+          {
+            "name": "Natural language based test generation",
+            "values": [
+              true,
+              true
+            ]
+          },
+          {
+            "name": "Interaction based test generation",
+            "values": [
+              true,
+              true
+            ]
+          },
+          {
+            "name": "Supported platforms (mobile, web, desktop)",
+            "values": [
+              true,
+              true
+            ]
+          },
+          {
+            "name": "Tag KaneAI on JIRA board",
+            "values": [
+              true,
+              false
+            ]
+          },
+          {
+            "name": "Root cause analysis",
+            "values": [
+              true,
+              false
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rows": [
+    {
+      "title": "Experience the future of test automation with KaneAI",
+      "body": "Effortlessly using natural language inputs, simplifying the testing process with intelligent automation.",
+      "checks": [
+        "Test generation",
+        "Multi-language code export",
+        "2-way test editing",
+        "Single click test execution",
+        "Inline test failure triaging",
+        "Audit and analyse"
+      ],
+      "media": "kane"
+    }
+  ],
+  "features": {
+    "lead": "The TestMu AI",
+    "title": "approach to AI",
+    "body": "Embedded AI into every stage of our platform for faster, smarter, and clearer test execution. Bringing you speed, intelligence, and seamless orchestration all in one place.",
+    "items": [
+      {
+        "icon": "ListChecks",
+        "name": "Test Manager",
+        "body": "Oversee automated and manual tests with our AI-Native test case manager. Create, manage, and execute test cases on TestMu AI while tracking test run status all in one place."
+      },
+      {
+        "icon": "Bot",
+        "name": "KaneAI",
+        "body": "World's first end to end software testing agent built on modern LLM to help you plan, author and evolve tests using natural language."
+      },
+      {
+        "icon": "Zap",
+        "name": "HyperExecute",
+        "body": "HyperExecute optimizes test distribution with YAML, enabling real-time logging and 70% faster execution than traditional grids."
+      },
+      {
+        "icon": "Brain",
+        "name": "Test Intelligence",
+        "body": "AI-driven insights help identify flaky tests, analyze failures, and provide actionable recommendations, ensuring more stable, reliable, and efficient test cycles."
+      }
+    ]
+  },
+  "reviews": {
+    "lead": "Some love from",
+    "title": "our customers"
+  },
+  "close": {
+    "title": "Experience the power of unified testing cloud",
+    "body": "Get access to solutions built on enterprise-grade security, privacy, and compliance.",
+    "primary": "Contact Sales",
+    "secondary": "Book a Demo"
+  }
+}
