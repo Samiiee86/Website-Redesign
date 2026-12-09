@@ -20,7 +20,7 @@ for (const f of readdirSync("src/lp/data")) {
   if (!d.hero?.title || !d.hero?.body) errs.push("hero.title and hero.body needed");
   if (!MEDIA.includes(d.hero?.media)) errs.push(`hero.media must be one of ${MEDIA}`);
   const FOLDS = new Set([...src.matchAll(/^  "([a-z-]+)": [A-Z]/gm)].map((m) => m[1]));
-  const TYPES = ["compare","matrix","priceDuel","steps","logos","rows","features","plans","stats","tour","bento","cards","statement","code","stories","gartner","reviews","faq","fold","product"];
+  const TYPES = ["compare","matrix","priceDuel","steps","logos","rows","features","plans","stats","tour","bento","cards","statement","code","stories","gartner","reviews","faq","fold","product","wall"];
   const PRODUCT = ["glance","steps","caps","strat","cmp","data","groups","mcp","devices","teams"];
   if (!Array.isArray(d.blocks) || !d.blocks.length) errs.push("blocks list needed");
   const seenFold = new Set();

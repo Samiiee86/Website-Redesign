@@ -4,47 +4,21 @@
     "description": "TestMu AI's platform is constantly improving as we release new features requested by our clients every single week."
   },
   "hero": {
-    "title": "People love us, and we love them back",
-    "body": "TestMu AI's platform is constantly improving as we release new features requested by our clients every single week.",
-    "media": "kane"
+    "title": "TestMu AI reviews: we love our users, and they love us",
+    "body": "Discover why countless teams rely on TestMu AI for cross-browser and AI-driven testing, with weekly feature updates enhancing our platform.",
+    "media": "kane",
+    "badges": true
   },
   "blocks": [
     {
-      "type": "statement",
-      "title": "Focus on testing, not orchestration",
-      "body": "TestMu AI is creating that next level of efficiency around test automation so that people can actually focus on testing versus test orchestration. Satya Nadella, CEO, Microsoft."
+      "type": "wall"
     },
     {
-      "type": "reviews",
-      "lead": "Valuable feedback",
-      "title": "from our users",
-      "keys": [
-        "james-davis",
-        "michelle-walstra",
-        "microsoft-india-and-south-asia",
-        "stephan-smuts",
-        "ben-pritchard",
-        "matthew-bryson",
-        "hiroyuki-maruno",
-        "eric-g",
-        "karine-kirche",
-        "yash-jain",
-        "ibrahim-tanyalcin"
-      ]
-    },
-    {
-      "type": "stories",
-      "lead": "3M+ devs and QAs",
-      "title": "rely on TestMu AI",
-      "body": "Dashlane reduced test execution time by 50% with HyperExecute, a stable test platform with excellent customer support."
+      "type": "stories"
     },
     {
       "type": "fold",
       "name": "home-reasons"
-    },
-    {
-      "type": "fold",
-      "name": "home-as-seen-on"
     }
   ],
   "close": {

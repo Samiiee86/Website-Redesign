@@ -36,6 +36,7 @@ import * as HE from "../hyperexecute";
 import * as CLI from "../kane-cli";
 import * as ATPF from "../automation-testing-platform";
 import { pickReviews } from "./reviews";
+import Wall from "./Wall";
 
 /* One template for every /lp/ ad page, in the style approved on
    browserstack-alternative, automation-testing and kane-ai.
@@ -119,6 +120,8 @@ export type Block =
   | { type: "gartner" }
   | ({ type: "reviews"; keys?: string[] } & Partial<Head>)
   | { type: "faq"; items: { q: string; a: string }[] }
+  /* every review from the live reviews page, filterable */
+  | { type: "wall"; title?: string }
   /* fixed folds from the redesigned pages, drawn as they are */
   | { type: "fold"; name: FoldName }
   /* a product page section (src/product/types.ts, Sec) with this page's words */
@@ -142,10 +145,56 @@ export type AdData = {
     form?: { title: string; fields: string[]; button: string };
     /* hide the two start buttons (form pages) */
     noButtons?: boolean;
+    /* a centered hero with the review badges instead of the video (reviews page) */
+    badges?: boolean;
   };
   blocks: Block[];
   close: { title: string; body: string; primary?: string; secondary?: string };
 };
+
+/* ---------- hero: centered, with the review badges (reviews page) ---------- */
+
+const BADGES = [
+  ["trustradius.png", "TrustRadius top rated 2025"],
+  ["sourceforge.png", "SourceForge leader spring 2025"],
+  ["crozdesk.svg", "Crozdesk quality choice 2025"],
+  ["capterra.svg", "Capterra shortlist 2022"],
+  ["forrester.svg", "Forrester Wave strong performer 2025"],
+  ["getapp.svg", "GetApp category leaders 2023"],
+  ["software-advice.png", "Software Advice 4.7"],
+];
+
+function BadgeHero({ hero }: { hero: AdData["hero"] }) {
+  return (
+    <Section className="!pb-0">
+      <div className="mx-auto flex max-w-[720px] flex-col items-center gap-6 text-center">
+        <h1 className="text-h1 [text-wrap:balance]">{hero.title}</h1>
+        <p className="text-b1 text-muted-foreground [text-wrap:balance]">{hero.body}</p>
+        <div className="tm-actions mt-2 justify-center">
+          <a className="tm-btn tm-btn--arrow tm-btn--primary" href={START}>
+            {hero.primary ?? "Start free with Google"}
+            <span className="tm-chip" aria-hidden="true">
+              <span>
+                <Arrow />
+                <Arrow />
+              </span>
+            </span>
+          </a>
+          <a className="tm-btn tm-btn--secondary" href={START}>
+            {hero.secondary ?? "Start free with Email"}
+          </a>
+        </div>
+      </div>
+      <ul className="-mx-8 mt-16 grid grid-cols-2 gap-px border-y border-border bg-[var(--tm-border-frame)] sm:grid-cols-4 lg:grid-cols-7">
+        {BADGES.map(([f, alt]) => (
+          <li key={f} className="grid h-36 place-items-center bg-surface p-6">
+            <img className="max-h-[88px] max-w-full object-contain" src={`/kit/reviews/${f}`} alt={alt} loading="lazy" />
+          </li>
+        ))}
+      </ul>
+    </Section>
+  );
+}
 
 /* ---------- hero: the kit's split hero ---------- */
 
@@ -733,6 +782,8 @@ function BlockView({ b, cta }: { b: Block; cta: string }) {
       return <Reviews reviews={{ lead: b.lead ?? "Some love from", title: b.title ?? "our customers", body: b.body, items: pickReviews(b.keys) }} />;
     case "faq":
       return <Faq items={b.items} />;
+    case "wall":
+      return <Wall title={b.title} />;
     case "fold": {
       const F = FOLDS[b.name];
       return F ? <F /> : null;
@@ -760,7 +811,7 @@ function Page({ d }: { d: AdData }) {
   return (
     <div ref={kit} className="relative min-h-screen bg-background font-body">
       <Header slim />
-      <SplitHero hero={d.hero} />
+      {d.hero.badges ? <BadgeHero hero={d.hero} /> : <SplitHero hero={d.hero} />}
       <main className="relative [&_.sticky]:!top-16">
         <GuideLines />
         <TrustedBy />
