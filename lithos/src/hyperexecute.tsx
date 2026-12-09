@@ -251,7 +251,7 @@ const features = [
 /* the tab screens' canvas, a little narrower for the row stages */
 const ROWSHOT = { w: 720, h: 440 };
 
-function HowItWorks() {
+export function HowItWorks() {
   return (
     <Section>
       <FoldHead
@@ -414,7 +414,7 @@ function ReviewCard({ r }: { r: Review }) {
   );
 }
 
-function Measured() {
+export function Measured() {
   const [at, setAt] = useState(0);
   const go = (d: number) => setAt((i) => (i + d + reviews.length) % reviews.length);
   return (
@@ -650,7 +650,7 @@ const moreControls = [
   { icon: Archive, title: "Jobs archiving", body: "Archive stale jobs to declutter your workspace and find active runs faster." },
 ];
 
-function Controls() {
+export function Controls() {
   return (
     <Section>
       <FoldHead
@@ -737,7 +737,7 @@ const perf = [
   { title: "Test from where your users are", body: "Generate load from any of six cloud regions. Enterprise plans can split one run across several to compare response times." },
 ];
 
-function Performance() {
+export function Performance() {
   return (
     <Section>
       <FoldHead
@@ -892,7 +892,7 @@ const frameworks: Fw[] = [
   { name: "XCUITest", logo: `${IMG}/xcuitest-automation-cloud.svg`, langs: [{ lang: "XCUITest", fw: [["Getting started", d("hyperexecute-xcui-testing")]] }] },
 ];
 
-function Frameworks() {
+export function Frameworks() {
   return (
     <Section>
       <FoldHead
@@ -1048,7 +1048,7 @@ const ciSteps = [
 
 const TILE = "flex size-10 flex-none items-center justify-center rounded-md border border-border bg-surface [box-shadow:var(--tm-shadow-resting-xs)] transition-transform duration-300 group-hover:-translate-y-0.5";
 
-function CiCd() {
+export function CiCd() {
   return (
     <Section>
       <div className="tm-reveal grid gap-12 lg:grid-cols-[minmax(0,400px)_1fr] lg:gap-16">
@@ -1112,7 +1112,7 @@ const ownCloud = [
   { title: "AWS, Azure or Google Cloud", body: "Private cloud setup is documented for six AWS regions, runs as an Azure Native Integration in your tenant, and is available on Google Cloud on request.", screen: <CloudsScreen />, scene: "pipe" },
 ];
 
-function OwnCloud() {
+export function OwnCloud() {
   return (
     <Section>
       <FoldHead
@@ -1283,7 +1283,8 @@ function Page() {
   );
 }
 
-createRoot(document.getElementById("root")!).render(
+/* the ad pages (data-page) borrow this page's folds; only mount here */
+if (!document.body.dataset.page) createRoot(document.getElementById("root")!).render(
   <StrictMode>
     <MotionConfig reducedMotion="user">
       <Page />

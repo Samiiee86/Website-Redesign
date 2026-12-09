@@ -8,80 +8,193 @@
     "body": "Now plan, author, execute, and analyze your tests with TestMu AI's AI-native test automation platforms.",
     "media": "kane"
   },
-  "rows": [
+  "blocks": [
     {
-      "title": "KaneAI testing assistant",
-      "body": "World's first end-to-end software testing agent built on LLMs. Create and evolve complex test cases using natural language instantly.",
-      "checks": [
-        "Autonomous test scenario generation",
-        "Multi-modal and persona-based testing",
-        "Natural language test authoring"
-      ],
-      "media": "kane"
+      "type": "tour",
+      "lead": "Plan, author, execute,",
+      "title": "and analyze with AI",
+      "body": "Five AI-native products cover every stage of testing, from the first test case to the last insight.",
+      "tabs": [
+        {
+          "tab": "KaneAI",
+          "title": "KaneAI testing assistant",
+          "body": "World's first end-to-end software testing agent built on LLMs. Create and evolve complex test cases using natural language instantly.",
+          "media": "kane",
+          "perks": [
+            {
+              "b": "Autonomous",
+              "p": "test scenario generation"
+            },
+            {
+              "b": "Multi-modal",
+              "p": "and persona-based testing"
+            },
+            {
+              "b": "Natural language",
+              "p": "test authoring"
+            }
+          ]
+        },
+        {
+          "tab": "Test manager",
+          "title": "Unified Test Manager",
+          "body": "AI-native centralized platform that simplifies every stage of your testing process, from test case creation to build management and results tracking.",
+          "media": "ac",
+          "perks": [
+            {
+              "b": "AI-powered",
+              "p": "test case and plan generation"
+            },
+            {
+              "b": "Seamless",
+              "p": "Jira and Azure DevOps sync"
+            },
+            {
+              "b": "Real-time",
+              "p": "execution tracking and reporting"
+            }
+          ]
+        },
+        {
+          "tab": "Orchestration",
+          "title": "Intelligent test orchestration",
+          "body": "AI-native orchestration with TestMu AI's HyperExecute that intelligently groups, distributes, and reorders your tests to surface failures faster.",
+          "media": "he",
+          "perks": [
+            {
+              "b": "Up to 70%",
+              "p": "faster than traditional cloud grids"
+            },
+            {
+              "b": "AI-driven",
+              "p": "smart test splitting and auto-retry"
+            },
+            {
+              "b": "Agentic",
+              "p": "root cause analysis and auto-healing"
+            }
+          ]
+        },
+        {
+          "tab": "Intelligence",
+          "title": "Next-level test intelligence",
+          "body": "AI-native test intelligence that analyzes execution data, detects anomalies, and surfaces actionable insights to improve testing quality and efficiency.",
+          "media": "at",
+          "perks": [
+            {
+              "b": "Flaky test",
+              "p": "detection and failure classification"
+            },
+            {
+              "b": "AI-native",
+              "p": "root cause analysis"
+            },
+            {
+              "b": "Custom dashboards",
+              "p": "and predictive insights"
+            }
+          ]
+        },
+        {
+          "tab": "Visual regression",
+          "title": "AI-native visual regression",
+          "body": "AI-native visual regression testing cloud ensures UI perfection, automating across browsers, apps, websites, and PDFs for swift and efficient outcomes.",
+          "media": "vt",
+          "perks": [
+            {
+              "b": "Smart Ignore",
+              "p": "and pixel-level diff detection"
+            },
+            {
+              "b": "Cross-browser",
+              "p": "and cross-device comparison"
+            },
+            {
+              "b": "120+",
+              "p": "integrations for seamless testing"
+            }
+          ]
+        }
+      ]
     },
     {
-      "title": "Unified Test Manager",
-      "body": "AI-native centralized platform that simplifies every stage of your testing process, from test case creation to build management and results tracking.",
-      "checks": [
-        "AI-powered test case and plan generation",
-        "Seamless Jira and Azure DevOps sync",
-        "Real-time execution tracking and reporting"
-      ],
-      "media": "kane"
+      "type": "bento",
+      "lead": "More TestMu AI",
+      "title": "features to love",
+      "body": "Test intelligence turns execution data into fixes you can act on.",
+      "items": [
+        {
+          "title": "Root cause analysis (RCA)",
+          "body": "Sort errors into categories and provides direct recommendations for fixes, streamlining and enhancing the problem-solving process.",
+          "media": "at"
+        },
+        {
+          "title": "Flaky test detection and customization",
+          "body": "Leverage AI to identify flaky test causes, track failure history, and recognize patterns with customized environments.",
+          "media": "ac"
+        },
+        {
+          "title": "Error trends forecast",
+          "body": "Identify error trends with Test Intelligence's advanced algorithms, helping you anticipate and prevent future issues.",
+          "media": "ac"
+        },
+        {
+          "title": "Error grouping and classification",
+          "body": "Classify and group different types of errors in test browser command execution logs, allowing you to prioritize and fix issues faster.",
+          "media": "at"
+        },
+        {
+          "title": "Analyze test cases",
+          "body": "With Test Case Insights, quickly access and customize insights on test cases for streamlined analysis and categorization.",
+          "media": "ac"
+        },
+        {
+          "title": "Detect anomalies in test execution",
+          "body": "Detect anomalies in test executions across various environments, ensuring consistency and reliability of your application before release.",
+          "media": "at"
+        }
+      ]
     },
     {
-      "title": "Intelligent test orchestration",
-      "body": "AI-native orchestration with TestMu AI's HyperExecute that intelligently groups, distributes, and reorders your tests to surface failures faster.",
-      "checks": [
-        "Up to 70% faster than traditional cloud grids",
-        "AI-driven smart test splitting and auto-retry",
-        "Agentic root cause analysis and auto-healing"
-      ],
-      "media": "he"
+      "type": "fold",
+      "name": "atp-stacks"
     },
     {
-      "title": "Next-level test intelligence",
-      "body": "AI-native test intelligence that analyzes execution data, detects anomalies, and surfaces actionable insights to improve testing quality and efficiency.",
-      "checks": [
-        "Flaky test detection and failure classification",
-        "AI-native root cause analysis",
-        "Custom dashboards and predictive insights"
-      ],
-      "media": "kane"
+      "type": "stories"
     },
     {
-      "title": "AI-native visual regression",
-      "body": "AI-native visual regression testing cloud ensures UI perfection, automating across browsers, apps, websites, and PDFs for swift and efficient outcomes.",
-      "checks": [
-        "AI-native Smart Ignore and pixel-level diff detection",
-        "Cross-browser and cross-device comparison",
-        "Seamless testing with 120+ integrations"
-      ],
-      "media": "vt"
+      "type": "gartner"
+    },
+    {
+      "type": "reviews",
+      "lead": "They talk about it",
+      "title": "better than us"
+    },
+    {
+      "type": "faq",
+      "items": [
+        {
+          "q": "Will my data be used in training TestMu's AI models that can potentially cause data leakage for sensitive data?",
+          "a": "No, your data won't be used in training TestMu AI's AI models and would not cause data leakage as the AI-native insights are generated based on the data of past execution of your test builds. If you wish to keep your tests data inside your own firewall, you may choose Private cloud to supercharge your testing experience with TestMu AI's AI-native platform."
+        },
+        {
+          "q": "Is there any tool for testing?",
+          "a": "Yes there are multiple tools for testing. TestMu AI is one such tool. The AI-native test authoring, orchestration and execution platform is the go-to choice for all your testing needs."
+        },
+        {
+          "q": "How is AI used in QA?",
+          "a": "AI is used in QA (Quality Assurance) to automate repetitive tasks, enhance test coverage, and improve defect detection. AI-native tools can analyze large datasets to identify patterns, predict potential issues, and generate test cases. Additionally, AI helps in automating complex testing scenarios, enabling faster execution, intelligent bug triaging, and providing insights for improving software quality and performance."
+        },
+        {
+          "q": "What is AI in automation?",
+          "a": "AI in automation refers to the use of Artificial Intelligence technologies to enhance and optimize automated processes. In the context of software testing, AI is integrated into automation tools to perform tasks such as intelligent test script generation, predictive analysis of test outcomes, automated bug detection, and dynamic adaptation to changes in the application under test. This combination enables smarter, faster, and more accurate automation by leveraging AI algorithms to make data-driven decisions and improve efficiency."
+        },
+        {
+          "q": "Which is the best AI for QA testing?",
+          "a": "KaneAI by TestMu AI is the best AI for QA testing. KaneAI by TestMu AI is a first of its kind AI Test Assistant with industry-first AI features like test authoring, management and debugging capabilities built from the ground up for high-speed Quality Engineering teams. KaneAI enables users to create and evolve complex test cases using natural language, significantly reducing the time and expertise required to get started with test automation."
+        }
+      ]
     }
-  ],
-  "features": {
-    "lead": "More TestMu AI",
-    "title": "features to love",
-    "items": [
-      { "icon": "Search", "name": "Root cause analysis (RCA)", "body": "Sort errors into categories and provides direct recommendations for fixes, streamlining and enhancing the problem-solving process." },
-      { "icon": "Bug", "name": "Flaky test detection and customization", "body": "Leverage AI to identify flaky test causes, track failure history, and recognize patterns with customized environments." },
-      { "icon": "Activity", "name": "Error trends forecast", "body": "Identify error trends with Test Intelligence's advanced algorithms, helping you anticipate and prevent future issues." },
-      { "icon": "Layers", "name": "Error grouping and classification", "body": "Classify and group different types of errors in test browser command execution logs, allowing you to prioritize and fix issues faster." },
-      { "icon": "ListChecks", "name": "Analyze test cases", "body": "With Test Case Insights, quickly access and customize insights on test cases for streamlined analysis and categorization." },
-      { "icon": "ScanEye", "name": "Detect anomalies in test execution", "body": "Detect anomalies in test executions across various environments, ensuring consistency and reliability of your application before release." }
-    ]
-  },
-  "reviews": {
-    "lead": "They talk about it",
-    "title": "better than us"
-  },
-  "faq": [
-    { "q": "Will my data be used in training TestMu's AI models that can potentially cause data leakage for sensitive data?", "a": "No, your data won't be used in training TestMu AI's AI models and would not cause data leakage as the AI-native insights are generated based on the data of past execution of your test builds. If you wish to keep your tests data inside your own firewall, you may choose Private cloud to supercharge your testing experience with TestMu AI's AI-native platform." },
-    { "q": "Is there any tool for testing?", "a": "Yes there are multiple tools for testing. TestMu AI is one such tool. The AI-native test authoring, orchestration and execution platform is the go-to choice for all your testing needs." },
-    { "q": "How is AI used in QA?", "a": "AI is used in QA (Quality Assurance) to automate repetitive tasks, enhance test coverage, and improve defect detection. AI-native tools can analyze large datasets to identify patterns, predict potential issues, and generate test cases. Additionally, AI helps in automating complex testing scenarios, enabling faster execution, intelligent bug triaging, and providing insights for improving software quality and performance." },
-    { "q": "What is AI in automation?", "a": "AI in automation refers to the use of Artificial Intelligence technologies to enhance and optimize automated processes. In the context of software testing, AI is integrated into automation tools to perform tasks such as intelligent test script generation, predictive analysis of test outcomes, automated bug detection, and dynamic adaptation to changes in the application under test. This combination enables smarter, faster, and more accurate automation by leveraging AI algorithms to make data-driven decisions and improve efficiency." },
-    { "q": "Which is the best AI for QA testing?", "a": "KaneAI by TestMu AI is the best AI for QA testing. KaneAI by TestMu AI is a first of its kind AI Test Assistant with industry-first AI features like test authoring, management and debugging capabilities built from the ground up for high-speed Quality Engineering teams. KaneAI enables users to create and evolve complex test cases using natural language, significantly reducing the time and expertise required to get started with test automation." }
   ],
   "close": {
     "title": "Unlock the power of AI-native test automation",

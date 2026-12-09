@@ -565,7 +565,7 @@ const Dash = () => (
   </svg>
 );
 
-function PricingDuel({ rival, p }: { rival: string; p: Pricing }) {
+export function PricingDuel({ rival, p }: { rival: string; p: Pricing }) {
   return (
     <Section>
       <FoldHead lead={p.lead} title={p.title} body={p.body} />

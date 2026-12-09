@@ -8,69 +8,87 @@
     "body": "Automate testing on 50,000+ real Android and iOS devices with TestMu AI. Run end-to-end testing to ensure flawless performance, enhance coverage, and speed up releases.",
     "media": "mat"
   },
-  "rows": [
+  "blocks": [
     {
-      "title": "Powerful features for mobile automation",
-      "body": "Run Appium, XCUITest, and Espresso automation tests on reliable, scalable, and secure cloud-based infrastructure. Get instant on-demand access to 50,000+ mobile environments for mobile automation testing.",
-      "media": "mat"
+      "type": "rows",
+      "items": [
+        {
+          "title": "Powerful features for mobile automation",
+          "body": "Run Appium, XCUITest, and Espresso automation tests on reliable, scalable, and secure cloud-based infrastructure. Get instant on-demand access to 50,000+ mobile environments for mobile automation testing.",
+          "media": "mat"
+        },
+        {
+          "title": "Test across 50,000+ devices & browsers",
+          "body": "Ensure that your users get the best experience no matter what device they are using. Deliver cross-device and cross-browser compatible apps with TestMu AI's Automation cloud of 50,000+ real desktop and mobile devices.",
+          "media": "ac"
+        }
+      ]
     },
     {
-      "title": "Test across 50,000+ devices & browsers",
-      "body": "Ensure that your users get the best experience no matter what device they are using. Deliver cross-device and cross-browser compatible apps with TestMu AI's Automation cloud of 50,000+ real desktop and mobile devices.",
-      "media": "ac"
+      "type": "statement",
+      "title": "The world's first end to end testing assistant",
+      "body": "KaneAI is an advanced AI native platform built on modern Large Language Models (LLMs). Unique approach to plan, author and evolve end to end tests using natural language."
+    },
+    {
+      "type": "logos",
+      "lead": "All supported frameworks",
+      "title": "for mobile automation",
+      "body": "Point your Appium, XCUITest, Espresso, or Detox suite at TestMu AI with one endpoint change. No rewrites, no migration.",
+      "items": [
+        {
+          "name": "Selenium",
+          "logo": "https://assets.testmuai.com/resources/images/selenium-automation-cloud.svg",
+          "body": "Run tests across browsers in Java, Python, JS, and more."
+        },
+        {
+          "name": "Playwright",
+          "logo": "https://assets.testmuai.com/resources/images/playwright-automation-cloud.svg",
+          "body": "Cross-browser automation across Chromium, Firefox, and WebKit."
+        },
+        {
+          "name": "Puppeteer",
+          "logo": "https://assets.testmuai.com/resources/images/puppeteer-automation-cloud.svg",
+          "body": "Headless Chrome and Chromium automation via Node.js."
+        },
+        {
+          "name": "Cypress",
+          "logo": "https://assets.testmuai.com/resources/images/cypress-automation-cloud.svg",
+          "body": "End-to-end web app testing with real browser access."
+        },
+        {
+          "name": "Appium",
+          "logo": "https://assets.testmuai.com/resources/images/appium-automation-cloud.svg",
+          "body": "Automate native and hybrid apps on iOS and Android."
+        },
+        {
+          "name": "Espresso",
+          "logo": "https://assets.testmuai.com/resources/images/espresso-automation-cloud.svg",
+          "body": "Native Android UI tests with built-in synchronization."
+        },
+        {
+          "name": "XCUITest",
+          "logo": "https://assets.testmuai.com/resources/images/xcuitest-automation-cloud.svg",
+          "body": "Native UI test automation for iOS and macOS apps."
+        },
+        {
+          "name": "Jest",
+          "logo": "https://assets.testmuai.com/resources/images/jest-automation-cloud.svg",
+          "body": "Write and run JavaScript tests with built-in mocking and coverage."
+        }
+      ]
+    },
+    {
+      "type": "stories"
+    },
+    {
+      "type": "gartner"
+    },
+    {
+      "type": "reviews",
+      "lead": "Some love from",
+      "title": "our customers"
     }
   ],
-  "logos": {
-    "lead": "All supported frameworks",
-    "title": "for mobile automation",
-    "body": "Point your Appium, XCUITest, Espresso, or Detox suite at TestMu AI with one endpoint change. No rewrites, no migration.",
-    "items": [
-      {
-        "name": "Selenium",
-        "logo": "https://assets.testmuai.com/resources/images/selenium-automation-cloud.svg",
-        "body": "Run tests across browsers in Java, Python, JS, and more."
-      },
-      {
-        "name": "Playwright",
-        "logo": "https://assets.testmuai.com/resources/images/playwright-automation-cloud.svg",
-        "body": "Cross-browser automation across Chromium, Firefox, and WebKit."
-      },
-      {
-        "name": "Puppeteer",
-        "logo": "https://assets.testmuai.com/resources/images/puppeteer-automation-cloud.svg",
-        "body": "Headless Chrome and Chromium automation via Node.js."
-      },
-      {
-        "name": "Cypress",
-        "logo": "https://assets.testmuai.com/resources/images/cypress-automation-cloud.svg",
-        "body": "End-to-end web app testing with real browser access."
-      },
-      {
-        "name": "Appium",
-        "logo": "https://assets.testmuai.com/resources/images/appium-automation-cloud.svg",
-        "body": "Automate native and hybrid apps on iOS and Android."
-      },
-      {
-        "name": "Espresso",
-        "logo": "https://assets.testmuai.com/resources/images/espresso-automation-cloud.svg",
-        "body": "Native Android UI tests with built-in synchronization."
-      },
-      {
-        "name": "XCUITest",
-        "logo": "https://assets.testmuai.com/resources/images/xcuitest-automation-cloud.svg",
-        "body": "Native UI test automation for iOS and macOS apps."
-      },
-      {
-        "name": "Jest",
-        "logo": "https://assets.testmuai.com/resources/images/jest-automation-cloud.svg",
-        "body": "Write and run JavaScript tests with built-in mocking and coverage."
-      }
-    ]
-  },
-  "reviews": {
-    "lead": "Some love from",
-    "title": "our customers"
-  },
   "close": {
     "title": "Start testing with TestMu AI today",
     "body": "Get access to solutions built on enterprise-grade security, privacy, and compliance.",

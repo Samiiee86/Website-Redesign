@@ -225,7 +225,7 @@ const rows = [
   },
 ];
 
-function Platform() {
+export function Platform() {
   return (
     <Section>
       <FoldHead
@@ -418,7 +418,7 @@ function fwHref(suite: string, docs: string, lang: string, fw: string, j: number
   return path ? `${DOCS}/${path}` : docs;
 }
 
-function Stacks() {
+export function Stacks() {
   return (
     <Section>
       <FoldHead
@@ -536,7 +536,7 @@ const capabilities = [
   { size: "wide", img: "mock-video-injection", name: "Camera and media mocking", body: "Inject mock video into WebRTC and camera-based flows to automate them without physical hardware." },
 ];
 
-function Capabilities() {
+export function Capabilities() {
   return (
     <Section>
       <FoldHead
@@ -574,7 +574,7 @@ const extras = [
   { icon: EyeOff, name: "Data masking", body: "Keep sensitive data out of logs and recordings during remote sessions." },
 ];
 
-function BeyondBasics() {
+export function BeyondBasics() {
   return (
     <Section>
       <FoldHead
@@ -627,7 +627,7 @@ const hyper = [
   },
 ];
 
-function EnterpriseHyper() {
+export function EnterpriseHyper() {
   return (
     <Section>
       <FoldHead
@@ -779,7 +779,7 @@ const products: Product[] = [
   },
 ];
 
-function Lifecycle() {
+export function Lifecycle() {
   return (
     <Section>
       <FoldHead
@@ -921,7 +921,7 @@ function DevTile({ name, href, line, cmd, icon }: Dev) {
   );
 }
 
-function Integrations() {
+export function Integrations() {
   return (
     <Section>
       {/* the home page's integrations fold, as it is */}
@@ -1043,7 +1043,8 @@ function Page() {
   );
 }
 
-createRoot(document.getElementById("root")!).render(
+/* the ad pages (data-page) borrow this page's folds; only mount here */
+if (!document.body.dataset.page) createRoot(document.getElementById("root")!).render(
   <StrictMode>
     <MotionConfig reducedMotion="user">
       <Page />

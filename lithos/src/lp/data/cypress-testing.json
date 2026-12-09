@@ -8,48 +8,112 @@
     "body": "Access TestMu AI's Cypress Cloud with 50,000+ browsers and real devices. Run tests in parallel online using Cypress, delivering consistent and reliable testing results.",
     "media": "ac"
   },
-  "rows": [
+  "blocks": [
     {
-      "title": "Run automation tests on Cypress Cloud",
-      "body": "Automate Cypress web testing on the cloud for faster execution, seamless scalability, ensuring all end-to-end bottlenecks are thoroughly debugged.",
-      "checks": [
-        "Supports Chrome, Firefox, Edge, Electron and WebKit",
-        "Parallel testing across Windows and macOS on latest Cypress versions",
-        "Mobile browser testing on Android and iOS real devices"
-      ],
-      "media": "ac"
+      "type": "tour",
+      "lead": "Run Cypress tests",
+      "title": "on a faster cloud",
+      "body": "Automate Cypress web testing on the cloud with 50,000+ browsers and real devices.",
+      "tabs": [
+        {
+          "tab": "Cypress Cloud",
+          "title": "Run automation tests on Cypress Cloud",
+          "body": "Automate Cypress web testing on the cloud for faster execution, seamless scalability, ensuring all end-to-end bottlenecks are thoroughly debugged.",
+          "media": "ac",
+          "perks": [
+            {
+              "b": "Browsers",
+              "p": "Chrome, Firefox, Edge, Electron and WebKit"
+            },
+            {
+              "b": "Parallel",
+              "p": "Windows and macOS on latest Cypress versions"
+            },
+            {
+              "b": "Mobile",
+              "p": "Android and iOS real devices"
+            }
+          ]
+        },
+        {
+          "tab": "Analytics",
+          "title": "Actionable analytics for test automation",
+          "body": "TestMu AI's Test Analytics is a robust tool designed to help you maximize the insights from your test execution data. It enables you to interpret Cypress Cloud test results, uncover failure patterns across various error types, and assess how running parallel tests can enhance your build efficiency.",
+          "media": "ac",
+          "perks": []
+        },
+        {
+          "tab": "HyperExecute",
+          "title": "HyperExecute, our fastest test execution platform",
+          "body": "A next-generation test execution platform for agile QA teams. Test execution on cloud that matches local test execution speeds, and costs as much as a flexible spot instance cloud.",
+          "media": "he",
+          "perks": []
+        }
+      ]
     },
     {
-      "title": "Actionable analytics for test automation",
-      "body": "TestMu AI's Test Analytics is a robust tool designed to help you maximize the insights from your test execution data. It enables you to interpret Cypress Cloud test results, uncover failure patterns across various error types, and assess how running parallel tests can enhance your build efficiency.",
-      "media": "ac"
+      "type": "product",
+      "s": {
+        "type": "caps",
+        "id": null,
+        "head": "Features of TestMu AI Cypress Cloud",
+        "body": [],
+        "items": [
+          [
+            "Support all automation frameworks and languages",
+            "TestMu AI supports Selenium, Appium, and Cypress frameworks, with Java, Python, JavaScript, and more languages, offering versatile testing capabilities."
+          ],
+          [
+            "Test analytics and reporting of test runs",
+            "Effortlessly integrate data sources, craft insightful dashboards, and pinpoint quality issues with detailed Test Analytics and Observability Suite."
+          ],
+          [
+            "120+ integrations with TestMu AI",
+            "Easily integrate 120+ frameworks, codeless automation, project management tools, CI/CD plugins into TestMu AI with quick setup and thorough documentation."
+          ],
+          [
+            "Enterprise-ready tunnel for local testing",
+            "Test locally hosted or privately hosted web apps and web pages securely and encrypted with TestMu AI tunnel, designed for enterprise-ready testing."
+          ],
+          [
+            "Out-of-the-box IP and geolocation testing",
+            "TestMu AI comes with an out-of-the-box built-in IP and GPS based geolocation testing feature that enables you to test on 120+ country locations and regions."
+          ],
+          [
+            "Reliable assistance, backed by 24x7 support",
+            "Got questions? Reach our 24/7 in-app chat or email support@testmuai.com for swift assistance, ensuring prompt resolution and support."
+          ]
+        ]
+      }
     },
     {
-      "title": "HyperExecute, our fastest test execution platform",
-      "body": "A next-generation test execution platform for agile QA teams. Test execution on cloud that matches local test execution speeds, and costs as much as a flexible spot instance cloud.",
-      "media": "he"
+      "type": "stories"
+    },
+    {
+      "type": "gartner"
+    },
+    {
+      "type": "reviews",
+      "lead": "Some love from",
+      "title": "our customers"
+    },
+    {
+      "type": "faq",
+      "items": [
+        {
+          "q": "What is Cypress testing tool?",
+          "a": "Cypress is an open source end to end testing (E2E) automation framework written in JavaScript and based on Mocha and Chai. With Cypress you can automate tests on browsers like Firefox, Chrome, Brave and the Edge family. Cypress is known for easy setup, faster test execution, debugging capabilities and an active community."
+        },
+        {
+          "q": "What languages and frameworks does Cypress support?",
+          "a": "Unlike Selenium, Cypress testing can be done only in the JavaScript programming language and supports the Mocha JS test framework. However, Cypress tests anything that runs in the context of a browser. It is back end, front end, language and framework agnostic. You'll write your tests in JavaScript, but beyond that Cypress works everywhere."
+        },
+        {
+          "q": "Cypress vs Selenium: which is a better testing tool?",
+          "a": "Cypress supports only JavaScript whereas Selenium supports all programming languages. Cypress browser support is also limited as compared to Selenium. However, Cypress helps in faster test execution and is more developer-friendly in comparison to Selenium. To know the key differentiators, you can read our TestMu AI blog on Cypress vs Selenium."
+        }
+      ]
     }
-  ],
-  "features": {
-    "lead": "Features of",
-    "title": "TestMu AI Cypress Cloud",
-    "items": [
-      { "icon": "Code", "name": "Support all automation frameworks and languages", "body": "TestMu AI supports Selenium, Appium, and Cypress frameworks, with Java, Python, JavaScript, and more languages, offering versatile testing capabilities." },
-      { "icon": "ChartBar", "name": "Test analytics and reporting of test runs", "body": "Effortlessly integrate data sources, craft insightful dashboards, and pinpoint quality issues with detailed Test Analytics and Observability Suite." },
-      { "icon": "Plug", "name": "120+ integrations with TestMu AI", "body": "Easily integrate 120+ frameworks, codeless automation, project management tools, CI/CD plugins into TestMu AI with quick setup and thorough documentation." },
-      { "icon": "Lock", "name": "Enterprise-ready tunnel for local testing", "body": "Test locally hosted or privately hosted web apps and web pages securely and encrypted with TestMu AI tunnel, designed for enterprise-ready testing." },
-      { "icon": "MapPin", "name": "Out-of-the-box IP and geolocation testing", "body": "TestMu AI comes with an out-of-the-box built-in IP and GPS based geolocation testing feature that enables you to test on 120+ country locations and regions." },
-      { "icon": "Headset", "name": "Reliable assistance, backed by 24x7 support", "body": "Got questions? Reach our 24/7 in-app chat or email support@testmuai.com for swift assistance, ensuring prompt resolution and support." }
-    ]
-  },
-  "reviews": {
-    "lead": "Some love from",
-    "title": "our customers"
-  },
-  "faq": [
-    { "q": "What is Cypress testing tool?", "a": "Cypress is an open source end to end testing (E2E) automation framework written in JavaScript and based on Mocha and Chai. With Cypress you can automate tests on browsers like Firefox, Chrome, Brave and the Edge family. Cypress is known for easy setup, faster test execution, debugging capabilities and an active community." },
-    { "q": "What languages and frameworks does Cypress support?", "a": "Unlike Selenium, Cypress testing can be done only in the JavaScript programming language and supports the Mocha JS test framework. However, Cypress tests anything that runs in the context of a browser. It is back end, front end, language and framework agnostic. You'll write your tests in JavaScript, but beyond that Cypress works everywhere." },
-    { "q": "Cypress vs Selenium: which is a better testing tool?", "a": "Cypress supports only JavaScript whereas Selenium supports all programming languages. Cypress browser support is also limited as compared to Selenium. However, Cypress helps in faster test execution and is more developer-friendly in comparison to Selenium. To know the key differentiators, you can read our TestMu AI blog on Cypress vs Selenium." }
   ],
   "close": {
     "title": "Start testing with TestMu AI today",

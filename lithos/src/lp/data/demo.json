@@ -25,28 +25,74 @@
       "button": "Schedule Demo"
     }
   },
-  "features": {
-    "lead": "Have a question?",
-    "title": "We are here to help",
-    "body": "Be it pre-sales, onboarding, or queries in general. We're here to help you at every stage.",
-    "items": [
-      {
-        "icon": "Headset",
-        "name": "24/7 technical support",
-        "body": "Our technical experts would love to help you with any question around the platform."
-      },
-      {
-        "icon": "FileText",
-        "name": "Documentation",
-        "body": "Read our step-by-step documentation to help you onboard easily."
-      },
-      {
-        "icon": "Users",
-        "name": "Ask the community",
-        "body": "Connect, ask, and learn with tech-savvy folks on TestMu AI Community."
+  "blocks": [
+    {
+      "type": "product",
+      "s": {
+        "id": null,
+        "type": "glance",
+        "head": "Trusted by 2M+ users globally",
+        "body": [],
+        "kind": "glance",
+        "price": "",
+        "facts": [
+          [
+            "Users",
+            "2 Million+"
+          ],
+          [
+            "Enterprises",
+            "10,000+"
+          ],
+          [
+            "Countries",
+            "132+"
+          ],
+          [
+            "Guided demo",
+            "45 min"
+          ]
+        ]
       }
-    ]
-  },
+    },
+    {
+      "type": "statement",
+      "title": "Book a demo with VP Sales, Americas",
+      "body": "Deep dive into TestMu AI's platform capabilities in a 45-min demo with Somesh Ojha, VP Sales, Americas. Understand how TestMu AI can help accelerate your existing testing process and workflow."
+    },
+    {
+      "type": "features",
+      "lead": "Have a question?",
+      "title": "We are here to help",
+      "body": "Be it pre-sales, onboarding, or queries in general. We're here to help you at every stage.",
+      "items": [
+        {
+          "icon": "Headset",
+          "name": "24/7 technical support",
+          "body": "Our technical experts would love to help you with any question around the platform."
+        },
+        {
+          "icon": "FileText",
+          "name": "Documentation",
+          "body": "Read our step-by-step documentation to help you onboard easily."
+        },
+        {
+          "icon": "Users",
+          "name": "Ask the community",
+          "body": "Connect, ask, and learn with tech-savvy folks on TestMu AI Community."
+        }
+      ]
+    },
+    {
+      "type": "stories"
+    },
+    {
+      "type": "gartner"
+    },
+    {
+      "type": "reviews"
+    }
+  ],
   "close": {
     "title": "Experience the power of unified testing cloud",
     "body": "Deep dive into TestMu AI's platform capabilities in a 45-minute demo and see how it can accelerate your existing testing process and workflow.",

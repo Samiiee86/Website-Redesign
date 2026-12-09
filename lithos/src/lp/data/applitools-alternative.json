@@ -8,113 +8,155 @@
     "body": "Fast, scalable, reliable and secure test orchestration and execution platform at the right price.",
     "media": "vt"
   },
-  "compare": {
-    "lead": "Modernize your test stack.",
-    "title": "Run tests faster, smarter",
-    "body": "We've reimagined the test execution and orchestration needs to help customers of all sizes be more successful. TestMu AI provides a scalable on-demand testing infrastructure for customers to run their tests at any point in the development cycle.",
-    "rival": "Applitools",
-    "groups": [
-      {
-        "label": "Visual testing",
-        "rows": [
-          {
-            "name": "Performance",
-            "values": [
-              "70% faster",
-              "Limited"
-            ]
-          },
-          {
-            "name": "Freemium",
-            "values": [
-              "2000 screenshots",
-              "Limited"
-            ]
-          },
-          {
-            "name": "Figma support",
-            "values": [
-              "Advanced",
-              true
-            ]
-          },
-          {
-            "name": "Visual AI",
-            "values": [
-              true,
-              true
-            ]
-          },
-          {
-            "name": "Ignore displacement diffs",
-            "values": [
-              "Advanced",
-              "Limited"
-            ]
-          },
-          {
-            "name": "Smart baseline",
-            "values": [
-              true,
-              false
-            ]
-          },
-          {
-            "name": "Visual testing on real devices",
-            "values": [
-              true,
-              false
-            ]
-          },
-          {
-            "name": "Component testing (Storybook)",
-            "values": [
-              "4X faster",
-              true
-            ]
-          },
-          {
-            "name": "Deployment",
-            "values": [
-              "TestMu AI or any cloud",
-              "Public and private clouds"
-            ]
-          },
-          {
-            "name": "AI based insights",
-            "values": [
-              "Advanced",
-              "Limited"
-            ]
-          },
-          {
-            "name": "Cost",
-            "values": [
-              "Up to 70% cost savings",
-              false
-            ]
-          }
-        ]
-      }
-    ]
-  },
-  "rows": [
+  "blocks": [
     {
-      "title": "Deliver visually perfect digital experience",
+      "type": "statement",
+      "title": "Modernize your test stack. Run tests faster, smarter",
+      "body": "Our competitors have been bound to a monolithic architecture leading to flaky execution, slow performance and higher pricing at the cost of customers. TestMu AI provides a scalable on-demand testing infrastructure so customers can run their tests at any point in the development cycle."
+    },
+    {
+      "type": "compare",
+      "lead": "TestMu AI and Applitools,",
+      "title": "feature by feature",
+      "body": "We've reimagined the test execution and orchestration needs to help customers of all sizes be more successful. TestMu AI provides a scalable on-demand testing infrastructure for customers to run their tests at any point in the development cycle.",
+      "rival": "Applitools",
+      "groups": [
+        {
+          "label": "Visual testing",
+          "rows": [
+            {
+              "name": "Performance",
+              "values": [
+                "70% faster",
+                "Limited"
+              ]
+            },
+            {
+              "name": "Freemium",
+              "values": [
+                "2000 screenshots",
+                "Limited"
+              ]
+            },
+            {
+              "name": "Figma support",
+              "values": [
+                "Advanced",
+                true
+              ]
+            },
+            {
+              "name": "Visual AI",
+              "values": [
+                true,
+                true
+              ]
+            },
+            {
+              "name": "Ignore displacement diffs",
+              "values": [
+                "Advanced",
+                "Limited"
+              ]
+            },
+            {
+              "name": "Smart baseline",
+              "values": [
+                true,
+                false
+              ]
+            },
+            {
+              "name": "Visual testing on real devices",
+              "values": [
+                true,
+                false
+              ]
+            },
+            {
+              "name": "Component testing (Storybook)",
+              "values": [
+                "4X faster",
+                true
+              ]
+            },
+            {
+              "name": "Deployment",
+              "values": [
+                "TestMu AI or any cloud",
+                "Public and private clouds"
+              ]
+            },
+            {
+              "name": "AI based insights",
+              "values": [
+                "Advanced",
+                "Limited"
+              ]
+            },
+            {
+              "name": "Cost",
+              "values": [
+                "Up to 70% cost savings",
+                false
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "tour",
+      "lead": "Deliver visually perfect",
+      "title": "digital experience",
       "body": "TestMu AI Visual Regression Cloud ensures that the visual appearance and functionality of your web applications remain consistent and error-free, ultimately improving the digital experience and business performance.",
-      "checks": [
-        "Ensure consistent layouts, designs and functionality of apps",
-        "Automated Visual Regression tests on 50,000+ different desktop and real devices",
-        "Perform Pixel-to-Pixel Image and DOM comparison",
-        "Integrate with your CI/CD pipeline and trigger visual regression tests on every deployment"
-      ],
-      "media": "vt"
+      "tabs": [
+        {
+          "tab": "Consistent layouts",
+          "title": "Consistent layouts and designs",
+          "body": "Ensure consistent layouts, designs and functionality of apps.",
+          "media": "vt",
+          "perks": []
+        },
+        {
+          "tab": "50,000+ devices",
+          "title": "Visual tests on 50,000+ devices",
+          "body": "Automated visual regression tests on 50,000+ different desktop and real devices.",
+          "media": "rdc",
+          "perks": []
+        },
+        {
+          "tab": "Pixel comparison",
+          "title": "Pixel-to-pixel comparison",
+          "body": "Perform pixel-to-pixel image and DOM comparison.",
+          "media": "vt",
+          "perks": []
+        },
+        {
+          "tab": "CI/CD ready",
+          "title": "Trigger on every deployment",
+          "body": "Integrate with your CI/CD pipeline and trigger visual regression tests on every deployment.",
+          "media": "he",
+          "perks": []
+        }
+      ]
+    },
+    {
+      "type": "fold",
+      "name": "home-unified"
+    },
+    {
+      "type": "stories"
+    },
+    {
+      "type": "gartner"
+    },
+    {
+      "type": "reviews",
+      "lead": "Some love from",
+      "title": "our customers"
     }
   ],
-  "reviews": {
-    "lead": "Some love from",
-    "title": "our customers"
-  },
   "close": {
     "title": "Experience the power of unified testing cloud",
     "body": "Get access to solutions built on enterprise-grade security, privacy, and compliance.",

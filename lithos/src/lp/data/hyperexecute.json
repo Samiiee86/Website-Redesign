@@ -10,47 +10,197 @@
     "primary": "Try it now",
     "media": "he"
   },
-  "rows": [
+  "blocks": [
     {
-      "title": "AI-native test orchestration",
-      "body": "Our test orchestration automatically groups and distributes your tests intelligently across different testing environments. It takes into account past executions, automatically reorders the tests to surface failures faster.",
-      "media": "he"
+      "type": "fold",
+      "name": "he-frameworks"
     },
     {
-      "title": "Real time console and execution logs",
-      "body": "Get all the test execution logs like terminal logs, network logs, commands, exceptions, test run video and more in a single intuitive dashboard. No more stitching of separate terminal, test execution logs, like legacy test clouds.",
-      "media": "he"
+      "type": "tour",
+      "lead": "Orchestration that",
+      "title": "works the way you do",
+      "body": "Runs on Linux containers, macOS and Windows, with every major language and framework built in.",
+      "tabs": [
+        {
+          "tab": "AI orchestration",
+          "title": "AI-native test orchestration",
+          "body": "Automatically groups and distributes tests across environments, using past executions to reorder tests so failures surface first.",
+          "media": "he",
+          "perks": [
+            {
+              "b": "Smart grouping",
+              "p": "Tests are distributed intelligently across environments."
+            },
+            {
+              "b": "Failures first",
+              "p": "Past executions reorder the run."
+            }
+          ]
+        },
+        {
+          "tab": "Live console",
+          "title": "Real-time console and execution logs",
+          "body": "Terminal logs, network logs, commands, exceptions and test run video in one intuitive dashboard.",
+          "media": "he",
+          "perks": [
+            {
+              "b": "One dashboard",
+              "p": "No more stitching separate logs together."
+            }
+          ]
+        },
+        {
+          "tab": "Reports",
+          "title": "Automatic report generation",
+          "body": "AI-native reports for each build, so you stop gathering data from multiple sources.",
+          "media": "ac",
+          "perks": [
+            {
+              "b": "Per-build reports",
+              "p": "Analyze the quality of every build."
+            }
+          ]
+        },
+        {
+          "tab": "Real devices",
+          "title": "Real device test execution",
+          "body": "Parallelize testing on multiple real Android and iOS devices at once with broad device compatibility.",
+          "media": "rdc",
+          "perks": [
+            {
+              "b": "Android and iOS",
+              "p": "Run on many real devices in parallel."
+            }
+          ]
+        },
+        {
+          "tab": "Visual testing",
+          "title": "Visual testing with HyperExecute",
+          "body": "Compare screenshots, identify pixel variations and keep visual consistency across browsers and devices.",
+          "media": "vt",
+          "perks": [
+            {
+              "b": "Pixel-perfect",
+              "p": "Spot pixel variations across browsers and devices."
+            }
+          ]
+        }
+      ]
     },
     {
-      "title": "Automatic report generation",
-      "body": "HyperExecute enables developers and testers to truly analyze the quality of their builds through AI-native reports, generated for each build. Eliminating the need of gathering data from multiple sources and building extensive reporting frameworks.",
-      "media": "he"
+      "type": "fold",
+      "name": "he-measured"
     },
     {
-      "title": "Real device test execution",
-      "body": "Parallelise testing on multiple real mobile devices at once. Enjoy broad device compatibility, including Android, iOS, ensuring comprehensive testing and impeccable functionality. Embrace real-world scenarios and bid farewell to virtual device limitations.",
-      "media": "he"
+      "type": "product",
+      "s": {
+        "id": null,
+        "type": "caps",
+        "head": "Why HyperExecute",
+        "body": [
+          "The speed of a local setup and the smartness of a cloud grid."
+        ],
+        "items": [
+          [
+            "Intelligent test execution",
+            "Smart test discovery, intelligent retries and fail fast, out of the box."
+          ],
+          [
+            "AI-based CI features",
+            "Hit the right APIs, prepare test data and generate post-test analytics."
+          ],
+          [
+            "Customizable environments",
+            "Add the right dependencies to your runners using pre and post scripts."
+          ],
+          [
+            "Test artifact management",
+            "Reports, videos and logs from all environments in one downloadable file."
+          ],
+          [
+            "Command line binary",
+            "Trigger tests from your local system and CI alike with one CLI."
+          ],
+          [
+            "Automatic tunnel management",
+            "Private websites reached through a dedicated NAT instance for the highest security."
+          ],
+          [
+            "Dependency caching",
+            "Environment and framework dependencies are cached, so later runs get faster."
+          ],
+          [
+            "Smart workflows",
+            "Schedule jobs with workflows and run them automatically."
+          ],
+          [
+            "Great support",
+            "Detailed documentation and support are one click away."
+          ]
+        ]
+      }
+    },
+    {
+      "type": "rows",
+      "items": [
+        {
+          "title": "HyperExecute for private cloud",
+          "body": "For enterprises that keep everything behind their own firewalls, set up your own cloud runners and storage so no data leaves your network.",
+          "checks": [
+            "Own cloud runners",
+            "Own storage"
+          ],
+          "media": "he"
+        },
+        {
+          "title": "Enterprise-grade security, privacy and compliance",
+          "body": "All test data is encrypted in transit and at rest, access is rigorously controlled and all machines are auto purged after test execution.",
+          "checks": [
+            "Encrypted in transit and at rest",
+            "Machines auto purged"
+          ],
+          "media": "ac"
+        }
+      ]
+    },
+    {
+      "type": "fold",
+      "name": "he-ci-cd"
+    },
+    {
+      "type": "product",
+      "s": {
+        "id": null,
+        "type": "strat",
+        "head": "Watch this space: beta features",
+        "body": [
+          "Enroll in our beta programme to experience a new world of software testing."
+        ],
+        "items": [
+          [
+            "Performance tests",
+            "Run performance tests on HyperExecute with full control on load generation and distribution from regions across the globe."
+          ],
+          [
+            "Flaky test analysis",
+            "Analyze and prevent inconsistencies in your test cases at the door."
+          ],
+          [
+            "Scheduled workflows",
+            "Schedule workflows that run tests automatically to monitor your environments."
+          ]
+        ]
+      }
+    },
+    {
+      "type": "stories"
+    },
+    {
+      "type": "reviews",
+      "lead": "They talk about it",
+      "title": "better than us"
     }
   ],
-  "features": {
-    "lead": "The speed of a local setup,",
-    "title": "the smartness of a cloud grid",
-    "items": [
-      { "icon": "Brain", "name": "Intelligent test execution", "body": "Comes with AI-native smart capabilities out-of-the-box. Set up test discovery and execution in multiple ways, configure for intelligent retries of tests, fail fast and much more." },
-      { "icon": "Sparkles", "name": "AI based CI features", "body": "Fast-track your testing efforts by intelligently hitting the right APIs, preparing the test data, and generating post-testing analytics, among other AI based features, so that you can be assured of a swift go-to-market." },
-      { "icon": "Settings", "name": "Customizable test environments", "body": "Completely customize your test execution environment and add right dependencies to your runners using pre and post-scripts. Testing just like you need it." },
-      { "icon": "FileText", "name": "Test artifact management", "body": "Collates test execution artifacts like reports, videos, logs, etc, from all environments into a single downloadable file that can be obtained directly from the dashboard. Managing artifacts has never been this simple." },
-      { "icon": "SquareTerminal", "name": "Command line binary", "body": "HyperExecute's command line (CLI), allows you to trigger tests from your local system and CI alike. Uniform user experience makes it intuitive to adopt and integrate HyperExecute in any environment." },
-      { "icon": "Lock", "name": "Automatic tunnel management", "body": "Comes with automatic tunnel management for private websites through a dedicated NAT (Network Address Translation) instance ensuring the highest security. Rest assured that your data is protected." },
-      { "icon": "Database", "name": "Dependency caching", "body": "Intelligently caches all environment and framework-level dependencies that ensure all your subsequent test runs become faster, eventually cutting down your test execution time." },
-      { "icon": "Workflow", "name": "Smart workflows", "body": "Now schedule your jobs with Workflows and enable execution automatically." },
-      { "icon": "Headset", "name": "Great support", "body": "Support is just a click away. HyperExecute comes with detailed support documentation to help you get the best out of our product." }
-    ]
-  },
-  "reviews": {
-    "lead": "They talk about it",
-    "title": "better than us"
-  },
   "close": {
     "title": "Ready to try HyperExecute?",
     "body": "Connect with our experts and learn how to save hours every day by executing your tests at HyperExecute speeds.",

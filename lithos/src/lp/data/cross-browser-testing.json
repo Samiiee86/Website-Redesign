@@ -8,47 +8,124 @@
     "body": "Easily perform cross browser testing for seamless experience across 50,000+ real devices, browsers and OS.",
     "media": "cbt"
   },
-  "rows": [
+  "blocks": [
     {
-      "title": "Integrated native developer tools for debugging",
-      "body": "Be it Chrome, Safari, Microsoft Edge, Yandex or even mobile browsers, every browser on TestMu AI cloud comes with pre-installed native developer tools to help you debug.",
-      "media": "cbt"
+      "type": "tour",
+      "lead": "Debug, upload, extend",
+      "title": "inside every browser",
+      "body": "Every browser on the TestMu AI cloud comes ready for real debugging work.",
+      "tabs": [
+        {
+          "tab": "Developer tools",
+          "title": "Integrated native developer tools for debugging",
+          "body": "Be it Chrome, Safari, Microsoft Edge, Yandex or even mobile browsers, every browser on TestMu AI cloud comes with pre-installed native developer tools to help you debug.",
+          "media": "cbt",
+          "perks": []
+        },
+        {
+          "tab": "File upload",
+          "title": "File upload capability in cross browser testing",
+          "body": "Simply upload your required file (txt, pdf, doc, xls, docx, xlsx) using Google Drive or any data storage cloud and open it in the remote VM. After downloading the file, it would be available for browser testing.",
+          "media": "cbt",
+          "perks": []
+        },
+        {
+          "tab": "Extensions",
+          "title": "Cross browser test with extensions",
+          "body": "The pre-loaded extension feature lets you add Chrome extensions to the test environment before initiating a session. This way, you won't need to log in and add extensions repeatedly inside virtual machines.",
+          "media": "cbt",
+          "perks": []
+        },
+        {
+          "tab": "Accessibility",
+          "title": "Accessibility browser testing",
+          "body": "Harness the power of Screen Reader for Windows and Mac sessions to test digital content accessibility and visual recognition of your websites.",
+          "media": "vt",
+          "perks": []
+        }
+      ]
     },
     {
-      "title": "File upload capability in cross browser testing",
-      "body": "Simply upload your required file (txt, pdf, doc, xls, docx, xlsx) using Google Drive or any data storage cloud and open it in the remote VM. After downloading the file, it would be available for browser testing.",
-      "media": "cbt"
+      "type": "statement",
+      "title": "2M+ devs and QAs rely on TestMu AI",
+      "body": "Deliver immersive digital experiences with next-generation mobile apps and cross browser testing cloud."
     },
     {
-      "title": "Cross browser test with extensions",
-      "body": "The pre-loaded extension feature lets you add Chrome extensions to the test environment before initiating a session. This way, you won't need to log in and add extensions repeatedly inside virtual machines.",
-      "media": "cbt"
+      "type": "bento",
+      "lead": "Key features of",
+      "title": "TestMu AI cross browser testing",
+      "body": "Everything you need to check compatibility on any browser, device and OS.",
+      "items": [
+        {
+          "title": "Test on real device cloud",
+          "body": "For the most accurate test results, run your cross-browser testing across a variety of real Android and iOS devices.",
+          "media": "rdc"
+        },
+        {
+          "title": "3000+ combinations of browsers",
+          "body": "Check cross browser compatibility on legacy to latest versions of browsers on any device in any OS.",
+          "media": "cbt"
+        },
+        {
+          "title": "Test staging and localhost webpages",
+          "body": "Access browsers online to test your locally hosted web apps through TestMu AI Tunnel.",
+          "media": "cbt"
+        },
+        {
+          "title": "Enterprise-grade security",
+          "body": "Secure cloud-based testing platform certified by leading regulatory bodies including HIPAA, GDPR, CSA, CCPA and BSI, ISO.",
+          "media": "ac"
+        },
+        {
+          "title": "120+ integrations",
+          "body": "Integrate effortlessly with your testing stack through a wide array of 120+ out-of-the-box integrations.",
+          "media": "ac"
+        },
+        {
+          "title": "Geolocation testing",
+          "body": "Test your website from different geoIPs to make sure your users get the perfect experience across all locations.",
+          "media": "cbt"
+        }
+      ]
     },
     {
-      "title": "Accessibility browser testing",
-      "body": "Harness the power of Screen Reader for Windows and Mac sessions to test digital content accessibility and visual recognition of your websites. Test your website and web apps on TestMu AI to ensure accessibility for a seamless user experience.",
-      "media": "cbt"
+      "type": "stories"
+    },
+    {
+      "type": "gartner"
+    },
+    {
+      "type": "reviews"
+    },
+    {
+      "type": "faq",
+      "items": [
+        {
+          "q": "What is cross browser testing?",
+          "a": "Automation testing is the use of software tools and scripts to execute test cases, comparing actual outcomes with predicted outcomes. It helps QA teams accelerate testing, improve test accuracy, and efficiently manage repetitive tasks."
+        },
+        {
+          "q": "How does automation testing differ from manual testing?",
+          "a": "Automation testing utilizes scripts to automate test cases, enhancing speed and efficiency over manual testing. It's optimal for repetitive tasks, regression testing, and load testing. Conversely, manual testing depends on human intervention, rendering it more error prone and slower for extensive testing."
+        },
+        {
+          "q": "How to test a website on different browsers?",
+          "a": "To test different browsers identify target browsers and devices next enter your URL in TestMu AI cloud browser testing platform and perform manual testing or automate tests with frameworks."
+        },
+        {
+          "q": "Can we do cross-browser testing manually?",
+          "a": "Yes, you can manually conduct cross-browser testing, but it can be time-consuming and challenging to cover all scenarios. Using TestMu AI streamlines this process by providing a cloud-based platform for efficient testing across multiple browsers and devices."
+        },
+        {
+          "q": "What is the best cross-browser testing tool?",
+          "a": "TestMu AI is a leading cross-browser testing tool, allowing you to test your website or web application across multiple browsers and operating systems to ensure compatibility and functionality."
+        },
+        {
+          "q": "How do I test cross-browser testing in Selenium?",
+          "a": "To test cross-browser compatibility with Selenium: 1. Use Selenium WebDriver to write your test scripts. 2. Set up your test environment to include different browsers. 3. Use Selenium Grid or a cloud-based service like TestMu AI for broader browser coverage. 4. Write test cases targeting specific browser behaviors. 5. Execute tests across multiple browsers to ensure compatibility. 6. Analyze test results for any discrepancies or failures across browsers."
+        }
+      ]
     }
-  ],
-  "features": {
-    "lead": "Key features of",
-    "title": "TestMu AI cross browser testing",
-    "items": [
-      { "icon": "Smartphone", "name": "Test on real device cloud", "body": "For the most accurate test results, run your cross-browser testing across a variety of real Android and iOS devices." },
-      { "icon": "Globe", "name": "3000+ combinations of browsers", "body": "Check cross browser compatibility on legacy to latest versions of browsers on any device in any OS." },
-      { "icon": "Lock", "name": "Test staging and localhost webpages", "body": "Access browsers online to test your locally hosted web apps through TestMu AI Tunnel." },
-      { "icon": "ShieldCheck", "name": "Enterprise-grade security", "body": "Secure cloud-based testing platform certified by leading regulatory bodies including HIPAA, GDPR, CSA, CCPA and BSI, ISO." },
-      { "icon": "Plug", "name": "120+ integrations", "body": "Integrate effortlessly with your testing stack through a wide array of 120+ out-of-the-box integrations." },
-      { "icon": "MapPin", "name": "Geolocation testing", "body": "Test your website from different geoIPs to make sure your users get the perfect experience across all locations." }
-    ]
-  },
-  "faq": [
-    { "q": "What is cross browser testing?", "a": "Automation testing is the use of software tools and scripts to execute test cases, comparing actual outcomes with predicted outcomes. It helps QA teams accelerate testing, improve test accuracy, and efficiently manage repetitive tasks." },
-    { "q": "How does automation testing differ from manual testing?", "a": "Automation testing utilizes scripts to automate test cases, enhancing speed and efficiency over manual testing. It's optimal for repetitive tasks, regression testing, and load testing. Conversely, manual testing depends on human intervention, rendering it more error prone and slower for extensive testing." },
-    { "q": "How to test a website on different browsers?", "a": "To test different browsers identify target browsers and devices next enter your URL in TestMu AI cloud browser testing platform and perform manual testing or automate tests with frameworks." },
-    { "q": "Can we do cross-browser testing manually?", "a": "Yes, you can manually conduct cross-browser testing, but it can be time-consuming and challenging to cover all scenarios. Using TestMu AI streamlines this process by providing a cloud-based platform for efficient testing across multiple browsers and devices." },
-    { "q": "What is the best cross-browser testing tool?", "a": "TestMu AI is a leading cross-browser testing tool, allowing you to test your website or web application across multiple browsers and operating systems to ensure compatibility and functionality." },
-    { "q": "How do I test cross-browser testing in Selenium?", "a": "To test cross-browser compatibility with Selenium: 1. Use Selenium WebDriver to write your test scripts. 2. Set up your test environment to include different browsers. 3. Use Selenium Grid or a cloud-based service like TestMu AI for broader browser coverage. 4. Write test cases targeting specific browser behaviors. 5. Execute tests across multiple browsers to ensure compatibility. 6. Analyze test results for any discrepancies or failures across browsers." }
   ],
   "close": {
     "title": "Start testing with TestMu AI today",

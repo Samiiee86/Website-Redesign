@@ -8,50 +8,45 @@
     "body": "TestMu AI's platform is constantly improving as we release new features requested by our clients every single week.",
     "media": "kane"
   },
-  "reviews": {
-    "lead": "Valuable feedback",
-    "title": "from our users",
-    "keys": [
-      "james-davis",
-      "michelle-walstra",
-      "microsoft-india-and-south-asia",
-      "stephan-smuts",
-      "ben-pritchard",
-      "matthew-bryson",
-      "hiroyuki-maruno",
-      "eric-g",
-      "karine-kirche",
-      "yash-jain",
-      "ibrahim-tanyalcin"
-    ]
-  },
-  "features": {
-    "lead": "More reasons",
-    "title": "to love TestMu AI",
-    "body": "A leading agentic AI quality engineering platform, trusted globally by 3M+ users and 18K+ enterprises in 132 countries, with 1.5B+ tests run.",
-    "items": [
-      {
-        "icon": "ChartBar",
-        "name": "A Leader in the 2026 Gartner Magic Quadrant",
-        "body": "TestMu AI positioned as a Leader in the 2026 Gartner® Magic Quadrant™."
-      },
-      {
-        "icon": "Brain",
-        "name": "Recognized by Forrester",
-        "body": "TestMu AI recognized in The Forrester Wave™: Autonomous Testing Platforms, Q4 2025."
-      },
-      {
-        "icon": "ShieldCheck",
-        "name": "Enterprise-grade security",
-        "body": "We safeguard your data and AI systems with global security, privacy, responsible AI, and ESG standards."
-      },
-      {
-        "icon": "Plug",
-        "name": "Integrations",
-        "body": "Works where you work, 120+ integrations with the tools your team relies on."
-      }
-    ]
-  },
+  "blocks": [
+    {
+      "type": "statement",
+      "title": "Focus on testing, not orchestration",
+      "body": "TestMu AI is creating that next level of efficiency around test automation so that people can actually focus on testing versus test orchestration. Satya Nadella, CEO, Microsoft."
+    },
+    {
+      "type": "reviews",
+      "lead": "Valuable feedback",
+      "title": "from our users",
+      "keys": [
+        "james-davis",
+        "michelle-walstra",
+        "microsoft-india-and-south-asia",
+        "stephan-smuts",
+        "ben-pritchard",
+        "matthew-bryson",
+        "hiroyuki-maruno",
+        "eric-g",
+        "karine-kirche",
+        "yash-jain",
+        "ibrahim-tanyalcin"
+      ]
+    },
+    {
+      "type": "stories",
+      "lead": "3M+ devs and QAs",
+      "title": "rely on TestMu AI",
+      "body": "Dashlane reduced test execution time by 50% with HyperExecute, a stable test platform with excellent customer support."
+    },
+    {
+      "type": "fold",
+      "name": "home-reasons"
+    },
+    {
+      "type": "fold",
+      "name": "home-as-seen-on"
+    }
+  ],
   "close": {
     "title": "3M+ devs and QAs rely on TestMu AI",
     "body": "Deliver immersive digital experiences with next-generation mobile apps and cross browser testing cloud.",

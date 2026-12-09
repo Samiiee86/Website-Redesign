@@ -1028,6 +1028,36 @@ declare global {
   }
 }
 
+/* one product page section on its own, for the ad pages */
+export function ProductSection({ s, cta }: { s: Sec; cta?: string }) {
+  switch (s.type) {
+    case "glance":
+      return <Glance s={s} />;
+    case "steps":
+      return <Steps s={s} />;
+    case "caps":
+      return <Caps s={s} />;
+    case "strat":
+      return <Strat s={s} />;
+    case "cmp":
+      return <Compare s={{ ...s, cta }} />;
+    case "data":
+      return <Data s={s} />;
+    case "groups":
+      return <Groups s={s} />;
+    case "mcp":
+      return <Mcp s={s} />;
+    case "devices":
+      return <Devices s={s} />;
+    case "teams":
+      return <Teams s={s} />;
+    case "stories":
+      return <Stories s={s} />;
+    default:
+      return null;
+  }
+}
+
 export default function ProductPage({ d }: { d: PageData }) {
   const kit = useRef<HTMLDivElement>(null);
 

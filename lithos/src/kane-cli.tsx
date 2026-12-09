@@ -248,7 +248,7 @@ function Hero() {
 }
 
 /* the coding agents, as a quiet row of marks over the agents fold's picture */
-function AgentStrip() {
+export function AgentStrip() {
   return (
     <div className="flex flex-col items-center gap-6 pb-12">
       <p className={LABEL}>For every coding agent you build with</p>
@@ -334,7 +334,7 @@ function Flow({ title, steps, end, ok, note }: { title: string; steps: string[];
   );
 }
 
-function Problem() {
+export function Problem() {
   return (
     <Section>
       <FoldHead lead="Code ships faster" title="than you can prove it works" body="A quick click-through catches the obvious. It leaves nothing the next person can check." />
@@ -371,7 +371,7 @@ const stages = [
   { n: "05", tab: "Report", icon: FileCheck2, title: "What is proven, what failed, what is still open", body: "The report maps every result to its criterion and seals the evidence, so a reviewer can check it without rerunning anything.", screen: <ReportScreen />, scene: "rep" },
 ];
 
-function HowItWorks() {
+export function HowItWorks() {
   return (
     <Section>
       <FoldHead
@@ -426,7 +426,7 @@ const gets = [
   { title: "Track every requirement to a run", body: "Link tests to your requirements and see which ones a real run has proven.", link: "Learn more about coverage", screen: <CoverageScreen />, scene: "gov" },
 ];
 
-function WhatYouGet() {
+export function WhatYouGet() {
   const [at, setAt] = useState(0);
   const go = (d: number) => setAt((i) => (i + d + gets.length) % gets.length);
   const g = gets[at];
@@ -522,7 +522,7 @@ function Fill({ paused }: { paused: boolean }) {
   return <span className="absolute inset-y-0 left-0 -top-px h-0.5 bg-foreground" style={{ width: full ? "100%" : "0%", transition: paused ? "none" : `width ${STEP_MS}ms linear` }} />;
 }
 
-function AgentsPipelines() {
+export function AgentsPipelines() {
   const [step, setStep] = useState(0);
   const [paused, setPaused] = useState(false);
   useEffect(() => {
@@ -704,7 +704,7 @@ function StackScreen() {
   );
 }
 
-function KeepStack() {
+export function KeepStack() {
   return (
     <Section>
       <FoldHead
@@ -753,7 +753,7 @@ const cases: (UseCase & { name: string; why: string })[] = [
 ];
 const CASE_SCENES = ["cbt", "at", "gov", "vt", "cloud", "hx"];
 
-function UseCases() {
+export function UseCases() {
   return (
     <Section>
       <FoldHead
@@ -827,7 +827,7 @@ const initials = (n: string) =>
     .map((w) => w[0].toUpperCase())
     .join("");
 
-function Builders() {
+export function Builders() {
   const [at, setAt] = useState(0);
   const go = (d: number) => setAt((i) => (i + d + builders.length) % builders.length);
   return (
@@ -1087,7 +1087,8 @@ function Page() {
   );
 }
 
-createRoot(document.getElementById("root")!).render(
+/* the ad pages (data-page) borrow this page's folds; only mount here */
+if (!document.body.dataset.page) createRoot(document.getElementById("root")!).render(
   <StrictMode>
     <MotionConfig reducedMotion="user">
       <Page />

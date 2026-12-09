@@ -10,78 +10,158 @@
     "secondary": "Book a Demo",
     "media": "ac"
   },
-  "rows": [
+  "blocks": [
     {
-      "title": "Real device cloud to test mobile experience",
-      "body": "Test unhandled errors, UI/UX, performance, and functionality of your apps before they reach production, on the widest range of mobile and OTT devices: iOS, Android, iPad, Amazon Fire TV, Roku TV and Apple TV.",
-      "checks": [
-        "Dedicated real devices cloud for enterprises",
-        "Network throttling for 2G, 3G, 4G and 5G",
-        "Manual and automated app testing to debug real world scenarios"
-      ],
-      "media": "rdc"
+      "type": "product",
+      "s": {
+        "type": "glance",
+        "id": null,
+        "head": "Poor digital experience is the silent killer of brand image",
+        "body": [
+          "Digital experience drives revenue, margin and repeat purchases."
+        ],
+        "price": "",
+        "facts": [
+          [
+            "Revenue growth",
+            "19% average increase for companies that invest more in digital experience (Forrester Analytics)"
+          ],
+          [
+            "Gross margin",
+            "20% increase for the same companies (Forrester Analytics)"
+          ],
+          [
+            "Repeat purchase",
+            "91% of users are more likely to repeat a purchase after a positive experience (Salesforce)"
+          ],
+          [
+            "Purchase decisions",
+            "71% say they made a purchase decision based on experience quality (Salesforce)"
+          ]
+        ]
+      }
     },
     {
-      "title": "Continuous testing cloud for quality digital experience",
-      "body": "Rapidly test and deploy changes to your web and mobile applications up to 70% faster, to accelerate development and improve time-to-market.",
-      "checks": [
-        "Cross browser testing on 3,000+ browsers and OS",
-        "Hyper scalable test execution",
-        "Deep insights and observability"
-      ],
-      "media": "he"
+      "type": "tour",
+      "lead": "One cloud",
+      "title": "for digital experience",
+      "body": "Real devices, continuous testing and visual regression for web and mobile applications.",
+      "tabs": [
+        {
+          "tab": "Real devices",
+          "title": "Real device cloud to test mobile experience",
+          "body": "Test unhandled errors, UI/UX, performance, and functionality of your apps before they reach production, on the widest range of mobile and OTT devices: iOS, Android, iPad, Amazon Fire TV, Roku TV and Apple TV.",
+          "media": "rdc",
+          "perks": [
+            {
+              "b": "Dedicated",
+              "p": "Real devices cloud for enterprises"
+            },
+            {
+              "b": "Throttling",
+              "p": "2G, 3G, 4G and 5G networks"
+            },
+            {
+              "b": "Debugging",
+              "p": "Manual and automated app testing for real world scenarios"
+            }
+          ]
+        },
+        {
+          "tab": "Continuous testing",
+          "title": "Continuous testing cloud for quality digital experience",
+          "body": "Rapidly test and deploy changes to your web and mobile applications up to 70% faster, to accelerate development and improve time-to-market.",
+          "media": "he",
+          "perks": [
+            {
+              "b": "Coverage",
+              "p": "Cross browser testing on 3,000+ browsers and OS"
+            },
+            {
+              "b": "Scale",
+              "p": "Hyper scalable test execution"
+            },
+            {
+              "b": "Insight",
+              "p": "Deep insights and observability"
+            }
+          ]
+        },
+        {
+          "tab": "Visual testing",
+          "title": "Deliver visually perfect digital experience",
+          "body": "Keep the visual appearance and functionality of your web applications consistent and error-free, release after release.",
+          "media": "vt",
+          "perks": [
+            {
+              "b": "Devices",
+              "p": "Automated visual regression on 3,000+ desktop and real devices"
+            },
+            {
+              "b": "Comparison",
+              "p": "Pixel-to-pixel image and DOM comparison"
+            },
+            {
+              "b": "CI/CD",
+              "p": "Visual regression tests on every deployment"
+            }
+          ]
+        }
+      ]
     },
     {
-      "title": "Deliver visually perfect digital experience",
-      "body": "Keep the visual appearance and functionality of your web applications consistent and error-free, release after release.",
-      "checks": [
-        "Automated visual regression tests on 3,000+ desktop and real devices",
-        "Pixel-to-pixel image and DOM comparison",
-        "Visual regression tests on every deployment through CI/CD"
-      ],
-      "media": "vt"
+      "type": "statement",
+      "title": "Massive disruption is happening in every industry",
+      "body": "The quality of digital experiences is crucial for the success of every enterprise, and it demands a cohesive approach to quality engineering, monitoring, and analytics that spans across applications, devices, and networks."
+    },
+    {
+      "type": "product",
+      "s": {
+        "type": "caps",
+        "id": null,
+        "head": "Why digital businesses love TestMu AI",
+        "body": [],
+        "items": [
+          [
+            "Single sign-on",
+            "Easily enable SSO with TestMu AI and integrate with tools like Okta, Active Directory, and OneLogin to onboard your teams seamlessly."
+          ],
+          [
+            "Multi-channel support",
+            "Access free in-product training, detailed documentation, a learning hub, a dedicated account manager, and 24x7 customer support."
+          ],
+          [
+            "Powerful integrations",
+            "Boost productivity with 120+ out-of-the-box integrations, covering CI/CD, project management, codeless automation, test management, and reporting tools."
+          ],
+          [
+            "Tailor-made plans",
+            "Customize plans to fit your unique business needs by selecting the features you want, no questions asked."
+          ],
+          [
+            "High performance infrastructure",
+            "Our single-use VMs provide optimal testing conditions every time, eliminating the need for costly in-house infrastructure."
+          ],
+          [
+            "Actionable insights",
+            "Access detailed reports on test runs, platform usage, execution logs, and videos, or integrate with your analytics tool to create custom insights."
+          ]
+        ]
+      }
+    },
+    {
+      "type": "stories",
+      "lead": "Success stories of",
+      "title": "TestMu AI"
+    },
+    {
+      "type": "reviews"
+    },
+    {
+      "type": "fold",
+      "name": "home-reasons"
     }
   ],
-  "features": {
-    "lead": "Why digital businesses",
-    "title": "love TestMu AI",
-    "items": [
-      {
-        "icon": "KeyRound",
-        "name": "Single sign-on",
-        "body": "Easily enable SSO with TestMu AI and integrate with tools like Okta, Active Directory, and OneLogin to onboard your teams seamlessly."
-      },
-      {
-        "icon": "Headset",
-        "name": "Multi-channel support",
-        "body": "Access free in-product training, detailed documentation, a learning hub, a dedicated account manager, and 24x7 customer support."
-      },
-      {
-        "icon": "Plug",
-        "name": "Powerful integrations",
-        "body": "Boost productivity with 120+ out-of-the-box integrations, covering CI/CD, project management, codeless automation, test management, and reporting tools."
-      },
-      {
-        "icon": "Settings",
-        "name": "Tailor-made plans",
-        "body": "Customize plans to fit your unique business needs by selecting the features you want, no questions asked."
-      },
-      {
-        "icon": "Server",
-        "name": "High performance infrastructure",
-        "body": "Our single-use VMs provide optimal testing conditions every time, eliminating the need for costly in-house infrastructure."
-      },
-      {
-        "icon": "ChartBar",
-        "name": "Actionable insights",
-        "body": "Access detailed reports on test runs, platform usage, execution logs, and videos, or integrate with your analytics tool to create custom insights."
-      }
-    ]
-  },
-  "stories": {
-    "lead": "Success stories of",
-    "title": "TestMu AI"
-  },
   "close": {
     "title": "Testing built for the enterprise",
     "body": "Get access to solutions built on enterprise-grade security, privacy and compliance, with advanced access controls, data retention rules and premium support.",

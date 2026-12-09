@@ -8,142 +8,187 @@
     "body": "Switch to an AI-native E2E testing agent with fast, scalable and secure test orchestration, real-time insights and effortless test creation, a reliable alternative to testRigor.",
     "media": "kane"
   },
-  "compare": {
-    "lead": "Modernize your test stack.",
-    "title": "Run tests faster, smarter",
-    "body": "We've reimagined the test execution and orchestration needs to help customers of all sizes be more successful. TestMu AI provides a scalable on-demand testing infrastructure for customers to run their tests at any point in the development cycle.",
-    "rival": "testRigor",
-    "groups": [
-      {
-        "label": "Test authoring",
-        "rows": [
-          {
-            "name": "GenAI native test authoring",
-            "values": [
-              true,
-              false
-            ]
-          },
-          {
-            "name": "GenAI native automated test case generation",
-            "values": [
-              true,
-              false
-            ]
-          },
-          {
-            "name": "End-to-end testing",
-            "values": [
-              true,
-              false
-            ]
-          },
-          {
-            "name": "GenAI based auto-healing",
-            "values": [
-              true,
-              false
-            ]
-          },
-          {
-            "name": "Auto-healing locators",
-            "values": [
-              true,
-              true
-            ]
-          },
-          {
-            "name": "Intelligent test maintenance",
-            "values": [
-              true,
-              false
-            ]
-          },
-          {
-            "name": "Natural language based test generation",
-            "values": [
-              true,
-              false
-            ]
-          },
-          {
-            "name": "Interaction based test generation",
-            "values": [
-              true,
-              false
-            ]
-          },
-          {
-            "name": "Supported platforms (mobile, web, desktop)",
-            "values": [
-              true,
-              true
-            ]
-          },
-          {
-            "name": "Tag KaneAI on JIRA board",
-            "values": [
-              true,
-              false
-            ]
-          },
-          {
-            "name": "Root cause analysis",
-            "values": [
-              true,
-              false
-            ]
-          }
-        ]
-      }
-    ]
-  },
-  "rows": [
+  "blocks": [
     {
-      "title": "Experience the future of test automation with KaneAI",
+      "type": "statement",
+      "title": "Modernize your test stack. Run tests faster, smarter",
+      "body": "Our competitors have been bound to a monolithic architecture leading to flaky execution, slow performance and higher pricing at the cost of customers. TestMu AI provides a scalable on-demand testing infrastructure for customers to run their tests at any point in the development cycle."
+    },
+    {
+      "type": "compare",
+      "lead": "Modernize your test stack.",
+      "title": "Run tests faster, smarter",
+      "body": "We've reimagined the test execution and orchestration needs to help customers of all sizes be more successful. TestMu AI provides a scalable on-demand testing infrastructure for customers to run their tests at any point in the development cycle.",
+      "rival": "testRigor",
+      "groups": [
+        {
+          "label": "Test authoring",
+          "rows": [
+            {
+              "name": "GenAI native test authoring",
+              "values": [
+                true,
+                false
+              ]
+            },
+            {
+              "name": "GenAI native automated test case generation",
+              "values": [
+                true,
+                false
+              ]
+            },
+            {
+              "name": "End-to-end testing",
+              "values": [
+                true,
+                false
+              ]
+            },
+            {
+              "name": "GenAI based auto-healing",
+              "values": [
+                true,
+                false
+              ]
+            },
+            {
+              "name": "Auto-healing locators",
+              "values": [
+                true,
+                true
+              ]
+            },
+            {
+              "name": "Intelligent test maintenance",
+              "values": [
+                true,
+                false
+              ]
+            },
+            {
+              "name": "Natural language based test generation",
+              "values": [
+                true,
+                false
+              ]
+            },
+            {
+              "name": "Interaction based test generation",
+              "values": [
+                true,
+                false
+              ]
+            },
+            {
+              "name": "Supported platforms (mobile, web, desktop)",
+              "values": [
+                true,
+                true
+              ]
+            },
+            {
+              "name": "Tag KaneAI on JIRA board",
+              "values": [
+                true,
+                false
+              ]
+            },
+            {
+              "name": "Root cause analysis",
+              "values": [
+                true,
+                false
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "tour",
+      "lead": "The future of test automation",
+      "title": "with KaneAI",
       "body": "Effortlessly using natural language inputs, simplifying the testing process with intelligent automation.",
-      "checks": [
-        "Test generation",
-        "Multi-language code export",
-        "2-way test editing",
-        "Single click test execution",
-        "Inline test failure triaging",
-        "Audit and analyse"
-      ],
-      "media": "kane"
+      "tabs": [
+        {
+          "tab": "Test generation",
+          "title": "Test generation",
+          "body": "Write tests in natural language and let KaneAI turn them into automated steps.",
+          "media": "kane"
+        },
+        {
+          "tab": "Code export",
+          "title": "Multi-language code export",
+          "body": "Export KaneAI tests as code in the languages and frameworks your team uses.",
+          "media": "kane"
+        },
+        {
+          "tab": "2-way editing",
+          "title": "2-way test editing",
+          "body": "Edit tests in natural language or in code and keep both in step.",
+          "media": "kane"
+        },
+        {
+          "tab": "One-click run",
+          "title": "Single click test execution",
+          "body": "Run your tests in a single click on HyperExecute, 70% faster execution than traditional grids.",
+          "media": "he"
+        },
+        {
+          "tab": "Failure triage",
+          "title": "Inline test failure triaging",
+          "body": "Triage failures inline, right where the test ran.",
+          "media": "ac"
+        },
+        {
+          "tab": "Audit and analyse",
+          "title": "Audit and analyse",
+          "body": "Audit your runs and analyse results in one place.",
+          "media": "ac"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "lead": "The TestMu AI",
+      "title": "approach to AI",
+      "body": "Embedded AI into every stage of our platform for faster, smarter, and clearer test execution. Bringing you speed, intelligence, and seamless orchestration all in one place.",
+      "items": [
+        {
+          "title": "Test Manager",
+          "body": "Oversee automated and manual tests with our AI-native test case manager, tracking test run status all in one place.",
+          "media": "ac"
+        },
+        {
+          "title": "KaneAI",
+          "body": "World's first end to end software testing agent built on modern LLM to help you plan, author and evolve tests using natural language.",
+          "media": "kane"
+        },
+        {
+          "title": "HyperExecute",
+          "body": "HyperExecute optimizes test distribution with YAML, enabling real-time logging and 70% faster execution than traditional grids.",
+          "media": "he"
+        },
+        {
+          "title": "Test Intelligence",
+          "body": "AI-driven insights help identify flaky tests, analyze failures, and provide actionable recommendations.",
+          "media": "ac"
+        }
+      ]
+    },
+    {
+      "type": "stories"
+    },
+    {
+      "type": "gartner"
+    },
+    {
+      "type": "reviews",
+      "lead": "Some love from",
+      "title": "our customers"
     }
   ],
-  "features": {
-    "lead": "The TestMu AI",
-    "title": "approach to AI",
-    "body": "Embedded AI into every stage of our platform for faster, smarter, and clearer test execution. Bringing you speed, intelligence, and seamless orchestration all in one place.",
-    "items": [
-      {
-        "icon": "ListChecks",
-        "name": "Test Manager",
-        "body": "Oversee automated and manual tests with our AI-Native test case manager. Create, manage, and execute test cases on TestMu AI while tracking test run status all in one place."
-      },
-      {
-        "icon": "Bot",
-        "name": "KaneAI",
-        "body": "World's first end to end software testing agent built on modern LLM to help you plan, author and evolve tests using natural language."
-      },
-      {
-        "icon": "Zap",
-        "name": "HyperExecute",
-        "body": "HyperExecute optimizes test distribution with YAML, enabling real-time logging and 70% faster execution than traditional grids."
-      },
-      {
-        "icon": "Brain",
-        "name": "Test Intelligence",
-        "body": "AI-driven insights help identify flaky tests, analyze failures, and provide actionable recommendations, ensuring more stable, reliable, and efficient test cycles."
-      }
-    ]
-  },
-  "reviews": {
-    "lead": "Some love from",
-    "title": "our customers"
-  },
   "close": {
     "title": "Experience the power of unified testing cloud",
     "body": "Get access to solutions built on enterprise-grade security, privacy, and compliance.",

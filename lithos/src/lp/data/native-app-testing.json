@@ -8,73 +8,117 @@
     "body": "Ensure flawless performance, expand test coverage and accelerate native app releases on 50,000+ real devices.",
     "media": "rdc"
   },
-  "rows": [
+  "blocks": [
     {
-      "title": "Real device cloud for native app automation",
-      "body": "Test on real iOS and Android devices for manual and automated app testing. Get public, dedicated, and on-premise device cloud.",
-      "checks": [
-        "Mimic real-world scenarios",
-        "Achieve 100% test accuracy",
-        "Test native, hybrid, and web apps"
-      ],
-      "media": "rdc"
+      "type": "tour",
+      "lead": "Native app testing,",
+      "title": "manual to automated",
+      "body": "Ensure flawless performance and expand test coverage on 50,000+ real devices.",
+      "tabs": [
+        {
+          "tab": "Real device cloud",
+          "title": "Real device cloud for native apps",
+          "body": "Test on real iOS and Android devices for manual and automated app testing, with public, dedicated and on-premise device cloud.",
+          "media": "rdc",
+          "perks": [
+            {
+              "b": "Mimic real-world scenarios",
+              "p": "Test on the devices your users hold."
+            },
+            {
+              "b": "100% test accuracy",
+              "p": "Achieve it on real hardware."
+            },
+            {
+              "b": "Native, hybrid and web",
+              "p": "Test every app type."
+            }
+          ]
+        },
+        {
+          "tab": "Orchestration",
+          "title": "Blazing-fast test orchestration cloud",
+          "body": "Next-gen testing cloud that accelerates execution up to 70% over traditional cloud grids, with the speed of local testing.",
+          "media": "he",
+          "perks": [
+            {
+              "b": "Up to 70% faster",
+              "p": "Than traditional cloud grids."
+            }
+          ]
+        },
+        {
+          "tab": "App automation",
+          "title": "Native app automation",
+          "body": "Run automated tests on the most scalable and reliable mobile testing cloud.",
+          "media": "mat",
+          "perks": [
+            {
+              "b": "Appium, Espresso, XCUITest",
+              "p": "Supported out of the box."
+            },
+            {
+              "b": "Parallel testing",
+              "p": "Speed up execution times."
+            },
+            {
+              "b": "AI-native intelligence",
+              "p": "Test intelligence and reporting."
+            }
+          ]
+        }
+      ]
     },
     {
-      "title": "Blazing-fast test orchestration cloud",
-      "body": "Next-gen, blazing fast testing cloud to accelerate your test execution up to 70% than traditional cloud grids. Experience the speed of local testing.",
-      "media": "he"
+      "type": "bento",
+      "lead": "Advanced mobile testing",
+      "title": "on a real device cloud",
+      "body": "Test the sensors, gestures and locations your app depends on.",
+      "items": [
+        {
+          "title": "Smart UI inspector",
+          "body": "Streamline app inspection and debugging with advanced UI tools for quick fixes on layout and functionality.",
+          "media": "rdc"
+        },
+        {
+          "title": "Camera image injection",
+          "body": "Test image capture, QR code and barcode scanning with seamless mobile sensor integration.",
+          "media": "rdc"
+        },
+        {
+          "title": "Biometric authentication",
+          "body": "Precisely test your app's biometric functionality across various devices.",
+          "media": "rdc"
+        },
+        {
+          "title": "Natural gestures",
+          "body": "Test tapping, scrolling, zooming and swiping effortlessly.",
+          "media": "mat"
+        },
+        {
+          "title": "Geolocation testing",
+          "body": "Perform IP and GPS-based geolocation testing from 170+ regions.",
+          "media": "mat"
+        },
+        {
+          "title": "Quick app uploads",
+          "body": "Upload .aab, .apk and .ipa files, or install from the App Store, Play Store, App Center and TestFlight.",
+          "media": "ac"
+        }
+      ]
     },
     {
-      "title": "Native app automation",
-      "body": "Run automated tests on the most scalable and reliable mobile testing cloud.",
-      "checks": [
-        "Support for Appium, Espresso and XCUITest",
-        "Opt for parallel testing to speed up execution times",
-        "AI-native test intelligence and reporting"
-      ],
-      "media": "mat"
+      "type": "stories"
+    },
+    {
+      "type": "gartner"
+    },
+    {
+      "type": "reviews",
+      "lead": "Some love from",
+      "title": "our customers"
     }
   ],
-  "features": {
-    "lead": "Advanced mobile app testing",
-    "title": "on real device cloud",
-    "items": [
-      {
-        "icon": "ScanEye",
-        "name": "Smart UI Inspector",
-        "body": "Streamline app inspection and debugging with advanced UI tools for quick fixes on layout and functionality."
-      },
-      {
-        "icon": "Camera",
-        "name": "Camera image injection",
-        "body": "Test image capturing, QR code, and barcode scanning with seamless mobile sensor integration for efficient app testing."
-      },
-      {
-        "icon": "KeyRound",
-        "name": "Biometric authentication",
-        "body": "Precisely test your app's biometric functionality, enabling secure identity verification across various devices."
-      },
-      {
-        "icon": "MousePointerClick",
-        "name": "Natural gestures",
-        "body": "Test all natural gestures based features including tapping, scrolling, zooming, and swiping, effortlessly."
-      },
-      {
-        "icon": "MapPin",
-        "name": "Geolocation testing",
-        "body": "Perform IP/GPS-based geo-location testing from 170+ regions to ensure your app works flawlessly in different locations worldwide."
-      },
-      {
-        "icon": "Rocket",
-        "name": "Quick app uploads",
-        "body": "Effortlessly upload .aab, .apk, and .ipa files, or install directly from the App Store, Play Store, App Center, and TestFlight."
-      }
-    ]
-  },
-  "reviews": {
-    "lead": "Some love from",
-    "title": "our customers"
-  },
   "close": {
     "title": "Start testing with TestMu AI today",
     "body": "Get access to solutions built on enterprise-grade security, privacy, and compliance.",

@@ -9,32 +9,67 @@
     "note": "Test on latest Samsung Galaxy S26 and Android 17",
     "media": "rdc"
   },
-  "rows": [
+  "blocks": [
     {
-      "title": "Instant access to real Android devices online",
-      "body": "Run at scale automation tests on our online Appium grid or debug your web and mobile apps manually on the most powerful Android device cloud. Get instant access to real Android devices online. No installation, no configuration required.",
-      "media": "rdc"
+      "type": "tour",
+      "lead": "Test across",
+      "title": "real Android devices",
+      "body": "Test your apps and websites on 50,000+ real Android devices and browsers, from legacy to the latest models from Samsung, OnePlus, Xiaomi, Oppo, Vivo and more.",
+      "tabs": [
+        {
+          "tab": "Instant access",
+          "title": "Instant access to real Android devices online",
+          "body": "Run at scale automation tests on our online Appium grid or debug your web and mobile apps manually on the most powerful Android device cloud. Get instant access to real Android devices online. No installation, no configuration required.",
+          "media": "rdc",
+          "perks": []
+        },
+        {
+          "tab": "Web testing",
+          "title": "Android devices for web testing online",
+          "body": "Perform cross browser testing on real android devices online. Ditch android browser emulator and test your website on cloud with real android devices.",
+          "media": "cbt",
+          "perks": []
+        },
+        {
+          "tab": "Native apps",
+          "title": "Native app testing on real Android devices",
+          "body": "Perform native app testing on real android smartphones and tablets. Test the functionality, UI, and other features of your application on 50,000+ real android device environments. Test on all latest and legacy versions of the android OS.",
+          "media": "rdc",
+          "perks": []
+        },
+        {
+          "tab": "Appium",
+          "title": "Appium automated testing on Android device cloud",
+          "body": "Run mobile test with Appium and catch bugs early by testing your native apps and mobile websites on a vast range of real Android devices. Scale effortlessly with our cloud-based Android Appium grid, available at the click of a button.",
+          "media": "mat",
+          "perks": []
+        },
+        {
+          "tab": "Geolocation",
+          "title": "Geolocation testing using real Android devices",
+          "body": "Test on Android devices to ensure your website and apps work before they hit the target market. Test for geo blocking, geo targeting and geo localization across 27+ countries including India, Japan, United States, Canada, Germany, UK, Australia and more.",
+          "media": "rdc",
+          "perks": []
+        }
+      ]
     },
     {
-      "title": "Android devices for web testing online",
-      "body": "Perform cross browser testing on real android devices online. Ditch android browser emulator and test your website on cloud with real android devices.",
-      "media": "rdc"
+      "type": "statement",
+      "title": "The world's first end to end testing assistant",
+      "body": "KaneAI is an advanced AI native platform built on modern Large Language Models (LLMs). Unique approach to plan, author and evolve end to end tests using natural language."
     },
     {
-      "title": "Native app testing on real Android devices",
-      "body": "Perform native app testing on real android smartphones and tablets. Test the functionality, UI, and other features of your application on 50,000+ real android device environments. Test on all latest and legacy versions of the android OS.",
-      "media": "rdc"
+      "type": "stories"
     },
     {
-      "title": "Appium automated testing on Android device cloud",
-      "body": "Run mobile test with Appium and catch bugs early by testing your native apps and mobile websites on a vast range of real Android devices. Scale effortlessly with our cloud-based Android Appium grid, available at the click of a button.",
-      "media": "mat"
+      "type": "gartner"
+    },
+    {
+      "type": "reviews",
+      "lead": "Some love from",
+      "title": "our customers"
     }
   ],
-  "reviews": {
-    "lead": "Some love from",
-    "title": "our customers"
-  },
   "close": {
     "title": "Start testing with TestMu AI today",
     "body": "Get access to solutions built on enterprise-grade security, privacy, and compliance.",

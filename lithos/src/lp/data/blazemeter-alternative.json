@@ -9,69 +9,172 @@
     "note": "Free plan with 100 virtual users and 40 minute tests. No credit card needed.",
     "media": "he"
   },
-  "compare": {
-    "lead": "Run the same load plans,",
-    "title": "without the test quota",
-    "body": "Load testing on both platforms starts from the same JMeter plan. They differ on virtual user ceilings, run length, and how each plan meters your spend.",
-    "rival": "BlazeMeter",
-    "groups": [
-      {
-        "label": "Load testing",
-        "rows": [
-          { "name": "Pricing (Basic plan)", "values": ["$79 a month billed annually", "$99 a month billed annually"] },
-          { "name": "Max concurrent users (Basic plan)", "values": ["Up to 2,000 VUs per license", "1,000"] },
-          { "name": "Usage metering (Basic plan)", "values": ["2,000 VUH a month", "200 tests a year"] },
-          { "name": "Max test duration (Basic plan)", "values": ["2 hours", "1 hour"] },
-          { "name": "Open source portability", "values": ["JMeter and Gatling natively", "JMeter, Gatling, k6, Locust through Taurus"] },
-          { "name": "Unified testing platform", "values": [true, "Separate modules"] },
-          { "name": "Multi-region load distribution", "values": ["Six named regions", "Around 56 locations, 10 per test"] },
-          { "name": "API load tests on the same plan", "values": [true, "Separate SKU from $79 a month"] },
-          { "name": "Security and compliance", "values": ["SOC 2 Type 2, GDPR, CCPA", "SOC 2 Type 2 for selected services"] }
-        ]
-      }
-    ]
-  },
-  "steps": {
-    "lead": "Bring your",
-    "title": "test plan across",
-    "body": "Switching from BlazeMeter to TestMu AI keeps the artefact you already trust. Upload the same .jmx test plan with its CSV data files, set total users, duration and machine count in the run form, and the plan runs without a rewrite."
-  },
-  "rows": [
+  "blocks": [
     {
-      "title": "One platform for load and functional tests",
-      "body": "Performance runs are HyperExecute jobs on TestMu AI, so the same cloud, dashboard and CI pattern carry your Selenium, Playwright and Cypress suites. One platform, one bill, one place to read the result.",
-      "checks": [
-        "Managed load generators, provisioned per run and destroyed after",
-        "JMeter .jmx plans and Gatling Java DSL run without a rewrite",
-        "Five reports per run: summary, timeline, request stats, errors and logs"
-      ],
-      "media": "he"
+      "type": "compare",
+      "lead": "Run the same load plans,",
+      "title": "without the test quota",
+      "body": "Load testing on both platforms starts from the same JMeter plan. They differ on virtual user ceilings, run length, and how each plan meters your spend.",
+      "rival": "BlazeMeter",
+      "groups": [
+        {
+          "label": "Load testing",
+          "rows": [
+            {
+              "name": "Pricing (Basic plan)",
+              "values": [
+                "$79 a month billed annually",
+                "$99 a month billed annually"
+              ]
+            },
+            {
+              "name": "Max concurrent users (Basic plan)",
+              "values": [
+                "Up to 2,000 VUs per license",
+                "1,000"
+              ]
+            },
+            {
+              "name": "Usage metering (Basic plan)",
+              "values": [
+                "2,000 VUH a month",
+                "200 tests a year"
+              ]
+            },
+            {
+              "name": "Max test duration (Basic plan)",
+              "values": [
+                "2 hours",
+                "1 hour"
+              ]
+            },
+            {
+              "name": "Open source portability",
+              "values": [
+                "JMeter and Gatling natively",
+                "JMeter, Gatling, k6, Locust through Taurus"
+              ]
+            },
+            {
+              "name": "Unified testing platform",
+              "values": [
+                true,
+                "Separate modules"
+              ]
+            },
+            {
+              "name": "Multi-region load distribution",
+              "values": [
+                "Six named regions",
+                "Around 56 locations, 10 per test"
+              ]
+            },
+            {
+              "name": "API load tests on the same plan",
+              "values": [
+                true,
+                "Separate SKU from $79 a month"
+              ]
+            },
+            {
+              "name": "Security and compliance",
+              "values": [
+                "SOC 2 Type 2, GDPR, CCPA",
+                "SOC 2 Type 2 for selected services"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "lead": "Bring your",
+      "title": "test plan across",
+      "body": "Switching from BlazeMeter to TestMu AI keeps the artefact you already trust. Upload the same .jmx test plan with its CSV data files, set total users, duration and machine count in the run form, and the plan runs without a rewrite."
+    },
+    {
+      "type": "stories"
+    },
+    {
+      "type": "bento",
+      "lead": "Built for",
+      "title": "protocol level load testing",
+      "body": "Performance runs are HyperExecute jobs, so Selenium, Playwright and Cypress suites use the same cloud, dashboard and CI pattern.",
+      "items": [
+        {
+          "title": "Managed load generators",
+          "body": "Generators are provisioned when a run starts and destroyed when it finishes. There is no idle fleet between tests and nothing to patch.",
+          "media": "he"
+        },
+        {
+          "title": "Six named regions",
+          "body": "Generate load from East US, West US 2, Central India, Southeast Asia, Brazil South and Mexico Central, split as a percentage of total users.",
+          "media": "ac"
+        },
+        {
+          "title": "Split CSV data handling",
+          "body": "Each generator reads a unique slice of the input file, so parallel executions do not all replay the same rows and measure your cache.",
+          "media": "he"
+        },
+        {
+          "title": "Five reports per run",
+          "body": "Summary, timeline, request stats, errors and logs land against the job, with errors grouped by response code and sample counts.",
+          "media": "ac"
+        },
+        {
+          "title": "JMeter and Gatling natively",
+          "body": "Existing .jmx plans and Gatling Java DSL simulations both run without a rewrite. Gatling also runs from a hyperexecute.yaml in your repository.",
+          "media": "he"
+        },
+        {
+          "title": "One platform for both",
+          "body": "Performance runs are HyperExecute jobs, so Selenium, Playwright and Cypress suites use the same cloud, dashboard and CI pattern.",
+          "media": "ac"
+        }
+      ]
+    },
+    {
+      "type": "gartner"
+    },
+    {
+      "type": "reviews",
+      "lead": "Why teams choose",
+      "title": "TestMu AI over BlazeMeter"
+    },
+    {
+      "type": "faq",
+      "items": [
+        {
+          "q": "Is TestMu AI a drop-in BlazeMeter alternative for JMeter tests?",
+          "a": "For the test plan itself, yes. You upload the same .jmx file, along with the CSV data files it reads, and the plan runs without a rewrite. Standard Thread Groups are supported by default and custom thread groups also work. The setup path differs: JMeter projects are configured in the portal rather than through a YAML wrapper."
+        },
+        {
+          "q": "How does the pricing compare?",
+          "a": "The entry paid plan is $79 a month billed annually against BlazeMeter's $99, and it carries twice the concurrency, 2,000 virtual users against 1,000, and twice the test duration, 2 hours against 1. The free plans differ the same way: 100 virtual users and 40 minutes against 50 and 20. Both sets of figures were verified on 4 September 2026."
+        },
+        {
+          "q": "What is a virtual user hour, and why does the metering unit matter?",
+          "a": "A virtual user hour is one virtual user running for one hour, so 500 users for 30 minutes costs 250 VUH. TestMu AI meters entry plans at 2,000 VUH a month or 24,000 a year. BlazeMeter's entry plan meters test count instead, at 200 tests a year, so a short debugging run and a full regression draw down the same allowance."
+        },
+        {
+          "q": "Can I run a soak test on the entry plan?",
+          "a": "Up to 2 hours on the TestMu AI entry plan and up to 6 hours on the tier above it. BlazeMeter caps its entry plan at 1 hour and its next tier at 5 hours. Duration is the ceiling teams usually meet before concurrency, because a soak test is defined by how long it runs rather than how many users it drives."
+        },
+        {
+          "q": "Which regions can generate load?",
+          "a": "Six named regions: East US in Richmond Virginia, which is the default, West US 2 in Moses Lake Washington, Central India in Pune, Southeast Asia in Singapore, Brazil South in Sao Paulo State, and Mexico Central in Queretaro State. On the current price card, multi-region load generation is an Enterprise entitlement and the self-serve tiers are single region."
+        },
+        {
+          "q": "Does TestMu AI support Gatling and k6?",
+          "a": "Gatling runs natively today as a Java DSL simulation, through the portal and through a hyperexecute.yaml committed next to your code, and existing simulations run without a rewrite. k6 is documented as a YAML and CLI driven framework integration, with announced version support at 0.52, so confirm the current version before you plan around it."
+        },
+        {
+          "q": "When is BlazeMeter the better choice?",
+          "a": "Pick BlazeMeter when you need load generated from a wide geographic footprint, when tests must run inside your own network through private locations with Docker or Kubernetes agents, or when service virtualization and synthetic test data are part of the same purchase. Its protocol coverage beyond HTTP and its AI anomaly analysis are also ahead."
+        }
+      ]
     }
-  ],
-  "features": {
-    "lead": "Built for",
-    "title": "protocol level load testing",
-    "items": [
-      { "icon": "Server", "name": "Managed load generators", "body": "Generators are provisioned when a run starts and destroyed when it finishes. There is no idle fleet between tests and nothing to patch." },
-      { "icon": "Globe", "name": "Six named regions", "body": "Generate load from East US, West US 2, Central India, Southeast Asia, Brazil South and Mexico Central, split as a percentage of total users." },
-      { "icon": "Database", "name": "Split CSV data handling", "body": "Each generator reads a unique slice of the input file, so parallel executions do not all replay the same rows and measure your cache." },
-      { "icon": "ChartBar", "name": "Five reports per run", "body": "Summary, timeline, request stats, errors and logs land against the job, with errors grouped by response code and sample counts." },
-      { "icon": "Code", "name": "JMeter and Gatling natively", "body": "Existing .jmx plans and Gatling Java DSL simulations both run without a rewrite. Gatling also runs from a hyperexecute.yaml in your repository." },
-      { "icon": "Layers", "name": "One platform for both", "body": "Performance runs are HyperExecute jobs, so Selenium, Playwright and Cypress suites use the same cloud, dashboard and CI pattern." }
-    ]
-  },
-  "reviews": {
-    "lead": "Why teams choose",
-    "title": "TestMu AI over BlazeMeter"
-  },
-  "faq": [
-    { "q": "Is TestMu AI a drop-in BlazeMeter alternative for JMeter tests?", "a": "For the test plan itself, yes. You upload the same .jmx file, along with the CSV data files it reads, and the plan runs without a rewrite. Standard Thread Groups are supported by default and custom thread groups also work. The setup path differs: JMeter projects are configured in the portal rather than through a YAML wrapper." },
-    { "q": "How does the pricing compare?", "a": "The entry paid plan is $79 a month billed annually against BlazeMeter's $99, and it carries twice the concurrency, 2,000 virtual users against 1,000, and twice the test duration, 2 hours against 1. The free plans differ the same way: 100 virtual users and 40 minutes against 50 and 20. Both sets of figures were verified on 4 September 2026." },
-    { "q": "What is a virtual user hour, and why does the metering unit matter?", "a": "A virtual user hour is one virtual user running for one hour, so 500 users for 30 minutes costs 250 VUH. TestMu AI meters entry plans at 2,000 VUH a month or 24,000 a year. BlazeMeter's entry plan meters test count instead, at 200 tests a year, so a short debugging run and a full regression draw down the same allowance." },
-    { "q": "Can I run a soak test on the entry plan?", "a": "Up to 2 hours on the TestMu AI entry plan and up to 6 hours on the tier above it. BlazeMeter caps its entry plan at 1 hour and its next tier at 5 hours. Duration is the ceiling teams usually meet before concurrency, because a soak test is defined by how long it runs rather than how many users it drives." },
-    { "q": "Which regions can generate load?", "a": "Six named regions: East US in Richmond Virginia, which is the default, West US 2 in Moses Lake Washington, Central India in Pune, Southeast Asia in Singapore, Brazil South in Sao Paulo State, and Mexico Central in Queretaro State. On the current price card, multi-region load generation is an Enterprise entitlement and the self-serve tiers are single region." },
-    { "q": "Does TestMu AI support Gatling and k6?", "a": "Gatling runs natively today as a Java DSL simulation, through the portal and through a hyperexecute.yaml committed next to your code, and existing simulations run without a rewrite. k6 is documented as a YAML and CLI driven framework integration, with announced version support at 0.52, so confirm the current version before you plan around it." },
-    { "q": "When is BlazeMeter the better choice?", "a": "Pick BlazeMeter when you need load generated from a wide geographic footprint, when tests must run inside your own network through private locations with Docker or Kubernetes agents, or when service virtualization and synthetic test data are part of the same purchase. Its protocol coverage beyond HTTP and its AI anomaly analysis are also ahead." }
   ],
   "close": {
     "title": "Experience the power of unified testing cloud",

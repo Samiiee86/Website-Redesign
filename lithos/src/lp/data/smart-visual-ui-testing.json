@@ -8,111 +8,128 @@
     "body": "AI-native automated smart visual UI testing across 50,000+ desktop and mobile environments. Deliver seamless digital experiences every time.",
     "media": "vt"
   },
-  "logos": {
-    "lead": "SmartUI SDK supports",
-    "title": "various frameworks",
-    "body": "Plug SmartUI SDK into your Selenium, Playwright, Cypress, Appium, or Espresso suite and run visual tests across 50,000+ environments on TestMu AI.",
-    "items": [
-      {
-        "name": "Selenium",
-        "logo": "https://assets.testmuai.com/resources/images/selenium-automation-cloud.svg",
-        "body": "Run tests across browsers in Java, Python, JS, and more."
-      },
-      {
-        "name": "Playwright",
-        "logo": "https://assets.testmuai.com/resources/images/playwright-automation-cloud.svg",
-        "body": "Cross-browser automation across Chromium, Firefox, and WebKit."
-      },
-      {
-        "name": "Puppeteer",
-        "logo": "https://assets.testmuai.com/resources/images/puppeteer-automation-cloud.svg",
-        "body": "Headless Chrome and Chromium automation via Node.js."
-      },
-      {
-        "name": "Cypress",
-        "logo": "https://assets.testmuai.com/resources/images/cypress-automation-cloud.svg",
-        "body": "End-to-end web app testing with real browser access."
-      },
-      {
-        "name": "Appium",
-        "logo": "https://assets.testmuai.com/resources/images/appium-automation-cloud.svg",
-        "body": "Automate native and hybrid apps on iOS and Android."
-      },
-      {
-        "name": "Espresso",
-        "logo": "https://assets.testmuai.com/resources/images/espresso-automation-cloud.svg",
-        "body": "Native Android UI tests with built-in synchronization."
-      },
-      {
-        "name": "XCUITest",
-        "logo": "https://assets.testmuai.com/resources/images/xcuitest-automation-cloud.svg",
-        "body": "Native UI test automation for iOS and macOS apps."
-      },
-      {
-        "name": "Jest",
-        "logo": "https://assets.testmuai.com/resources/images/jest-automation-cloud.svg",
-        "body": "Write and run JavaScript tests with built-in mocking and coverage."
+  "blocks": [
+    {
+      "type": "logos",
+      "lead": "SmartUI SDK supports",
+      "title": "various frameworks",
+      "body": "Plug SmartUI SDK into your Selenium, Playwright, Cypress, Appium, or Espresso suite and run visual tests across 50,000+ environments on TestMu AI.",
+      "items": [
+        {
+          "name": "Selenium",
+          "logo": "https://assets.testmuai.com/resources/images/selenium-automation-cloud.svg",
+          "body": "Run tests across browsers in Java, Python, JS, and more."
+        },
+        {
+          "name": "Playwright",
+          "logo": "https://assets.testmuai.com/resources/images/playwright-automation-cloud.svg",
+          "body": "Cross-browser automation across Chromium, Firefox, and WebKit."
+        },
+        {
+          "name": "Puppeteer",
+          "logo": "https://assets.testmuai.com/resources/images/puppeteer-automation-cloud.svg",
+          "body": "Headless Chrome and Chromium automation via Node.js."
+        },
+        {
+          "name": "Cypress",
+          "logo": "https://assets.testmuai.com/resources/images/cypress-automation-cloud.svg",
+          "body": "End-to-end web app testing with real browser access."
+        },
+        {
+          "name": "Appium",
+          "logo": "https://assets.testmuai.com/resources/images/appium-automation-cloud.svg",
+          "body": "Automate native and hybrid apps on iOS and Android."
+        },
+        {
+          "name": "Espresso",
+          "logo": "https://assets.testmuai.com/resources/images/espresso-automation-cloud.svg",
+          "body": "Native Android UI tests with built-in synchronization."
+        },
+        {
+          "name": "XCUITest",
+          "logo": "https://assets.testmuai.com/resources/images/xcuitest-automation-cloud.svg",
+          "body": "Native UI test automation for iOS and macOS apps."
+        },
+        {
+          "name": "Jest",
+          "logo": "https://assets.testmuai.com/resources/images/jest-automation-cloud.svg",
+          "body": "Write and run JavaScript tests with built-in mocking and coverage."
+        }
+      ]
+    },
+    {
+      "type": "bento",
+      "lead": "Eliminate visual UI bugs",
+      "title": "with AI-native testing",
+      "body": "Perform visual regression testing across 50,000+ desktop and mobile environments and deliver seamless digital experiences.",
+      "items": [
+        {
+          "title": "Hide displacement diffs with Smart Ignore",
+          "body": "Smart Ignore uses homegrown AI algorithms to move beyond pixel-to-pixel comparisons, filtering out layout shifts, displacements, and visual noise for cleaner and accurate visual testing results.",
+          "media": "vt"
+        },
+        {
+          "title": "PDF file comparison with SmartUI",
+          "body": "Ensure PDF quality and accuracy by detecting differences in text, layout, and graphics. Generate detailed reports for seamless PDF UI consistency across your products.",
+          "media": "ac"
+        },
+        {
+          "title": "Draw on selected regions",
+          "body": "Annotate screenshots by drawing and defining regions to ignore or select for comparisons. Manage these areas efficiently to focus on key changes, streamline your workflow, and save time by disregarding irrelevant discrepancies.",
+          "media": "vt"
+        },
+        {
+          "title": "NPM CLI for cross browser testing",
+          "body": "Streamline visual testing with SDK for multi-browser/resolution tests on any device, and use static CLI for efficient bulk static URL testing.",
+          "media": "ac"
+        }
+      ]
+    },
+    {
+      "type": "product",
+      "s": {
+        "id": null,
+        "type": "caps",
+        "head": "Perform smart visual UI testing with efficiency and speed",
+        "body": [],
+        "items": [
+          [
+            "Visual testing on real devices",
+            "Perform visual testing for mobile apps and browsers on real devices. Capture the full user experience, effortlessly and accurately."
+          ],
+          [
+            "Smart Baseline Branching",
+            "Smart Baseline Branching makes it easy to manage and compare visual test baselines across builds and update them."
+          ],
+          [
+            "SmartUI's app integration",
+            "Visual feedback on GitHub, Azure, Jenkins dashboards streamlines reviews, strengthens code checks, and enhances web app quality."
+          ],
+          [
+            "Storybook visual testing",
+            "Unlock visual regression testing for Storybook projects with SmartUI, ensuring flawless UIs in every deployment."
+          ],
+          [
+            "Figma CLI",
+            "Specify Figma components in configuration files and upload them to SmartUI for thorough visual testing and validation."
+          ],
+          [
+            "Reports and insights",
+            "Access detailed test reports, track real-time notifications, gain insights, and integrate analytics for custom reports."
+          ]
+        ]
       }
-    ]
-  },
-  "rows": [
-    {
-      "title": "Hide displacement diffs with Smart Ignore",
-      "body": "Smart Ignore uses homegrown AI algorithms to move beyond pixel-to-pixel comparisons, filtering out layout shifts, displacements, and visual noise for cleaner and accurate visual testing results.",
-      "media": "vt"
     },
     {
-      "title": "PDF file comparison with SmartUI",
-      "body": "Ensure PDF quality and accuracy by detecting differences in text, layout, and graphics. Generate detailed reports for seamless PDF UI consistency across your products.",
-      "media": "vt"
+      "type": "stories"
     },
     {
-      "title": "Draw on selected regions",
-      "body": "Annotate screenshots by drawing and defining regions to ignore or select for comparisons. Manage these areas efficiently to focus on key changes, streamline your workflow, and save time by disregarding irrelevant discrepancies.",
-      "media": "vt"
+      "type": "gartner"
     },
     {
-      "title": "NPM CLI for cross browser testing",
-      "body": "Streamline visual testing with SDK for multi-browser/resolution tests on any device, and use static CLI for efficient bulk static URL testing.",
-      "media": "vt"
+      "type": "reviews"
     }
   ],
-  "features": {
-    "lead": "Perform smart visual UI testing",
-    "title": "with efficiency and speed",
-    "items": [
-      {
-        "icon": "Smartphone",
-        "name": "Visual testing on real devices",
-        "body": "Perform visual testing for mobile apps and browsers on real devices. Capture the full user experience, effortlessly and accurately."
-      },
-      {
-        "icon": "GitBranch",
-        "name": "Smart Baseline Branching",
-        "body": "Smart Baseline Branching makes it easy to manage and compare visual test baselines across builds and update them."
-      },
-      {
-        "icon": "Plug",
-        "name": "SmartUI's app integration",
-        "body": "Visual feedback on GitHub, Azure, Jenkins dashboards streamlines reviews, strengthens code checks, and enhances web app quality."
-      },
-      {
-        "icon": "Blocks",
-        "name": "Storybook visual testing",
-        "body": "Unlock visual regression testing for Storybook projects with SmartUI, ensuring flawless UIs in every deployment."
-      },
-      {
-        "icon": "Image",
-        "name": "Figma CLI",
-        "body": "Specify Figma components in configuration files and upload them to SmartUI for thorough visual testing and validation."
-      },
-      {
-        "icon": "ChartBar",
-        "name": "Reports and insights",
-        "body": "Access detailed test reports, track real-time notifications, gain insights, and integrate analytics for custom reports."
-      }
-    ]
-  },
   "close": {
     "title": "TestMu AI for Enterprise",
     "body": "Get access to solutions built on enterprise-grade security, privacy, and compliance.",

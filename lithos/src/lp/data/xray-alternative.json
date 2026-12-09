@@ -8,155 +8,198 @@
     "body": "The AI-native test management alternative to Xray. Author, run, and report manual and automated tests from one dashboard.",
     "media": "kane"
   },
-  "compare": {
-    "lead": "Why choose",
-    "title": "TestMu AI over Xray",
-    "body": "TestMu AI Premium ships every advantage from $49/seat. Xray ties pricing to your Jira user count and locks reporting inside Jira.",
-    "rival": "Xray",
-    "groups": [
-      {
-        "label": "Test management",
-        "rows": [
-          {
-            "name": "End-to-end testing",
-            "values": [
-              "Single platform",
-              "Requires integrations for execution"
-            ]
-          },
-          {
-            "name": "Centralized test case management",
-            "values": [
-              "Unified workspace",
-              "Tied to Jira issue model"
-            ]
-          },
-          {
-            "name": "AI test case generation",
-            "values": [
-              "Native, 6 formats",
-              "Limited capabilities"
-            ]
-          },
-          {
-            "name": "Exploratory manual testing",
-            "values": [
-              "Built-in",
-              "No built-in feature"
-            ]
-          },
-          {
-            "name": "Manual and automated unified",
-            "values": [
-              "One dashboard",
-              "Separate flows"
-            ]
-          },
-          {
-            "name": "Cross-platform execution",
-            "values": [
-              "TestMu AI cloud built-in",
-              "Third-party tools only"
-            ]
-          },
-          {
-            "name": "Insights and reports",
-            "values": [
-              "Real-time dashboards",
-              "Limited capabilities"
-            ]
-          },
-          {
-            "name": "Jira and Azure DevOps integration",
-            "values": [
-              "Two-way, both platforms",
-              "Jira-native, no ADO"
-            ]
-          },
-          {
-            "name": "24x7 customer support",
-            "values": [
-              "Included",
-              "Enterprise plan only"
-            ]
-          },
-          {
-            "name": "Pricing model",
-            "values": [
-              "Per active tester, transparent",
-              "Per Jira workspace user"
-            ]
-          }
-        ]
-      }
-    ]
-  },
-  "steps": {
-    "lead": "Make a",
-    "title": "seamless transition",
-    "body": "1-click migration from Xray: bring across every test, custom field, and Jira reference intact. Pick up your test cycles right where you left off, with zero downtime."
-  },
-  "rows": [
+  "blocks": [
     {
-      "title": "AI-native and contextual test authoring",
-      "body": "Author test suites from 6 input formats: text, PDFs, audio, video, images, and Jira tickets. Context-aware AI reads your product and past defects to draft positive, negative, and edge-case scenarios in seconds. Xray relies on Jira-bound prompts and offers limited authoring beyond plain text.",
-      "media": "kane"
+      "type": "statement",
+      "title": "Xray users say it all",
+      "body": "Jira lock-in, JQL gymnastics, expensive per-Jira-user pricing. Users on public review sites describe the same pain, and it is why teams look for an AI-native test management alternative."
     },
     {
-      "title": "Manual and automated in one cycle",
-      "body": "Scripted runs, exploratory sessions, and CI-triggered automation share one workspace, traceability tree, and release dashboard. Sprint health, defect trends, and coverage gaps stay live, with no jumping between Jira issues and a separate automation tool to assemble a release view.",
-      "media": "kane"
+      "type": "tour",
+      "lead": "Why choose",
+      "title": "TestMu AI over Xray",
+      "body": "TestMu AI Premium ships every advantage from $49/seat. Xray ties pricing to your Jira user count and locks reporting inside Jira.",
+      "tabs": [
+        {
+          "tab": "Test authoring",
+          "title": "AI-native and contextual test authoring",
+          "body": "Author test suites from 6 input formats: text, PDFs, audio, video, images, and Jira tickets. Context-aware AI reads your product and past defects to draft positive, negative, and edge-case scenarios in seconds. Xray relies on Jira-bound prompts and offers limited authoring beyond plain text.",
+          "media": "kane",
+          "perks": [
+            {
+              "b": "6 input formats",
+              "p": "Text, PDFs, audio, video, images, and Jira tickets."
+            }
+          ]
+        },
+        {
+          "tab": "One cycle",
+          "title": "Manual and automated in one cycle",
+          "body": "Scripted runs, exploratory sessions, and CI-triggered automation share one workspace, traceability tree, and release dashboard. Sprint health, defect trends, and coverage gaps stay live, with no jumping between Jira issues and a separate automation tool to assemble a release view.",
+          "media": "ac"
+        },
+        {
+          "tab": "Enterprise ready",
+          "title": "Enterprise ready",
+          "body": "Full enterprise coverage: SOC 2 Type II, GDPR, CCPA, SSO/SAML, SCIM, audit trails, on-prem deployment, region-pinned data residency, and EU AI Act alignment. Xray hides its enterprise pricing behind a sales call, with hidden charges that scale alongside your Jira user count.",
+          "media": "he",
+          "perks": [
+            {
+              "b": "Compliance",
+              "p": "SOC 2 Type II, GDPR, CCPA."
+            },
+            {
+              "b": "Access",
+              "p": "SSO/SAML, SCIM, audit trails."
+            }
+          ]
+        }
+      ]
     },
     {
-      "title": "Enterprise ready",
-      "body": "Full enterprise coverage: SOC 2 Type II, GDPR, CCPA, SSO/SAML, SCIM, audit trails, on-prem deployment, region-pinned data residency, and EU AI Act alignment. Xray hides its enterprise pricing behind a sales call, with hidden charges that scale alongside your Jira user count.",
-      "media": "kane"
-    }
-  ],
-  "features": {
-    "lead": "Smarter test case management,",
-    "title": "powered by AI agents",
-    "items": [
-      {
-        "icon": "Search",
-        "name": "Test deduplication agent",
-        "body": "Semantic matching finds test cases that check the same behaviour even when the wording differs. Filter by four match bands, compare side by side, and confirm every deletion yourself."
-      },
-      {
-        "icon": "Brain",
-        "name": "Smart context memory layer",
-        "body": "AI test case generation that remembers your suite. The memory layer steers each new generation toward cases you already have, so new work adds coverage rather than copies."
-      }
-    ]
-  },
-  "reviews": {
-    "lead": "Why teams choose",
-    "title": "TestMu AI over Xray"
-  },
-  "faq": [
-    {
-      "q": "Is TestMu AI a true alternative for enterprise QA?",
-      "a": "Yes. SOC 2 Type II, GDPR, CCPA, SSO/SAML, SCIM, audit trails, and private cloud, plus AI test case generation Xray does not match."
+      "type": "compare",
+      "lead": "Why choose",
+      "title": "TestMu AI over Xray",
+      "body": "TestMu AI Premium ships every advantage from $49/seat. Xray ties pricing to your Jira user count and locks reporting inside Jira.",
+      "rival": "Xray",
+      "groups": [
+        {
+          "label": "Test management",
+          "rows": [
+            {
+              "name": "End-to-end testing",
+              "values": [
+                "Single platform",
+                "Requires integrations for execution"
+              ]
+            },
+            {
+              "name": "Centralized test case management",
+              "values": [
+                "Unified workspace",
+                "Tied to Jira issue model"
+              ]
+            },
+            {
+              "name": "AI test case generation",
+              "values": [
+                "Native, 6 formats",
+                "Limited capabilities"
+              ]
+            },
+            {
+              "name": "Exploratory manual testing",
+              "values": [
+                "Built-in",
+                "No built-in feature"
+              ]
+            },
+            {
+              "name": "Manual and automated unified",
+              "values": [
+                "One dashboard",
+                "Separate flows"
+              ]
+            },
+            {
+              "name": "Cross-platform execution",
+              "values": [
+                "TestMu AI cloud built-in",
+                "Third-party tools only"
+              ]
+            },
+            {
+              "name": "Insights and reports",
+              "values": [
+                "Real-time dashboards",
+                "Limited capabilities"
+              ]
+            },
+            {
+              "name": "Jira and Azure DevOps integration",
+              "values": [
+                "Two-way, both platforms",
+                "Jira-native, no ADO"
+              ]
+            },
+            {
+              "name": "24x7 customer support",
+              "values": [
+                "Included",
+                "Enterprise plan only"
+              ]
+            },
+            {
+              "name": "Pricing model",
+              "values": [
+                "Per active tester, transparent",
+                "Per Jira workspace user"
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
-      "q": "Can I migrate my existing Xray test cases?",
-      "a": "Yes. CSV and API importers preserve cases, custom fields, attachments, and Jira references. Most teams complete migration in a single sprint with white-glove support included."
+      "type": "steps",
+      "lead": "Make a",
+      "title": "seamless transition",
+      "body": "1-click migration from Xray: bring across every test, custom field, and Jira reference intact. Pick up your test cycles right where you left off, with zero downtime."
     },
     {
-      "q": "How does pricing actually compare?",
-      "a": "From $49/month, decoupled from your Jira user count. Xray's per-Jira-user pricing means your bill grows with Jira even when only a fraction of users touch tests."
+      "type": "rows",
+      "items": [
+        {
+          "title": "Test deduplication agent",
+          "body": "Semantic matching finds test cases that check the same behaviour even when the wording differs. Filter by four match bands, compare side by side, and confirm every deletion yourself.",
+          "media": "kane"
+        },
+        {
+          "title": "Smart context memory layer",
+          "body": "AI test case generation that remembers your suite. The memory layer steers each new generation toward cases you already have, so new work adds coverage rather than copies.",
+          "media": "ac"
+        }
+      ]
     },
     {
-      "q": "Does TestMu AI replace the testing infrastructure too?",
-      "a": "Yes. Real-device testing, parallel execution, AI-authored runs, and live browsers are part of the same platform, not separate plugins layered onto Jira."
+      "type": "stories"
     },
     {
-      "q": "Which is better, Xray or TestMu AI?",
-      "a": "Xray is a Jira plugin where every test is an issue, reporting lives inside Jira, and pricing tracks your Jira user count. TestMu AI is a standalone test management platform with native AI test case generation, true two-way Jira sync, real-time dashboards outside Jira, and a connected execution layer. TestMu AI also offers KaneAI, an AI-native test agent that authors and debugs tests in plain English, and a HyperExecute cloud that runs automated suites up to 70% faster than traditional grids."
+      "type": "gartner"
     },
     {
-      "q": "What is the best alternative to Xray?",
-      "a": "TestMu AI is a leading alternative to Xray, combining AI-native test authoring, manual and automated execution in one cycle, and bidirectional Jira sync without forcing every test to live inside a Jira issue. With SOC 2 Type II, GDPR, CCPA compliance, and white-glove migration, TestMu AI is the modern choice for QA teams ready to escape Jira lock-in."
+      "type": "reviews",
+      "lead": "Why teams choose",
+      "title": "TestMu AI over Xray"
+    },
+    {
+      "type": "faq",
+      "items": [
+        {
+          "q": "Is TestMu AI a true alternative for enterprise QA?",
+          "a": "Yes. SOC 2 Type II, GDPR, CCPA, SSO/SAML, SCIM, audit trails, and private cloud, plus AI test case generation Xray does not match."
+        },
+        {
+          "q": "Can I migrate my existing Xray test cases?",
+          "a": "Yes. CSV and API importers preserve cases, custom fields, attachments, and Jira references. Most teams complete migration in a single sprint with white-glove support included."
+        },
+        {
+          "q": "How does pricing actually compare?",
+          "a": "From $49/month, decoupled from your Jira user count. Xray's per-Jira-user pricing means your bill grows with Jira even when only a fraction of users touch tests."
+        },
+        {
+          "q": "Does TestMu AI replace the testing infrastructure too?",
+          "a": "Yes. Real-device testing, parallel execution, AI-authored runs, and live browsers are part of the same platform, not separate plugins layered onto Jira."
+        },
+        {
+          "q": "Which is better, Xray or TestMu AI?",
+          "a": "Xray is a Jira plugin where every test is an issue, reporting lives inside Jira, and pricing tracks your Jira user count. TestMu AI is a standalone test management platform with native AI test case generation, true two-way Jira sync, real-time dashboards outside Jira, and a connected execution layer. TestMu AI also offers KaneAI, an AI-native test agent that authors and debugs tests in plain English, and a HyperExecute cloud that runs automated suites up to 70% faster than traditional grids."
+        },
+        {
+          "q": "What is the best alternative to Xray?",
+          "a": "TestMu AI is a leading alternative to Xray, combining AI-native test authoring, manual and automated execution in one cycle, and bidirectional Jira sync without forcing every test to live inside a Jira issue. With SOC 2 Type II, GDPR, CCPA compliance, and white-glove migration, TestMu AI is the modern choice for QA teams ready to escape Jira lock-in."
+        }
+      ]
     }
   ],
   "close": {

@@ -9,21 +9,91 @@
     "primary": "Book a Demo",
     "media": "cbt"
   },
-  "rows": [
+  "blocks": [
     {
-      "title": "Achieve compliance with accessibility testing tool",
-      "body": "Ensure accessibility with the Axe-core-powered DevTools Chrome extension. Test and report issues easily.",
-      "media": "cbt"
+      "type": "tour",
+      "lead": "Achieve compliance",
+      "title": "with accessibility testing",
+      "body": "Automate checks against WCAG, ADA and Section 508 on the web and on mobile apps.",
+      "tabs": [
+        {
+          "tab": "DevTools",
+          "title": "Accessibility DevTools",
+          "body": "Ensure accessibility with the Axe-core-powered DevTools Chrome extension. Test and report issues easily.",
+          "media": "cbt",
+          "perks": [
+            {
+              "b": "Axe-core powered",
+              "p": "Chrome extension that tests and reports issues"
+            }
+          ]
+        },
+        {
+          "tab": "Android scanner",
+          "title": "Android accessibility scanner",
+          "body": "Access a robust Accessibility Scanner for native Android apps, seamlessly integrated into our manual app testing environment enabling QA teams and developers to detect accessibility issues in real time during testing sessions.",
+          "media": "rdc",
+          "perks": [
+            {
+              "b": "Native Android apps",
+              "p": "Built into manual app testing"
+            }
+          ]
+        },
+        {
+          "tab": "Android and iOS",
+          "title": "Android and iOS support",
+          "body": "Ensure consistent accessibility across Android and iOS, maintaining high standards for your entire mobile app portfolio. Test with confidence, knowing your apps provide inclusive experiences for all users, regardless of platform preference.",
+          "media": "mat",
+          "perks": [
+            {
+              "b": "Both platforms",
+              "p": "One standard across your mobile portfolio"
+            }
+          ]
+        }
+      ]
     },
     {
-      "title": "Android accessibility scanner for manual testing",
-      "body": "Access a robust Accessibility Scanner for native Android apps, seamlessly integrated into our manual app testing environment enabling QA teams and developers to detect accessibility issues in real time during testing sessions.",
-      "media": "cbt"
+      "type": "product",
+      "s": {
+        "type": "glance",
+        "id": null,
+        "head": "Built around the standards your audit asks for",
+        "body": "Web and app accessibility testing, with the enterprise controls included.",
+        "price": "",
+        "facts": [
+          [
+            "Standards",
+            "WCAG, ADA and Section 508"
+          ],
+          [
+            "Engine",
+            "Axe-core powered DevTools Chrome extension"
+          ],
+          [
+            "Android",
+            "Accessibility Scanner for native apps"
+          ],
+          [
+            "Platforms",
+            "Android and iOS"
+          ],
+          [
+            "Enterprise",
+            "Unlimited manual Accessibility DevTools tests"
+          ]
+        ]
+      }
     },
     {
-      "title": "Android and iOS accessibility support",
-      "body": "Ensure consistent accessibility across Android and iOS, maintaining high standards for your entire mobile app portfolio. Test with confidence, knowing your apps provide inclusive experiences for all users, regardless of platform preference.",
-      "media": "cbt"
+      "type": "stories"
+    },
+    {
+      "type": "gartner"
+    },
+    {
+      "type": "reviews"
     }
   ],
   "close": {

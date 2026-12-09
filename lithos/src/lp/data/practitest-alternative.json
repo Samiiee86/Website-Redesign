@@ -8,148 +8,179 @@
     "body": "The AI-native test management alternative to PractiTest. Author, run, and report manual and automated tests from one dashboard.",
     "media": "kane"
   },
-  "compare": {
-    "lead": "Why choose",
-    "title": "TestMu AI over PractiTest",
-    "body": "TestMu AI Premium ships every advantage from $49/seat. PractiTest charges Enterprise-tier pricing for the same capabilities.",
-    "rival": "PractiTest",
-    "groups": [
-      {
-        "label": "Test management",
-        "rows": [
-          {
-            "name": "Centralized test case management",
-            "values": [
-              "One dashboard",
-              "Separate flows"
-            ]
-          },
-          {
-            "name": "AI test case generation",
-            "values": [
-              "Native",
-              "Limited"
-            ]
-          },
-          {
-            "name": "Test case versioning",
-            "values": [
-              true,
-              false
-            ]
-          },
-          {
-            "name": "Reusable test modules",
-            "values": [
-              true,
-              false
-            ]
-          },
-          {
-            "name": "Exploratory live testing",
-            "values": [
-              "Built-in",
-              false
-            ]
-          },
-          {
-            "name": "Native automation cloud execution",
-            "values": [
-              "Built-in",
-              false
-            ]
-          },
-          {
-            "name": "AI-native insights and reporting",
-            "values": [
-              "Advanced",
-              false
-            ]
-          },
-          {
-            "name": "Test execution history and logs",
-            "values": [
-              "Detailed",
-              "Limited"
-            ]
-          },
-          {
-            "name": "Compliance and AI regulation",
-            "values": [
-              "SOC 2, GDPR, CCPA, EU AI Act, Responsible AI Principles",
-              "SOC 2, ISO, GDPR"
-            ]
-          }
-        ]
-      }
-    ]
-  },
-  "steps": {
-    "lead": "Make a",
-    "title": "seamless transition",
-    "body": "Migrate from PractiTest in just a few clicks via CSV upload. Every suite, custom field, and attachment lands inside TestMu AI intact. Pick up your test cycles right where you left off, with zero downtime."
-  },
-  "rows": [
+  "blocks": [
     {
-      "title": "AI-native and contextual test authoring",
-      "body": "Author test suites from 6 input formats: text, PDFs, audio, video, images, and Jira tickets. Context-aware AI reads your product and past defects to draft positive, negative, and edge-case scenarios in seconds. PractiTest's AI add-ons feel bolted on, and suggested cases need heavy editing before they are usable in a real cycle.",
-      "media": "kane"
+      "type": "tour",
+      "lead": "Why choose TestMu AI",
+      "title": "over PractiTest",
+      "body": "TestMu AI Premium ships every advantage from $49/seat. PractiTest charges Enterprise-tier pricing for the same capabilities.",
+      "tabs": [
+        {
+          "tab": "AI authoring",
+          "title": "AI-native and contextual test authoring",
+          "body": "Author test suites from 6 input formats: text, PDFs, audio, video, images, and Jira tickets. Context-aware AI reads your product and past defects to draft positive, negative, and edge-case scenarios in seconds. PractiTest's AI add-ons feel bolted on, and suggested cases need heavy editing before they are usable in a real cycle.",
+          "media": "kane",
+          "perks": []
+        },
+        {
+          "tab": "Manual and automated",
+          "title": "Manual and automated in one cycle",
+          "body": "Scripted runs, exploratory sessions, and CI-triggered automation share one workspace, traceability tree, and release dashboard. Sprint health, defect trends, and coverage gaps stay live, with no CSV stitching between PractiTest and a separate execution tool.",
+          "media": "ac",
+          "perks": []
+        },
+        {
+          "tab": "Enterprise ready",
+          "title": "Enterprise ready",
+          "body": "Full enterprise coverage: SOC 2 Type II, GDPR, CCPA, SSO/SAML, SCIM, audit trails, on-prem deployment, region-pinned data residency, and EU AI Act alignment. PractiTest hides its enterprise pricing behind a sales call, with hidden per-named-user charges for capabilities most teams expect by default.",
+          "media": "at",
+          "perks": []
+        }
+      ]
     },
     {
-      "title": "Manual and automated in one cycle",
-      "body": "Scripted runs, exploratory sessions, and CI-triggered automation share one workspace, traceability tree, and release dashboard. Sprint health, defect trends, and coverage gaps stay live, with no CSV stitching between PractiTest and a separate execution tool.",
-      "media": "kane"
+      "type": "compare",
+      "lead": "Why choose",
+      "title": "TestMu AI over PractiTest",
+      "body": "TestMu AI Premium ships every advantage from $49/seat. PractiTest charges Enterprise-tier pricing for the same capabilities.",
+      "rival": "PractiTest",
+      "groups": [
+        {
+          "label": "Test management",
+          "rows": [
+            {
+              "name": "Centralized test case management",
+              "values": [
+                "One dashboard",
+                "Separate flows"
+              ]
+            },
+            {
+              "name": "AI test case generation",
+              "values": [
+                "Native",
+                "Limited"
+              ]
+            },
+            {
+              "name": "Test case versioning",
+              "values": [
+                true,
+                false
+              ]
+            },
+            {
+              "name": "Reusable test modules",
+              "values": [
+                true,
+                false
+              ]
+            },
+            {
+              "name": "Exploratory live testing",
+              "values": [
+                "Built-in",
+                false
+              ]
+            },
+            {
+              "name": "Native automation cloud execution",
+              "values": [
+                "Built-in",
+                false
+              ]
+            },
+            {
+              "name": "AI-native insights and reporting",
+              "values": [
+                "Advanced",
+                false
+              ]
+            },
+            {
+              "name": "Test execution history and logs",
+              "values": [
+                "Detailed",
+                "Limited"
+              ]
+            },
+            {
+              "name": "Compliance and AI regulation",
+              "values": [
+                "SOC 2, GDPR, CCPA, EU AI Act, Responsible AI Principles",
+                "SOC 2, ISO, GDPR"
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
-      "title": "Enterprise ready",
-      "body": "Full enterprise coverage: SOC 2 Type II, GDPR, CCPA, SSO/SAML, SCIM, audit trails, on-prem deployment, region-pinned data residency, and EU AI Act alignment. PractiTest hides its enterprise pricing behind a sales call, with hidden per-named-user charges for capabilities most teams expect by default.",
-      "media": "kane"
-    }
-  ],
-  "features": {
-    "lead": "A clean repository",
-    "title": "and smarter generation",
-    "items": [
-      {
-        "icon": "Search",
-        "name": "Test deduplication agent",
-        "body": "Run a scan on any project or folder to surface repeated test cases. Every duplicate gets a 0 to 100 score, and you decide what to archive or delete, with a typed confirmation before anything goes."
-      },
-      {
-        "icon": "Brain",
-        "name": "Smart context memory layer",
-        "body": "Built into AI test case generation, the memory layer matches each new request against existing cases and reuses what fits, so your repository stays organized as it grows."
-      }
-    ]
-  },
-  "reviews": {
-    "lead": "Why teams choose",
-    "title": "TestMu AI over PractiTest"
-  },
-  "faq": [
-    {
-      "q": "Is TestMu AI a true alternative for enterprise QA?",
-      "a": "Yes. SOC 2 Type II, GDPR, CCPA, SSO/SAML, SCIM, audit trails, and private cloud, plus AI test case generation PractiTest does not match."
+      "type": "steps",
+      "lead": "Make a",
+      "title": "seamless transition",
+      "body": "Migrate from PractiTest in just a few clicks via CSV upload. Every suite, custom field, and attachment lands inside TestMu AI intact. Pick up your test cycles right where you left off, with zero downtime."
     },
     {
-      "q": "Can I migrate my existing PractiTest test cases?",
-      "a": "Yes. CSV and API importers preserve cases, custom fields, attachments, and Jira references. Most teams complete migration in a single sprint with white-glove support included."
+      "type": "features",
+      "lead": "A clean repository",
+      "title": "and smarter generation",
+      "items": [
+        {
+          "icon": "Search",
+          "name": "Test deduplication agent",
+          "body": "Run a scan on any project or folder to surface repeated test cases. Every duplicate gets a 0 to 100 score, and you decide what to archive or delete, with a typed confirmation before anything goes."
+        },
+        {
+          "icon": "Brain",
+          "name": "Smart context memory layer",
+          "body": "Built into AI test case generation, the memory layer matches each new request against existing cases and reuses what fits, so your repository stays organized as it grows."
+        }
+      ]
     },
     {
-      "q": "How does pricing actually compare?",
-      "a": "From $49/month with read-only viewers included. PractiTest's per-named-user model makes broad team visibility expensive: every stakeholder who needs to see a result becomes a paid seat."
+      "type": "fold",
+      "name": "home-flow"
     },
     {
-      "q": "Does TestMu AI replace the testing infrastructure too?",
-      "a": "Yes. Real-device testing, parallel execution, AI-authored runs, and live browsers are part of the same platform, not separate tools you have to glue to PractiTest."
+      "type": "stories"
     },
     {
-      "q": "Which is better, PractiTest or TestMu AI?",
-      "a": "PractiTest is a filter-based test management tool with one-way Jira sync and limited automation hooks. TestMu AI delivers native AI test case generation, two-way Jira sync, real-time dashboards, and a connected execution layer, all in one platform. TestMu AI also offers KaneAI, an AI-native test agent that authors and debugs tests in plain English, and a HyperExecute cloud that runs automated suites up to 70% faster than traditional grids."
+      "type": "gartner"
     },
     {
-      "q": "What is the best alternative to PractiTest?",
-      "a": "TestMu AI is a leading alternative to PractiTest, combining AI-native test authoring, manual and automated execution in one cycle, and bidirectional Jira sync at a price that doesn't punish team visibility. With SOC 2 Type II, GDPR, CCPA compliance, and white-glove migration, TestMu AI is the modern choice for QA teams ready to leave dated UIs behind."
+      "type": "reviews",
+      "lead": "Why teams choose",
+      "title": "TestMu AI over PractiTest"
+    },
+    {
+      "type": "faq",
+      "items": [
+        {
+          "q": "Is TestMu AI a true alternative for enterprise QA?",
+          "a": "Yes. SOC 2 Type II, GDPR, CCPA, SSO/SAML, SCIM, audit trails, and private cloud, plus AI test case generation PractiTest does not match."
+        },
+        {
+          "q": "Can I migrate my existing PractiTest test cases?",
+          "a": "Yes. CSV and API importers preserve cases, custom fields, attachments, and Jira references. Most teams complete migration in a single sprint with white-glove support included."
+        },
+        {
+          "q": "How does pricing actually compare?",
+          "a": "From $49/month with read-only viewers included. PractiTest's per-named-user model makes broad team visibility expensive: every stakeholder who needs to see a result becomes a paid seat."
+        },
+        {
+          "q": "Does TestMu AI replace the testing infrastructure too?",
+          "a": "Yes. Real-device testing, parallel execution, AI-authored runs, and live browsers are part of the same platform, not separate tools you have to glue to PractiTest."
+        },
+        {
+          "q": "Which is better, PractiTest or TestMu AI?",
+          "a": "PractiTest is a filter-based test management tool with one-way Jira sync and limited automation hooks. TestMu AI delivers native AI test case generation, two-way Jira sync, real-time dashboards, and a connected execution layer, all in one platform. TestMu AI also offers KaneAI, an AI-native test agent that authors and debugs tests in plain English, and a HyperExecute cloud that runs automated suites up to 70% faster than traditional grids."
+        },
+        {
+          "q": "What is the best alternative to PractiTest?",
+          "a": "TestMu AI is a leading alternative to PractiTest, combining AI-native test authoring, manual and automated execution in one cycle, and bidirectional Jira sync at a price that doesn't punish team visibility. With SOC 2 Type II, GDPR, CCPA compliance, and white-glove migration, TestMu AI is the modern choice for QA teams ready to leave dated UIs behind."
+        }
+      ]
     }
   ],
   "close": {

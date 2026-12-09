@@ -8,64 +8,94 @@
     "body": "Boost your app's success with TestMu AI by automating tests on 50,000+ real Android and iOS devices. Ensure seamless performance, increase test coverage, and speed up releases with end-to-end mobile testing on real devices.",
     "media": "mat"
   },
-  "rows": [
+  "blocks": [
     {
-      "title": "Powerful features for mobile automation",
-      "body": "Run Appium, XCUITest and Espresso scripts for Mobile Automation Testing on TestMu AI. With 120+ Integrations, TestMu AI fits seamlessly into your testing stack with out-of-the box integrations.",
-      "media": "mat"
+      "type": "rows",
+      "items": [
+        {
+          "title": "Powerful features for mobile automation",
+          "body": "Run Appium, XCUITest and Espresso scripts on TestMu AI. With 120+ integrations, TestMu AI fits seamlessly into your testing stack.",
+          "checks": [
+            "Appium, XCUITest and Espresso",
+            "120+ integrations"
+          ],
+          "media": "mat"
+        },
+        {
+          "title": "World's first end-to-end testing assistant",
+          "body": "KaneAI is an advanced AI-native platform built on modern large language models. Plan, author and evolve end-to-end tests using natural language.",
+          "checks": [
+            "Natural language authoring",
+            "Built on modern LLMs"
+          ],
+          "media": "kane"
+        }
+      ]
+    },
+    {
+      "type": "logos",
+      "lead": "All supported frameworks",
+      "title": "for mobile automation",
+      "body": "Point your Appium, XCUITest, Espresso, or Detox suite at TestMu AI with one endpoint change. No rewrites, no migration.",
+      "items": [
+        {
+          "name": "Selenium",
+          "logo": "https://assets.testmuai.com/resources/images/selenium-automation-cloud.svg",
+          "body": "Run tests across browsers in Java, Python, JS, and more."
+        },
+        {
+          "name": "Playwright",
+          "logo": "https://assets.testmuai.com/resources/images/playwright-automation-cloud.svg",
+          "body": "Cross-browser automation across Chromium, Firefox, and WebKit."
+        },
+        {
+          "name": "Puppeteer",
+          "logo": "https://assets.testmuai.com/resources/images/puppeteer-automation-cloud.svg",
+          "body": "Headless Chrome and Chromium automation via Node.js."
+        },
+        {
+          "name": "Cypress",
+          "logo": "https://assets.testmuai.com/resources/images/cypress-automation-cloud.svg",
+          "body": "End-to-end web app testing with real browser access."
+        },
+        {
+          "name": "Appium",
+          "logo": "https://assets.testmuai.com/resources/images/appium-automation-cloud.svg",
+          "body": "Automate native and hybrid apps on iOS and Android."
+        },
+        {
+          "name": "Espresso",
+          "logo": "https://assets.testmuai.com/resources/images/espresso-automation-cloud.svg",
+          "body": "Native Android UI tests with built-in synchronization."
+        },
+        {
+          "name": "XCUITest",
+          "logo": "https://assets.testmuai.com/resources/images/xcuitest-automation-cloud.svg",
+          "body": "Native UI test automation for iOS and macOS apps."
+        },
+        {
+          "name": "Jest",
+          "logo": "https://assets.testmuai.com/resources/images/jest-automation-cloud.svg",
+          "body": "Write and run JavaScript tests with built-in mocking and coverage."
+        }
+      ]
+    },
+    {
+      "type": "fold",
+      "name": "home-integrations"
+    },
+    {
+      "type": "stories"
+    },
+    {
+      "type": "gartner"
+    },
+    {
+      "type": "reviews",
+      "lead": "Some love from",
+      "title": "our customers"
     }
   ],
-  "logos": {
-    "lead": "All supported frameworks",
-    "title": "for mobile automation",
-    "body": "Point your Appium, XCUITest, Espresso, or Detox suite at TestMu AI with one endpoint change. No rewrites, no migration.",
-    "items": [
-      {
-        "name": "Selenium",
-        "logo": "https://assets.testmuai.com/resources/images/selenium-automation-cloud.svg",
-        "body": "Run tests across browsers in Java, Python, JS, and more."
-      },
-      {
-        "name": "Playwright",
-        "logo": "https://assets.testmuai.com/resources/images/playwright-automation-cloud.svg",
-        "body": "Cross-browser automation across Chromium, Firefox, and WebKit."
-      },
-      {
-        "name": "Puppeteer",
-        "logo": "https://assets.testmuai.com/resources/images/puppeteer-automation-cloud.svg",
-        "body": "Headless Chrome and Chromium automation via Node.js."
-      },
-      {
-        "name": "Cypress",
-        "logo": "https://assets.testmuai.com/resources/images/cypress-automation-cloud.svg",
-        "body": "End-to-end web app testing with real browser access."
-      },
-      {
-        "name": "Appium",
-        "logo": "https://assets.testmuai.com/resources/images/appium-automation-cloud.svg",
-        "body": "Automate native and hybrid apps on iOS and Android."
-      },
-      {
-        "name": "Espresso",
-        "logo": "https://assets.testmuai.com/resources/images/espresso-automation-cloud.svg",
-        "body": "Native Android UI tests with built-in synchronization."
-      },
-      {
-        "name": "XCUITest",
-        "logo": "https://assets.testmuai.com/resources/images/xcuitest-automation-cloud.svg",
-        "body": "Native UI test automation for iOS and macOS apps."
-      },
-      {
-        "name": "Jest",
-        "logo": "https://assets.testmuai.com/resources/images/jest-automation-cloud.svg",
-        "body": "Write and run JavaScript tests with built-in mocking and coverage."
-      }
-    ]
-  },
-  "reviews": {
-    "lead": "Some love from",
-    "title": "our customers"
-  },
   "close": {
     "title": "Start testing with TestMu AI today",
     "body": "Get access to solutions built on enterprise-grade security, privacy, and compliance.",

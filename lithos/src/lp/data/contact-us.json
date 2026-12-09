@@ -26,32 +26,75 @@
       "button": "Contact Us"
     }
   },
-  "features": {
-    "lead": "Build for the world,",
-    "title": "from anywhere",
-    "items": [
-      {
-        "icon": "MapPin",
-        "name": "San Francisco",
-        "body": "1390 Market Street, Suite 200, San Francisco CA 94102. 1 Sutter Street, Suite 500, San Francisco, California 94104."
-      },
-      {
-        "icon": "MapPin",
-        "name": "Noida",
-        "body": "Noida One, Tower A, 2nd Floor, KLJ, Sector 62, Noida, Uttar Pradesh 201309."
-      },
-      {
-        "icon": "MapPin",
-        "name": "Bengaluru",
-        "body": "3rd Floor, The Icon, 8, 80 Feet Rd, HAL 3rd Stage, Indiranagar, Bengaluru, Karnataka 560075."
-      },
-      {
-        "icon": "MapPin",
-        "name": "Dubai",
-        "body": "The Offices 3, One Central, Sheikh Zayed Rd, next to Dubai World Trade Centre, Dubai."
+  "blocks": [
+    {
+      "type": "product",
+      "s": {
+        "type": "glance",
+        "id": null,
+        "head": "Build for the world, from anywhere",
+        "body": [
+          "Offices in four cities, with a team close to you."
+        ],
+        "price": "",
+        "facts": [
+          [
+            "San Francisco",
+            "1390 Market Street, Suite 200, San Francisco CA 94102. 1 Sutter Street, Suite 500, San Francisco, California 94104."
+          ],
+          [
+            "Noida",
+            "Noida One, Tower A, 2nd Floor, KLJ, Sector 62, Noida, Uttar Pradesh 201309."
+          ],
+          [
+            "Bengaluru",
+            "3rd Floor, The Icon, 8, 80 Feet Rd, HAL 3rd Stage, Indiranagar, Bengaluru, Karnataka 560075."
+          ],
+          [
+            "Dubai",
+            "The Offices 3, One Central, Sheikh Zayed Rd, next to Dubai World Trade Centre, Dubai."
+          ]
+        ]
       }
-    ]
-  },
+    },
+    {
+      "type": "statement",
+      "title": "Have a question? We are here to help",
+      "body": "Be it pre-sales, onboarding, or queries in general. We're here to help you at every stage."
+    },
+    {
+      "type": "features",
+      "lead": "Support at",
+      "title": "every stage",
+      "body": "Reach us any way that suits you.",
+      "items": [
+        {
+          "icon": "Headset",
+          "name": "24/7 technical support",
+          "body": "Our technical experts would love to help you with any question around the platform."
+        },
+        {
+          "icon": "FileText",
+          "name": "Documentation",
+          "body": "Read our step-by-step documentation to help you onboard easily."
+        },
+        {
+          "icon": "Users",
+          "name": "Ask the community",
+          "body": "Connect, ask, and learn with tech-savvy folks on the TestMu AI Community."
+        }
+      ]
+    },
+    {
+      "type": "stories"
+    },
+    {
+      "type": "gartner"
+    },
+    {
+      "type": "reviews"
+    }
+  ],
   "close": {
     "title": "Experience the power of unified testing cloud",
     "body": "Get access to solutions built on enterprise-grade security, privacy and compliance, with advanced access controls, data retention rules and premium support.",

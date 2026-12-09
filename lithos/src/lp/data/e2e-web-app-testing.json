@@ -8,87 +8,117 @@
     "body": "Perform E2E tests on web apps across 3000+ browsers and OS versions for seamless performance & user experience.",
     "media": "cbt"
   },
-  "rows": [
+  "blocks": [
     {
-      "title": "Supercharge automation with KaneAI",
-      "body": "KaneAI is an AI native QA Agent-as-a-Service platform built using modern Large Language Models (LLMs). Unique approach to plan, author and evolve end to end tests using natural language.",
-      "media": "kane"
+      "type": "tour",
+      "lead": "Supercharge web app",
+      "title": "E2E testing",
+      "body": "Author, orchestrate and run end to end tests across 3000+ browsers and OS versions.",
+      "tabs": [
+        {
+          "tab": "KaneAI",
+          "title": "Supercharge automation with KaneAI",
+          "body": "KaneAI is an AI native QA Agent-as-a-Service platform built using modern Large Language Models (LLMs). Unique approach to plan, author and evolve end to end tests using natural language.",
+          "media": "kane",
+          "perks": []
+        },
+        {
+          "tab": "Orchestration",
+          "title": "Blazing-fast test orchestration cloud",
+          "body": "Next-gen, blazing fast testing cloud to accelerate your test execution up to 70% than traditional cloud grids. Experience the speed of local testing.",
+          "media": "he",
+          "perks": []
+        },
+        {
+          "tab": "Automation cloud",
+          "title": "AI-native test automation cloud",
+          "body": "End-to-end automation with an AI-native testing cloud. Scale test configurations effortlessly, test across 50,000+ real devices, and 50+ frameworks with parallel testing on Windows, Linux, and macOS.",
+          "media": "ac",
+          "perks": []
+        }
+      ]
     },
     {
-      "title": "Blazing-fast test orchestration cloud",
-      "body": "Next-gen, blazing fast testing cloud to accelerate your test execution up to 70% than traditional cloud grids. Experience the speed of local testing.",
-      "media": "he"
+      "type": "fold",
+      "name": "home-unified"
     },
     {
-      "title": "AI-native test automation cloud",
-      "body": "End-to-end automation with an AI-native testing cloud. Scale test configurations effortlessly, test across 50,000+ real devices, and 50+ frameworks with parallel testing on Windows, Linux, and macOS.",
-      "media": "ac"
-    }
-  ],
-  "features": {
-    "lead": "Features that make",
-    "title": "your E2E testing stronger",
-    "items": [
-      {
-        "icon": "Layers",
-        "name": "Support all frameworks",
-        "body": "TestMu AI supports Selenium, Appium, Cypress, and multiple languages like Java, Python, and JavaScript for versatile testing."
-      },
-      {
-        "icon": "Globe",
-        "name": "3000+ browser combinations",
-        "body": "Test your web apps on browsers and devices ensure seamless user experience and catch compatibility issues before deployment."
-      },
-      {
-        "icon": "ChartBar",
-        "name": "Reports & insights",
-        "body": "Access detailed test reports, track real-time notifications, gain insights, and integrate analytics for custom reports."
-      },
-      {
-        "icon": "Code",
-        "name": "Multi language code export",
-        "body": "Allows you to seamlessly convert your automated tests into all major programming languages and testing frameworks."
-      },
-      {
-        "icon": "Zap",
-        "name": "Single click test execution",
-        "body": "Using seamless integration with HyperExecute. Run your tests in the most efficient manner, 70% faster than traditional cloud."
-      },
-      {
-        "icon": "Sparkles",
-        "name": "Test generation",
-        "body": "Effortlessly using natural language inputs, simplifying the testing process with intelligent automation."
-      }
-    ]
-  },
-  "reviews": {
-    "lead": "Some love from",
-    "title": "our customers"
-  },
-  "faq": [
-    {
-      "q": "What is visual regression testing?",
-      "a": "Visual regression test verifies the changes in the final representation of the website after any code changes have been pushed. Testing platform takes screenshots before and after code modification and compare them to visualize changes."
+      "type": "bento",
+      "lead": "Features that make",
+      "title": "your E2E testing stronger",
+      "body": "Everything your team needs to make web app E2E testing stronger.",
+      "items": [
+        {
+          "title": "Support all frameworks",
+          "body": "TestMu AI supports Selenium, Appium, Cypress, and multiple languages like Java, Python, and JavaScript for versatile testing.",
+          "media": "cbt"
+        },
+        {
+          "title": "3000+ browser combinations",
+          "body": "Test your web apps on browsers and devices ensure seamless user experience and catch compatibility issues before deployment.",
+          "media": "kane"
+        },
+        {
+          "title": "Reports & insights",
+          "body": "Access detailed test reports, track real-time notifications, gain insights, and integrate analytics for custom reports.",
+          "media": "at"
+        },
+        {
+          "title": "Multi language code export",
+          "body": "Allows you to seamlessly convert your automated tests into all major programming languages and testing frameworks.",
+          "media": "kane"
+        },
+        {
+          "title": "Single click test execution",
+          "body": "Using seamless integration with HyperExecute. Run your tests in the most efficient manner, 70% faster than traditional cloud.",
+          "media": "he"
+        },
+        {
+          "title": "Test generation",
+          "body": "Effortlessly using natural language inputs, simplifying the testing process with intelligent automation.",
+          "media": "kane"
+        }
+      ]
     },
     {
-      "q": "What are the benefits of visual regression testing?",
-      "a": "Visual regression test detects the visual changes and bugs generated from any code changes. It gives an assurance of bug detection and also ensures the best user interface to end user."
+      "type": "stories"
     },
     {
-      "q": "How can I automate with Selenium using TestMu AI?",
-      "a": "With the help of TestMu AI you can incorporate visual regression testing in your existing CI/CD pipeline. It not only saves time but ensure the detection of any possible human error. TestMu AI will generate the report with differences between screenshots taken before and after the code changes."
+      "type": "gartner"
     },
     {
-      "q": "Why is visual testing important?",
-      "a": "Smart website UI testing ensures user interfaces meet the expected design and usability standards. Any visual defects or inconsistencies can impact the user experience and lead to frustration, reduced productivity, or even application abandonment."
+      "type": "reviews",
+      "lead": "Some love from",
+      "title": "our customers"
     },
     {
-      "q": "What is visual UI testing?",
-      "a": "Visual UI testing, also known as user interface (UI) testing in software development is a method of ensuring that a web or mobile application appears to the end-user as it was originally intended."
-    },
-    {
-      "q": "What is the difference between UI and visual testing?",
-      "a": "Visual testing is a key component of ensuring that the user interface (UI) of the developed product appears as intended for users. It accomplishes this through several benefits: identifying defects or issues in the UI, detecting variations in the UI that do not match baseline snapshots, and uncovering usability problems."
+      "type": "faq",
+      "items": [
+        {
+          "q": "What is visual regression testing?",
+          "a": "Visual regression test verifies the changes in the final representation of the website after any code changes have been pushed. Testing platform takes screenshots before and after code modification and compare them to visualize changes."
+        },
+        {
+          "q": "What are the benefits of visual regression testing?",
+          "a": "Visual regression test detects the visual changes and bugs generated from any code changes. It gives an assurance of bug detection and also ensures the best user interface to end user."
+        },
+        {
+          "q": "How can I automate with Selenium using TestMu AI?",
+          "a": "With the help of TestMu AI you can incorporate visual regression testing in your existing CI/CD pipeline. It not only saves time but ensure the detection of any possible human error. TestMu AI will generate the report with differences between screenshots taken before and after the code changes."
+        },
+        {
+          "q": "Why is visual testing important?",
+          "a": "Smart website UI testing ensures user interfaces meet the expected design and usability standards. Any visual defects or inconsistencies can impact the user experience and lead to frustration, reduced productivity, or even application abandonment."
+        },
+        {
+          "q": "What is visual UI testing?",
+          "a": "Visual UI testing, also known as user interface (UI) testing in software development is a method of ensuring that a web or mobile application appears to the end-user as it was originally intended."
+        },
+        {
+          "q": "What is the difference between UI and visual testing?",
+          "a": "Visual testing is a key component of ensuring that the user interface (UI) of the developed product appears as intended for users. It accomplishes this through several benefits: identifying defects or issues in the UI, detecting variations in the UI that do not match baseline snapshots, and uncovering usability problems."
+        }
+      ]
     }
   ],
   "close": {

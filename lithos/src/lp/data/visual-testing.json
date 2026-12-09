@@ -8,94 +8,177 @@
     "body": "Spot visual bugs instantly, ensuring pixel-perfect UI through automated visual testing across 50,000+ environments.",
     "media": "vt"
   },
-  "rows": [
+  "blocks": [
     {
-      "title": "Hide displacement diffs with Smart Ignore",
-      "body": "Smart Ignore uses homegrown AI algorithms to move beyond pixel-to-pixel comparisons, filtering out layout shifts, displacements, and visual noise for cleaner and accurate visual testing results.",
-      "media": "vt"
+      "type": "logos",
+      "lead": "SmartUI SDK supports",
+      "title": "various frameworks",
+      "body": "Plug SmartUI SDK into your Selenium, Playwright, Cypress, Appium, or Espresso suite and run visual tests across 50,000+ environments on TestMu AI.",
+      "items": [
+        {
+          "name": "Selenium",
+          "logo": "https://assets.testmuai.com/resources/images/selenium-automation-cloud.svg",
+          "body": "Run tests across browsers in Java, Python, JS, and more."
+        },
+        {
+          "name": "Playwright",
+          "logo": "https://assets.testmuai.com/resources/images/playwright-automation-cloud.svg",
+          "body": "Cross-browser automation across Chromium, Firefox, and WebKit."
+        },
+        {
+          "name": "Puppeteer",
+          "logo": "https://assets.testmuai.com/resources/images/puppeteer-automation-cloud.svg",
+          "body": "Headless Chrome and Chromium automation via Node.js."
+        },
+        {
+          "name": "Cypress",
+          "logo": "https://assets.testmuai.com/resources/images/cypress-automation-cloud.svg",
+          "body": "End-to-end web app testing with real browser access."
+        },
+        {
+          "name": "Appium",
+          "logo": "https://assets.testmuai.com/resources/images/appium-automation-cloud.svg",
+          "body": "Automate native and hybrid apps on iOS and Android."
+        },
+        {
+          "name": "Espresso",
+          "logo": "https://assets.testmuai.com/resources/images/espresso-automation-cloud.svg",
+          "body": "Native Android UI tests with built-in synchronization."
+        },
+        {
+          "name": "XCUITest",
+          "logo": "https://assets.testmuai.com/resources/images/xcuitest-automation-cloud.svg",
+          "body": "Native UI test automation for iOS and macOS apps."
+        },
+        {
+          "name": "Jest",
+          "logo": "https://assets.testmuai.com/resources/images/jest-automation-cloud.svg",
+          "body": "Write and run JavaScript tests with built-in mocking and coverage."
+        }
+      ]
     },
     {
-      "title": "SmartUI Figma-Web CLI",
-      "body": "SmartUI Figma-Web CLI supports direct comparisons of Figma designs with live webpages, URLs, and web app screens. Ensure perfect design alignment for consistent, collaborative workflows.",
-      "media": "vt"
+      "type": "tour",
+      "lead": "Spot visual bugs",
+      "title": "before users do",
+      "body": "Pixel-perfect UI through automated visual testing across 50,000+ environments.",
+      "tabs": [
+        {
+          "tab": "Smart Ignore",
+          "title": "Hide displacement diffs with Smart Ignore",
+          "body": "Smart Ignore uses homegrown AI algorithms to move beyond pixel-to-pixel comparisons, filtering out layout shifts, displacements, and visual noise for cleaner and accurate visual testing results.",
+          "media": "vt"
+        },
+        {
+          "tab": "Figma-Web CLI",
+          "title": "SmartUI Figma-Web CLI",
+          "body": "SmartUI Figma-Web CLI supports direct comparisons of Figma designs with live webpages, URLs, and web app screens. Ensure perfect design alignment for consistent, collaborative workflows.",
+          "media": "vt"
+        },
+        {
+          "tab": "PDF comparison",
+          "title": "PDF file comparison with SmartUI",
+          "body": "Ensure PDF quality and accuracy by detecting differences in text, layout, and graphics. Generate detailed reports for seamless PDF UI consistency across your products.",
+          "media": "vt"
+        },
+        {
+          "tab": "Status bar ignore",
+          "title": "Validate UI without status bar and footer",
+          "body": "With extended support for Appium and Espresso, SmartUI's Status Bar and Footer Ignore feature enhances visual comparisons by excluding these areas from screenshots. This focuses on core UI elements and reduces false positives through advanced image processing.",
+          "media": "mat"
+        },
+        {
+          "tab": "Draw regions",
+          "title": "Draw on selected regions",
+          "body": "Annotate screenshots by drawing and defining regions to ignore or select for comparisons. Manage these areas efficiently to focus on key changes, and save time by disregarding irrelevant discrepancies.",
+          "media": "vt"
+        },
+        {
+          "tab": "NPM CLI",
+          "title": "NPM CLI for cross browser testing",
+          "body": "Streamline visual testing with SDK for multi-browser/resolution tests on any device, and use static CLI for efficient bulk static URL testing.",
+          "media": "cbt"
+        }
+      ]
     },
     {
-      "title": "PDF file comparison with SmartUI",
-      "body": "Ensure PDF quality and accuracy by detecting differences in text, layout, and graphics. Generate detailed reports for seamless PDF UI consistency across your products.",
-      "media": "vt"
+      "type": "features",
+      "lead": "Perform visual regression testing",
+      "title": "with efficiency and speed",
+      "items": [
+        {
+          "icon": "Smartphone",
+          "name": "Visual testing on real devices",
+          "body": "Perform visual testing for mobile apps and browsers on real devices. Capture the full user experience, effortlessly and accurately."
+        },
+        {
+          "icon": "GitBranch",
+          "name": "Smart Baseline Branching",
+          "body": "Smart Baseline Branching makes it easy to manage and compare visual test baselines across builds and update them."
+        },
+        {
+          "icon": "Plug",
+          "name": "SmartUI's app integration",
+          "body": "Visual feedback on GitHub, Azure, Jenkins dashboards streamlines reviews, strengthens code checks, and enhances web app quality."
+        },
+        {
+          "icon": "Blocks",
+          "name": "Storybook visual testing",
+          "body": "Unlock visual regression testing for Storybook projects with SmartUI, ensuring flawless UIs in every deployment."
+        },
+        {
+          "icon": "Image",
+          "name": "Figma CLI",
+          "body": "Specify Figma components in configuration files and upload them to SmartUI for thorough visual testing and validation."
+        },
+        {
+          "icon": "ChartBar",
+          "name": "Reports and insights",
+          "body": "Access detailed test reports, track real-time notifications, gain insights, and integrate analytics for custom reports."
+        }
+      ]
     },
     {
-      "title": "Validate UI without status bar and footer",
-      "body": "With extended support for Appium and Espresso, SmartUI's Status Bar and Footer Ignore feature enhances visual comparisons by excluding these areas from screenshots. This focuses on core UI elements and reduces false positives through advanced image processing.",
-      "media": "vt"
+      "type": "stories"
+    },
+    {
+      "type": "gartner"
+    },
+    {
+      "type": "reviews",
+      "lead": "Some love from",
+      "title": "our customers"
+    },
+    {
+      "type": "faq",
+      "items": [
+        {
+          "q": "What is visual regression testing?",
+          "a": "Visual regression test verifies the changes in the final representation of the website after any code changes have been pushed. Testing platform takes screenshots before and after code modification and compare them to visualize changes."
+        },
+        {
+          "q": "What are the benefits of visual regression testing?",
+          "a": "Visual regression testing detects the visual changes and bugs generated from any code changes. It gives an assurance of bug detection and also ensures the best user interface to end user."
+        },
+        {
+          "q": "How can I automate with Selenium using TestMu AI?",
+          "a": "With the help of TestMu AI you can incorporate visual regression testing in your existing CI/CD pipeline. It not only saves time but ensure the detection of any possible human error. TestMu AI will generate the report with differences between screenshots taken before and after the code changes."
+        },
+        {
+          "q": "What are visual regression tests?",
+          "a": "Visual regression testing is crucial for identifying visual defects such as incorrect styles, misalignments, and font issues. It helps detect common problems like overlapping modules, hidden or missing elements, and elements that render off-screen, ensuring your application maintains a consistent and polished appearance."
+        },
+        {
+          "q": "What is the difference between snapshot testing and visual regression testing?",
+          "a": "Visual regression testing tools capture screenshots of web pages and perform pixel-by-pixel comparisons of these images. In snapshot testing, values are serialized and saved in text files, which are then compared using a diff algorithm to identify any discrepancies."
+        },
+        {
+          "q": "What is VRT testing?",
+          "a": "Visual Regression Testing (VRT) is a software testing technique that compares screenshots of a user interface before and after changes to the application."
+        }
+      ]
     }
   ],
-  "faq": [
-    {
-      "q": "What is visual regression testing?",
-      "a": "Visual regression test verifies the changes in the final representation of the website after any code changes have been pushed. Testing platform takes screenshots before and after code modification and compare them to visualize changes."
-    },
-    {
-      "q": "What are the benefits of visual regression testing?",
-      "a": "Visual regression testing detects the visual changes and bugs generated from any code changes. It gives an assurance of bug detection and also ensures the best user interface to end user."
-    },
-    {
-      "q": "How can I automate with Selenium using TestMu AI?",
-      "a": "With the help of TestMu AI you can incorporate visual regression testing in your existing CI/CD pipeline. It not only saves time but ensure the detection of any possible human error. TestMu AI will generate the report with differences between screenshots taken before and after the code changes."
-    },
-    {
-      "q": "What are visual regression tests?",
-      "a": "Visual regression testing is crucial for identifying visual defects such as incorrect styles, misalignments, and font issues. It helps detect common problems like overlapping modules, hidden or missing elements, and elements that render off-screen, ensuring your application maintains a consistent and polished appearance."
-    },
-    {
-      "q": "What is the difference between snapshot testing and visual regression testing?",
-      "a": "Visual regression testing tools capture screenshots of web pages and perform pixel-by-pixel comparisons of these images. In snapshot testing, values are serialized and saved in text files, which are then compared using a diff algorithm to identify any discrepancies."
-    },
-    {
-      "q": "What is VRT testing?",
-      "a": "Visual Regression Testing (VRT) is a software testing technique that compares screenshots of a user interface before and after changes to the application."
-    }
-  ],
-  "features": {
-    "lead": "Perform visual regression testing",
-    "title": "with efficiency and speed",
-    "items": [
-      {
-        "icon": "Smartphone",
-        "name": "Visual testing on real devices",
-        "body": "Perform visual testing for mobile apps and browsers on real devices. Capture the full user experience, effortlessly and accurately."
-      },
-      {
-        "icon": "GitBranch",
-        "name": "Smart Baseline Branching",
-        "body": "Smart Baseline Branching makes it easy to manage and compare visual test baselines across builds and update them."
-      },
-      {
-        "icon": "Plug",
-        "name": "SmartUI's app integration",
-        "body": "Visual feedback on GitHub, Azure, Jenkins dashboards streamlines reviews, strengthens code checks, and enhances web app quality."
-      },
-      {
-        "icon": "Blocks",
-        "name": "Storybook visual testing",
-        "body": "Unlock visual regression testing for Storybook projects with SmartUI, ensuring flawless UIs in every deployment."
-      },
-      {
-        "icon": "Image",
-        "name": "Figma CLI",
-        "body": "Specify Figma components in configuration files and upload them to SmartUI for thorough visual testing and validation."
-      },
-      {
-        "icon": "ChartBar",
-        "name": "Reports and insights",
-        "body": "Access detailed test reports, track real-time notifications, gain insights, and integrate analytics for custom reports."
-      }
-    ]
-  },
-  "reviews": {
-    "lead": "Some love from",
-    "title": "our customers"
-  },
   "close": {
     "title": "TestMu AI for Enterprise",
     "body": "Get access to solutions built on enterprise-grade security, privacy, and compliance.",

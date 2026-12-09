@@ -8,146 +8,196 @@
     "body": "Switch to an AI-native E2E testing agent with fast, scalable and secure test orchestration, real-time insights and effortless test creation, a reliable alternative to ACCELQ.",
     "media": "kane"
   },
-  "compare": {
-    "lead": "KaneAI and ACCELQ,",
-    "title": "feature by feature",
-    "rival": "ACCELQ",
-    "groups": [
-      {
-        "label": "AI test automation",
-        "rows": [
-          {
-            "name": "GenAI native test authoring",
-            "values": [
-              true,
-              true
-            ]
-          },
-          {
-            "name": "GenAI native automated test case generation",
-            "values": [
-              true,
-              true
-            ]
-          },
-          {
-            "name": "End-to-end testing",
-            "values": [
-              true,
-              true
-            ]
-          },
-          {
-            "name": "GenAI based auto-healing",
-            "values": [
-              true,
-              true
-            ]
-          },
-          {
-            "name": "Auto-healing locators",
-            "values": [
-              true,
-              true
-            ]
-          },
-          {
-            "name": "Intelligent test maintenance",
-            "values": [
-              true,
-              true
-            ]
-          },
-          {
-            "name": "Natural language-based test generation",
-            "values": [
-              true,
-              true
-            ]
-          },
-          {
-            "name": "Interaction-based test generation",
-            "values": [
-              true,
-              false
-            ]
-          },
-          {
-            "name": "Supported platforms (mobile, web, desktop)",
-            "values": [
-              true,
-              true
-            ]
-          },
-          {
-            "name": "Tag KaneAI on Jira board",
-            "values": [
-              true,
-              false
-            ]
-          },
-          {
-            "name": "Root cause analysis",
-            "values": [
-              true,
-              false
-            ]
-          }
-        ]
-      }
-    ]
-  },
-  "rows": [
+  "blocks": [
     {
-      "title": "Experience the future of test automation with KaneAI",
-      "body": "Effortlessly using natural language inputs, simplifying the testing process with intelligent automation.",
-      "checks": [
-        "Test generation",
-        "Multi-language code export",
-        "2-way test editing",
-        "Single click test execution",
-        "Inline test failure triaging",
-        "Audit and analyse"
-      ],
-      "media": "kane"
+      "type": "statement",
+      "title": "Modernize your test stack. Run tests faster, smarter",
+      "body": "Our competitors have been bound to a monolithic architecture, leading to flaky execution, slow performance, and higher pricing at the cost of customers. TestMu AI provides scalable, on-demand testing infrastructure so teams can run tests at any point in the development cycle."
     },
     {
-      "title": "Modernize your test stack. Run tests faster, smarter",
-      "body": "Our competitors have been bound to a monolithic architecture, leading to flaky execution, slow performance, and higher pricing at the cost of customers. We've reimagined test execution and orchestration to help customers of all sizes be more successful. TestMu AI provides scalable, on-demand testing infrastructure so teams can run tests at any point in the development cycle.",
-      "media": "he"
+      "type": "compare",
+      "lead": "KaneAI and ACCELQ,",
+      "title": "feature by feature",
+      "rival": "ACCELQ",
+      "groups": [
+        {
+          "label": "AI test automation",
+          "rows": [
+            {
+              "name": "GenAI native test authoring",
+              "values": [
+                true,
+                true
+              ]
+            },
+            {
+              "name": "GenAI native automated test case generation",
+              "values": [
+                true,
+                true
+              ]
+            },
+            {
+              "name": "End-to-end testing",
+              "values": [
+                true,
+                true
+              ]
+            },
+            {
+              "name": "GenAI based auto-healing",
+              "values": [
+                true,
+                true
+              ]
+            },
+            {
+              "name": "Auto-healing locators",
+              "values": [
+                true,
+                true
+              ]
+            },
+            {
+              "name": "Intelligent test maintenance",
+              "values": [
+                true,
+                true
+              ]
+            },
+            {
+              "name": "Natural language-based test generation",
+              "values": [
+                true,
+                true
+              ]
+            },
+            {
+              "name": "Interaction-based test generation",
+              "values": [
+                true,
+                false
+              ]
+            },
+            {
+              "name": "Supported platforms (mobile, web, desktop)",
+              "values": [
+                true,
+                true
+              ]
+            },
+            {
+              "name": "Tag KaneAI on Jira board",
+              "values": [
+                true,
+                false
+              ]
+            },
+            {
+              "name": "Root cause analysis",
+              "values": [
+                true,
+                false
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "tour",
+      "lead": "The future of test automation",
+      "title": "with KaneAI",
+      "body": "Effortlessly using natural language inputs, simplifying the testing process with intelligent automation.",
+      "tabs": [
+        {
+          "tab": "Test generation",
+          "title": "Generate tests from plain words",
+          "body": "Describe what to test in natural language and KaneAI plans and authors the test for you.",
+          "media": "kane",
+          "perks": []
+        },
+        {
+          "tab": "Code export",
+          "title": "Multi-language code export",
+          "body": "Convert your automated tests into all major programming languages and testing frameworks.",
+          "media": "kane",
+          "perks": []
+        },
+        {
+          "tab": "2-way editing",
+          "title": "2-way test editing",
+          "body": "Edit a test in plain language or in code and keep both views in step.",
+          "media": "kane",
+          "perks": []
+        },
+        {
+          "tab": "One-click run",
+          "title": "Single click test execution",
+          "body": "Run your tests on HyperExecute in the most efficient manner, up to 70% faster than traditional grids.",
+          "media": "he",
+          "perks": []
+        },
+        {
+          "tab": "Failure triage",
+          "title": "Inline test failure triaging",
+          "body": "Triage failures right where they happen, with root cause analysis beside the run.",
+          "media": "at",
+          "perks": []
+        },
+        {
+          "tab": "Audit and analyse",
+          "title": "Audit and analyse",
+          "body": "Review every authored step and run, and analyse the results in one place.",
+          "media": "ac",
+          "perks": []
+        }
+      ]
+    },
+    {
+      "type": "bento",
+      "lead": "TestMu AI's",
+      "title": "approach to AI",
+      "body": "Embedded AI into every stage of our platform for faster, smarter, and clearer test execution. Bringing you speed, intelligence, and seamless orchestration all in one place.",
+      "items": [
+        {
+          "title": "Test Manager",
+          "body": "Oversee automated and manual tests with our AI-native test case manager. Create, manage, and execute test cases on TestMu AI while tracking test run status all in one place.",
+          "media": "ac"
+        },
+        {
+          "title": "KaneAI",
+          "body": "World's first end to end software testing agent built on modern LLM to help you plan, author and evolve tests using natural language.",
+          "media": "kane"
+        },
+        {
+          "title": "HyperExecute",
+          "body": "HyperExecute optimizes test distribution with YAML, enabling real-time logging and up to 70% faster execution than traditional grids.",
+          "media": "he"
+        },
+        {
+          "title": "Test Intelligence",
+          "body": "AI-driven insights help identify flaky tests, analyze failures, and provide actionable recommendations, ensuring more stable, reliable, and efficient test cycles.",
+          "media": "at"
+        }
+      ]
+    },
+    {
+      "type": "fold",
+      "name": "home-unified"
+    },
+    {
+      "type": "stories"
+    },
+    {
+      "type": "gartner"
+    },
+    {
+      "type": "reviews",
+      "lead": "Some love from",
+      "title": "our customers"
     }
   ],
-  "features": {
-    "lead": "TestMu AI's",
-    "title": "approach to AI",
-    "body": "Embedded AI into every stage of our platform for faster, smarter, and clearer test execution. Bringing you speed, intelligence, and seamless orchestration all in one place.",
-    "items": [
-      {
-        "icon": "ListChecks",
-        "name": "Test Manager",
-        "body": "Oversee automated and manual tests with our AI-native test case manager. Create, manage, and execute test cases on TestMu AI while tracking test run status all in one place."
-      },
-      {
-        "icon": "Sparkles",
-        "name": "KaneAI",
-        "body": "World's first end to end software testing agent built on modern LLM to help you plan, author and evolve tests using natural language."
-      },
-      {
-        "icon": "Zap",
-        "name": "HyperExecute",
-        "body": "HyperExecute optimizes test distribution with YAML, enabling real-time logging and up to 70% faster execution than traditional grids."
-      },
-      {
-        "icon": "ChartBar",
-        "name": "Test Intelligence",
-        "body": "AI-driven insights help identify flaky tests, analyze failures, and provide actionable recommendations, ensuring more stable, reliable, and efficient test cycles."
-      }
-    ]
-  },
-  "reviews": {
-    "lead": "Some love from",
-    "title": "our customers"
-  },
   "close": {
     "title": "TestMu AI for Enterprise",
     "body": "Get access to solutions built on enterprise-grade security, privacy and compliance.",

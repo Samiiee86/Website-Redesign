@@ -9,44 +9,82 @@
     "primary": "Book a Demo",
     "media": "kane"
   },
-  "rows": [
+  "blocks": [
     {
-      "title": "Comprehensive exploratory testing",
-      "body": "Ensure thorough test coverage with structured exploratory testing. Guided steps cover critical functionality. Track performance and manage outcomes with build history. Assign statuses, attach evidence, and view results for desktop and mobile at a glance.",
-      "media": "kane"
+      "type": "cards",
+      "lead": "One manager for",
+      "title": "every kind of test",
+      "body": "Streamline test authoring, management, triggering and reporting across all testing phases.",
+      "items": [
+        {
+          "title": "Comprehensive exploratory testing",
+          "body": "Guided steps cover critical functionality. Track performance with build history, assign statuses and attach evidence.",
+          "media": "kane"
+        },
+        {
+          "title": "Unified test case management",
+          "body": "Oversee automated and manual tests with an AI-native manager. Create test cases, generate test plans and execute them centrally.",
+          "media": "ac"
+        },
+        {
+          "title": "1-click platform migration",
+          "body": "Migrate from TestRail, Zephyr, Xray and qTest. A qTest Cloud import carries modules, test cases, steps, custom fields, attachments and linked Jira requirements.",
+          "media": "ac"
+        },
+        {
+          "title": "Test deduplication agent",
+          "body": "Find test cases that check the same thing in different words. Compare each pair side by side; nothing is archived until a person confirms.",
+          "media": "kane"
+        }
+      ]
     },
     {
-      "title": "Unified test case management",
-      "body": "Oversee automated and manual tests with our AI-native test case manager. Streamline management, reduce errors, and save time. Centrally create and manage test cases, generate test plans, and execute them on TestMu AI while tracking test run status.",
-      "media": "kane"
+      "type": "product",
+      "s": {
+        "id": null,
+        "type": "caps",
+        "head": "Optimize test management with a unified dashboard",
+        "body": [],
+        "items": [
+          [
+            "Comprehensive dashboard",
+            "Real-time metrics and statuses in a Jira-integrated dashboard."
+          ],
+          [
+            "Test case creation",
+            "Create test cases with intuitive hotkeys, detailed steps and actions."
+          ],
+          [
+            "Project progress reports",
+            "Automated, detailed reports to keep your team and stakeholders informed."
+          ],
+          [
+            "Jira app integration",
+            "Manage test cases and runs in Jira with real-time two-way sync."
+          ],
+          [
+            "Linking automated test cases",
+            "Import automated test cases from CI/CD and link runs to predefined cases."
+          ],
+          [
+            "Milestone management",
+            "Organize and track test runs to manage feature releases."
+          ]
+        ]
+      }
     },
     {
-      "title": "1-click platform migration",
-      "body": "1-click migration from TestRail, Zephyr, Xray and qTest into TestMu AI. A qTest Cloud import carries the module tree, test cases, test steps, custom fields, attachments, and linked Jira requirements. CSV and API import cover other sources, with automated field and value mapping.",
-      "media": "kane"
+      "type": "stories"
     },
     {
-      "title": "Test deduplication agent",
-      "body": "Find test cases that check the same thing in different words. Every duplicate is scored against a base case, you compare each pair side by side, and nothing is archived or deleted until a person confirms.",
-      "media": "kane"
+      "type": "gartner"
+    },
+    {
+      "type": "reviews",
+      "lead": "Some love from",
+      "title": "our customers"
     }
   ],
-  "features": {
-    "lead": "Optimize test management",
-    "title": "with a unified dashboard",
-    "items": [
-      { "icon": "LayoutGrid", "name": "Comprehensive dashboard", "body": "Get real-time testing metrics and statuses with our comprehensive, Jira-integrated dashboard for quick assessments and decisions." },
-      { "icon": "FileText", "name": "Test case creation", "body": "Efficiently create and manage test cases with Test Manager's intuitive hotkeys, adding detailed steps and actions for a customized workflow." },
-      { "icon": "ChartBar", "name": "Project progress reports", "body": "Keep your team and stakeholders informed with automated, detailed reports. Seamlessly generate and distribute insights for project alignment." },
-      { "icon": "Plug", "name": "Jira app integration", "body": "Manage test cases and runs in Jira with real-time two-way sync using the TestMu AI Test Manager Jira App for seamless collaboration." },
-      { "icon": "GitBranch", "name": "Linking automated test cases", "body": "Easily import automated test cases from CI/CD pipelines and link test runs with predefined test cases for better tracking." },
-      { "icon": "ListChecks", "name": "Milestone management", "body": "Organize and track test runs efficiently which help manage feature releases, ensuring comprehensive test coverage and progress tracking." }
-    ]
-  },
-  "reviews": {
-    "lead": "Some love from",
-    "title": "our customers"
-  },
   "close": {
     "title": "Start testing with TestMu AI today",
     "body": "Get access to solutions built on enterprise-grade security, privacy, and compliance.",

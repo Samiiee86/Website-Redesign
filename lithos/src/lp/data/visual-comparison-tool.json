@@ -8,84 +8,119 @@
     "body": "Automate your visual UI testing and deliver pixel-perfect digital experience across 50,000+ environments.",
     "media": "vt"
   },
-  "rows": [
+  "blocks": [
     {
-      "title": "Hide displacement diffs with Smart Ignore",
-      "body": "Smart Ignore, a key feature of the visual comparison tool, uses advanced AI to bypass simple pixel-to-pixel comparisons, eliminating layout changes, shifts, and visual noise for clearer and more reliable results.",
-      "media": "vt"
+      "type": "tour",
+      "lead": "Compare visuals",
+      "title": "the AI-native way",
+      "body": "See the difference between your baseline and test output, without the visual noise.",
+      "tabs": [
+        {
+          "tab": "Smart Ignore",
+          "title": "Hide displacement diffs with Smart Ignore",
+          "body": "Smart Ignore, a key feature of the visual comparison tool, uses advanced AI to bypass simple pixel-to-pixel comparisons, eliminating layout changes, shifts, and visual noise for clearer and more reliable results.",
+          "media": "vt",
+          "perks": []
+        },
+        {
+          "tab": "AI-native options",
+          "title": "AI-native options for visual comparison tool",
+          "body": "Our AI-Native visual comparison tool enables you to see the difference between your Baseline and Test Output by using our advanced options. You can compare two images by using the options such as largeImageThreshold, errorType, ignore, transparency, boundingBoxes, ignoredBoxes, and ignoreAreasColoredWith.",
+          "media": "vt",
+          "perks": []
+        },
+        {
+          "tab": "PDF comparison",
+          "title": "PDF file comparison with SmartUI",
+          "body": "Ensure the quality and accuracy of your PDF documents. Validate PDF files by detecting text, layout, graphics, or other element differences, generating detailed reports, and providing a seamless and effective PDF testing experience.",
+          "media": "vt",
+          "perks": []
+        },
+        {
+          "tab": "SDK and NPM CLI",
+          "title": "Smart UI SDK and NPM CLI for seamless testing",
+          "body": "SmartUI SDK ensures uniform DOM rendering across browsers, enabling UI consistency and smooth integration with functional tests. Seamlessly manage StoryBookJS scripts through TestMu AI's NPM package and our user-friendly NPM CLI for an efficient testing workflow.",
+          "media": "cbt",
+          "perks": []
+        },
+        {
+          "tab": "Faster releases",
+          "title": "AI-native testing for faster releases",
+          "body": "DOM Snapshotting and parallelization capabilities make the visual comparison tool the fastest way to find elusive visual bugs. This will allow you to ensure visual perfection across all browsers and devices, improving the quality of your product releases.",
+          "media": "he",
+          "perks": []
+        }
+      ]
     },
     {
-      "title": "AI-native options for visual comparison tool",
-      "body": "Our AI-Native visual comparison tool enables you to see the difference between your Baseline and Test Output by using our advanced options. You can compare two images by using the options such as largeImageThreshold, errorType, ignore, transparency, boundingBoxes, ignoredBoxes, and ignoreAreasColoredWith.",
-      "media": "vt"
+      "type": "bento",
+      "lead": "Visual regression testing",
+      "title": "with efficiency and speed",
+      "body": "Real devices, branching baselines and the integrations you already use.",
+      "items": [
+        {
+          "title": "Visual testing on real devices",
+          "body": "Perform visual testing for mobile apps and browsers on real devices. Capture the full user experience, effortlessly and accurately.",
+          "media": "rdc"
+        },
+        {
+          "title": "Smart Baseline Branching",
+          "body": "Smart Baseline Branching makes it easy to manage and compare visual test baselines across builds and update them.",
+          "media": "vt"
+        },
+        {
+          "title": "SmartUI's app integration",
+          "body": "Visual feedback on GitHub, Azure, Jenkins dashboards streamlines reviews, strengthens code checks, and enhances web app quality.",
+          "media": "ac"
+        },
+        {
+          "title": "Storybook visual testing",
+          "body": "Unlock visual regression testing for Storybook projects with SmartUI, ensuring flawless UIs in every deployment.",
+          "media": "vt"
+        },
+        {
+          "title": "Figma CLI",
+          "body": "Specify Figma components in configuration files and upload them to SmartUI for thorough visual testing and validation.",
+          "media": "vt"
+        },
+        {
+          "title": "Reports and insights",
+          "body": "Access detailed test reports, track real-time notifications, gain insights, and integrate analytics for custom reports.",
+          "media": "ac"
+        }
+      ]
     },
     {
-      "title": "Smart UI SDK and NPM CLI for seamless testing",
-      "body": "SmartUI SDK ensures uniform DOM rendering across browsers, enabling UI consistency and smooth integration with functional tests. Seamlessly manage StoryBookJS scripts through TestMu AI's NPM package and our user-friendly NPM CLI for an efficient testing workflow.",
-      "media": "vt"
+      "type": "stories"
     },
     {
-      "title": "AI-native testing for faster releases",
-      "body": "DOM Snapshotting and parallelization capabilities make the visual comparison tool the fastest way to find elusive visual bugs. This will allow you to ensure visual perfection across all browsers and devices, improving the quality of your product releases.",
-      "media": "vt"
-    }
-  ],
-  "features": {
-    "lead": "Perform visual regression testing",
-    "title": "with efficiency and speed",
-    "items": [
-      {
-        "icon": "Smartphone",
-        "name": "Visual testing on real devices",
-        "body": "Perform visual testing for mobile apps and browsers on real devices. Capture the full user experience, effortlessly and accurately."
-      },
-      {
-        "icon": "GitBranch",
-        "name": "Smart Baseline Branching",
-        "body": "Smart Baseline Branching makes it easy to manage and compare visual test baselines across builds and update them."
-      },
-      {
-        "icon": "Plug",
-        "name": "SmartUI's app integration",
-        "body": "Visual feedback on GitHub, Azure, Jenkins dashboards streamlines reviews, strengthens code checks, and enhances web app quality."
-      },
-      {
-        "icon": "Blocks",
-        "name": "Storybook visual testing",
-        "body": "Unlock visual regression testing for Storybook projects with SmartUI, ensuring flawless UIs in every deployment."
-      },
-      {
-        "icon": "Image",
-        "name": "Figma CLI",
-        "body": "Specify Figma components in configuration files and upload them to SmartUI for thorough visual testing and validation."
-      },
-      {
-        "icon": "ChartBar",
-        "name": "Reports and insights",
-        "body": "Access detailed test reports, track real-time notifications, gain insights, and integrate analytics for custom reports."
-      }
-    ]
-  },
-  "reviews": {
-    "lead": "Some love from",
-    "title": "our customers"
-  },
-  "faq": [
-    {
-      "q": "How do I compare two screenshots?",
-      "a": "With TestMu AI screenshot comparison tool, you can easily create and compare full-page screenshots across 50,000+ browsers, devices, and OS combinations. Identify visual errors through this screenshot comparison tool and ensure that your site looks perfect on all devices and browsers."
+      "type": "gartner"
     },
     {
-      "q": "What is screenshot testing?",
-      "a": "Screenshot testing is a technique that verifies that your application is working as expected by capturing an image of the application's output and comparing it with an expected result. With TestMu AI's screenshot comparison tool, you can capture screenshots in bulk through different desktops and mobile devices running on various OSs. This is made possible by instrumented UI test cases that help you see how your web app renders across various screen sizes using different browsers."
+      "type": "reviews",
+      "lead": "Some love from",
+      "title": "our customers"
     },
     {
-      "q": "How do you do a visual comparison?",
-      "a": "The best way to compare two things is by visual means. A visual comparison is a way of comparing two or more things by looking carefully at them. You can place them side by side, overlay alternate images, or present each image to a different eye."
-    },
-    {
-      "q": "What is a visual comparison test?",
-      "a": "Visual comparison testing is a test strategy that helps QA teams focus on applications' visual components. How it is implemented and the tools used may differ widely, but most QA teams use visual comparison testing for their software."
+      "type": "faq",
+      "items": [
+        {
+          "q": "How do I compare two screenshots?",
+          "a": "With TestMu AI screenshot comparison tool, you can easily create and compare full-page screenshots across 50,000+ browsers, devices, and OS combinations. Identify visual errors through this screenshot comparison tool and ensure that your site looks perfect on all devices and browsers."
+        },
+        {
+          "q": "What is screenshot testing?",
+          "a": "Screenshot testing is a technique that verifies that your application is working as expected by capturing an image of the application's output and comparing it with an expected result. With TestMu AI's screenshot comparison tool, you can capture screenshots in bulk through different desktops and mobile devices running on various OSs. This is made possible by instrumented UI test cases that help you see how your web app renders across various screen sizes using different browsers."
+        },
+        {
+          "q": "How do you do a visual comparison?",
+          "a": "The best way to compare two things is by visual means. A visual comparison is a way of comparing two or more things by looking carefully at them. You can place them side by side, overlay alternate images, or present each image to a different eye."
+        },
+        {
+          "q": "What is a visual comparison test?",
+          "a": "Visual comparison testing is a test strategy that helps QA teams focus on applications' visual components. How it is implemented and the tools used may differ widely, but most QA teams use visual comparison testing for their software."
+        }
+      ]
     }
   ],
   "close": {

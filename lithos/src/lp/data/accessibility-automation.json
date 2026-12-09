@@ -9,37 +9,73 @@
     "primary": "Book a Demo",
     "media": "cbt"
   },
-  "rows": [
+  "blocks": [
     {
-      "title": "Automate accessibility testing with Selenium and Cypress",
-      "body": "Seamlessly integrate accessibility testing into your development workflow and automate with Selenium and Cypress. Automatic DOM monitoring ensures continuous compliance, enhancing overall testing efficiency.",
-      "media": "cbt"
+      "type": "tour",
+      "lead": "Accessibility testing",
+      "title": "built into every build",
+      "body": "Plug accessibility checks into your pipeline and keep every release compliant.",
+      "tabs": [
+        {
+          "tab": "Selenium and Cypress",
+          "title": "Automate accessibility testing with Selenium and Cypress",
+          "body": "Seamlessly integrate accessibility testing into your development workflow and automate with Selenium and Cypress. Automatic DOM monitoring ensures continuous compliance, enhancing overall testing efficiency.",
+          "media": "cbt",
+          "perks": []
+        },
+        {
+          "tab": "MCP Server",
+          "title": "Accessibility testing with MCP Server",
+          "body": "MCP Server connects AI to your project and interacts directly, instantly detecting, explaining, and fixing accessibility issues all in your IDE or editor.",
+          "media": "kane",
+          "perks": [
+            {
+              "b": "Analyze",
+              "p": "Public and local apps for accessibility issues"
+            },
+            {
+              "b": "Report",
+              "p": "Generate shareable accessibility reports"
+            },
+            {
+              "b": "Fix",
+              "p": "Suggest fixes for a11y issues in local apps"
+            }
+          ]
+        },
+        {
+          "tab": "Custom checks",
+          "title": "Customize testing for targeted results",
+          "body": "Customize your accessibility checks effortlessly. Choose from different WCAG versions for compliance, control how issues are reported, and define test scopes using tags for precise coverage.",
+          "media": "at",
+          "perks": []
+        },
+        {
+          "tab": "Reports",
+          "title": "Monitoring and detailed reports",
+          "body": "Efficiently monitor accessibility with a centralized dashboard, providing detailed reports, trend analysis, and actionable insights for continuous improvement.",
+          "media": "ac",
+          "perks": []
+        }
+      ]
     },
     {
-      "title": "Accessibility testing with MCP Server",
-      "body": "MCP Server connects AI to your project and interacts directly, instantly detecting, explaining, and fixing accessibility issues all in your IDE or editor.",
-      "checks": [
-        "Analyze public and local apps for accessibility issues",
-        "Generate shareable accessibility reports",
-        "Suggest fixes for a11y issues in local apps"
-      ],
-      "media": "cbt"
+      "type": "statement",
+      "title": "Automate accessibility testing effortlessly",
+      "body": "Ensure web accessibility and achieve compliance with automated tests using TestMu AI Accessibility Automation."
     },
     {
-      "title": "Customize testing for targeted results",
-      "body": "Customize your accessibility checks effortlessly. Choose from different WCAG versions for compliance, control how issues are reported, and define test scopes using tags for precise coverage.",
-      "media": "cbt"
+      "type": "stories"
     },
     {
-      "title": "Monitoring and detailed reports",
-      "body": "Efficiently monitor accessibility with a centralized dashboard, providing detailed reports, trend analysis, and actionable insights for continuous improvement.",
-      "media": "cbt"
+      "type": "gartner"
+    },
+    {
+      "type": "reviews",
+      "lead": "Some love from",
+      "title": "our customers"
     }
   ],
-  "reviews": {
-    "lead": "Some love from",
-    "title": "our customers"
-  },
   "close": {
     "title": "Automate accessibility testing effortlessly",
     "body": "Ensure web accessibility and achieve compliance with automated tests using TestMu AI Accessibility Automation.",

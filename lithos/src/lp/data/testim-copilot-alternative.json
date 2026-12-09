@@ -8,115 +8,157 @@
     "body": "Fast, scalable, reliable and secure test orchestration and execution platform at the right price.",
     "media": "kane"
   },
-  "compare": {
-    "lead": "Modernize your test stack.",
-    "title": "Run tests faster, smarter",
-    "body": "We've reimagined the test execution and orchestration needs to help customers of all sizes be more successful. TestMu AI provides a scalable on-demand testing infrastructure for customers to run their tests at any point in the development cycle.",
-    "rival": "Testim Copilot",
-    "groups": [
-      {
-        "label": "Test authoring",
-        "rows": [
-          {
-            "name": "GenAI native test authoring",
-            "values": [
-              true,
-              true
-            ]
-          },
-          {
-            "name": "GenAI native automated test case generation",
-            "values": [
-              true,
-              true
-            ]
-          },
-          {
-            "name": "End-to-end testing",
-            "values": [
-              true,
-              true
-            ]
-          },
-          {
-            "name": "GenAI based auto-healing",
-            "values": [
-              true,
-              true
-            ]
-          },
-          {
-            "name": "Auto-healing locators",
-            "values": [
-              true,
-              true
-            ]
-          },
-          {
-            "name": "Intelligent test maintenance",
-            "values": [
-              true,
-              true
-            ]
-          },
-          {
-            "name": "Natural language based test generation",
-            "values": [
-              true,
-              true
-            ]
-          },
-          {
-            "name": "Interaction based test generation",
-            "values": [
-              true,
-              true
-            ]
-          },
-          {
-            "name": "Supported platforms (mobile, web, desktop)",
-            "values": [
-              true,
-              "Limited"
-            ]
-          },
-          {
-            "name": "Tag KaneAI on JIRA board",
-            "values": [
-              true,
-              false
-            ]
-          },
-          {
-            "name": "Root cause analysis",
-            "values": [
-              true,
-              true
-            ]
-          }
-        ]
-      }
-    ]
-  },
-  "rows": [
+  "blocks": [
     {
-      "title": "Experience the future of test automation with KaneAI",
+      "type": "statement",
+      "title": "Modernize your test stack. Run tests faster, smarter",
+      "body": "Our competitors have been bound to a monolithic architecture leading to flaky execution, slow performance and higher pricing at the cost of customers. We've reimagined test execution and orchestration to help customers of all sizes be more successful."
+    },
+    {
+      "type": "compare",
+      "lead": "KaneAI against",
+      "title": "Testim Copilot",
+      "body": "TestMu AI provides a scalable on-demand testing infrastructure for customers to run their tests at any point in the development cycle.",
+      "rival": "Testim Copilot",
+      "groups": [
+        {
+          "label": "Test authoring",
+          "rows": [
+            {
+              "name": "GenAI native test authoring",
+              "values": [
+                true,
+                true
+              ]
+            },
+            {
+              "name": "GenAI native automated test case generation",
+              "values": [
+                true,
+                true
+              ]
+            },
+            {
+              "name": "End-to-end testing",
+              "values": [
+                true,
+                true
+              ]
+            },
+            {
+              "name": "GenAI based auto-healing",
+              "values": [
+                true,
+                true
+              ]
+            },
+            {
+              "name": "Auto-healing locators",
+              "values": [
+                true,
+                true
+              ]
+            },
+            {
+              "name": "Intelligent test maintenance",
+              "values": [
+                true,
+                true
+              ]
+            },
+            {
+              "name": "Natural language based test generation",
+              "values": [
+                true,
+                true
+              ]
+            },
+            {
+              "name": "Interaction based test generation",
+              "values": [
+                true,
+                true
+              ]
+            },
+            {
+              "name": "Supported platforms (mobile, web, desktop)",
+              "values": [
+                true,
+                "Limited"
+              ]
+            },
+            {
+              "name": "Tag KaneAI on JIRA board",
+              "values": [
+                true,
+                false
+              ]
+            },
+            {
+              "name": "Root cause analysis",
+              "values": [
+                true,
+                true
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "features",
+      "lead": "The future of test automation",
+      "title": "with KaneAI",
       "body": "Effortlessly using natural language inputs, simplifying the testing process with intelligent automation.",
-      "checks": [
-        "Test generation",
-        "Multi-language code export",
-        "2-way test editing",
-        "Single click test execution",
-        "Inline test failure triaging",
-        "Audit and analyse"
-      ],
-      "media": "kane"
+      "items": [
+        {
+          "icon": "Sparkles",
+          "name": "Test generation",
+          "body": "Create tests from plain natural language inputs."
+        },
+        {
+          "icon": "Code",
+          "name": "Multi-language code export",
+          "body": "Export your tests as code in the language you use."
+        },
+        {
+          "icon": "Layers",
+          "name": "2-way test editing",
+          "body": "Edit in plain language or in code and stay in sync."
+        },
+        {
+          "icon": "Zap",
+          "name": "Single click test execution",
+          "body": "Run a test with one click."
+        },
+        {
+          "icon": "Activity",
+          "name": "Inline test failure triaging",
+          "body": "Triage failures right where they happen."
+        },
+        {
+          "icon": "ChartBar",
+          "name": "Audit and analyse",
+          "body": "Audit and analyse your runs in one place."
+        }
+      ]
+    },
+    {
+      "type": "fold",
+      "name": "home-unified"
+    },
+    {
+      "type": "stories"
+    },
+    {
+      "type": "gartner"
+    },
+    {
+      "type": "reviews",
+      "lead": "Some love from",
+      "title": "our customers"
     }
   ],
-  "reviews": {
-    "lead": "Some love from",
-    "title": "our customers"
-  },
   "close": {
     "title": "Experience the power of unified testing cloud",
     "body": "Get access to solutions built on enterprise-grade security, privacy, and compliance.",

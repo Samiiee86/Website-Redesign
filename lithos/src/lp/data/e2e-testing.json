@@ -8,63 +8,138 @@
     "body": "Experience the power of a modern, comprehensive end to end testing cloud and accelerate your release cycles with maximum coverage.",
     "media": "kane"
   },
-  "rows": [
+  "blocks": [
     {
-      "title": "Supercharge automation with KaneAI",
-      "body": "KaneAI is an AI native QA Agent-as-a-Service platform built using modern Large Language Models (LLMs). Unique approach to plan, author and evolve end to end tests using natural language.",
-      "media": "kane"
+      "type": "tour",
+      "lead": "Plan, run and scale",
+      "title": "end-to-end tests with AI",
+      "body": "One modern, comprehensive cloud to accelerate your release cycles with maximum coverage.",
+      "tabs": [
+        {
+          "tab": "KaneAI",
+          "title": "Supercharge automation with KaneAI",
+          "body": "KaneAI is an AI-native QA agent-as-a-service platform built on modern large language models. Plan, author and evolve end-to-end tests using natural language.",
+          "media": "kane",
+          "perks": [
+            {
+              "b": "AI-native QA agent",
+              "p": "Built on modern LLMs."
+            },
+            {
+              "b": "Natural language",
+              "p": "Plan, author and evolve tests in plain words."
+            }
+          ]
+        },
+        {
+          "tab": "Orchestration",
+          "title": "Blazing-fast test orchestration cloud",
+          "body": "Next-gen testing cloud that accelerates test execution up to 70% over traditional cloud grids. Experience the speed of local testing.",
+          "media": "he",
+          "perks": [
+            {
+              "b": "Up to 70% faster",
+              "p": "Than traditional cloud grids."
+            }
+          ]
+        },
+        {
+          "tab": "Automation cloud",
+          "title": "AI-native test automation cloud",
+          "body": "Scale test configurations effortlessly, test across 50,000+ real devices and 50+ frameworks, with parallel testing on Windows, Linux and macOS.",
+          "media": "ac",
+          "perks": [
+            {
+              "b": "50,000+ real devices",
+              "p": "Scale configurations effortlessly."
+            },
+            {
+              "b": "50+ frameworks",
+              "p": "Parallel testing on Windows, Linux and macOS."
+            }
+          ]
+        }
+      ]
     },
     {
-      "title": "Blazing-fast test orchestration cloud",
-      "body": "Next-gen, blazing fast testing cloud to accelerate your test execution up to 70% than traditional cloud grids. Experience the speed of local testing.",
-      "media": "he"
+      "type": "fold",
+      "name": "home-flow"
     },
     {
-      "title": "AI-native test automation cloud",
-      "body": "End-to-end automation with an AI-native testing cloud. Scale test configurations effortlessly, test across 50,000+ real devices, and 50+ frameworks with parallel testing on Windows, Linux, and macOS.",
-      "media": "ac"
+      "type": "product",
+      "s": {
+        "id": null,
+        "type": "caps",
+        "head": "Features that make your E2E testing stronger",
+        "body": [],
+        "items": [
+          [
+            "Support all frameworks",
+            "Selenium, Appium, Cypress, and languages like Java, Python and JavaScript."
+          ],
+          [
+            "3000+ browser combinations",
+            "Test web apps on browsers and devices and catch compatibility issues before deployment."
+          ],
+          [
+            "Reports and insights",
+            "Detailed test reports, real-time notifications, insights and analytics."
+          ],
+          [
+            "Multi-language code export",
+            "Convert automated tests into all major languages and frameworks."
+          ],
+          [
+            "Single-click test execution",
+            "Run on HyperExecute, 70% faster than traditional cloud."
+          ],
+          [
+            "Test generation",
+            "Generate tests from natural language inputs."
+          ]
+        ]
+      }
+    },
+    {
+      "type": "stories"
+    },
+    {
+      "type": "gartner"
+    },
+    {
+      "type": "reviews",
+      "lead": "Some love from",
+      "title": "our customers"
+    },
+    {
+      "type": "product",
+      "s": {
+        "id": null,
+        "type": "glance",
+        "head": "Trusted by teams worldwide",
+        "body": [],
+        "price": "",
+        "facts": [
+          [
+            "Tests",
+            "1.2B+"
+          ],
+          [
+            "Users",
+            "2M+"
+          ],
+          [
+            "Enterprises",
+            "10000+"
+          ],
+          [
+            "Countries",
+            "132"
+          ]
+        ]
+      }
     }
   ],
-  "features": {
-    "lead": "Features that make",
-    "title": "your E2E testing stronger",
-    "items": [
-      {
-        "icon": "Layers",
-        "name": "Support all frameworks",
-        "body": "TestMu AI supports Selenium, Appium, Cypress, and multiple languages like Java, Python, and JavaScript for versatile testing."
-      },
-      {
-        "icon": "Globe",
-        "name": "3000+ browser combinations",
-        "body": "Test your web apps on browsers and devices ensure seamless user experience and catch compatibility issues before deployment."
-      },
-      {
-        "icon": "ChartBar",
-        "name": "Reports & insights",
-        "body": "Access detailed test reports, track real-time notifications, gain insights, and integrate analytics for custom reports."
-      },
-      {
-        "icon": "Code",
-        "name": "Multi language code export",
-        "body": "Allows you to seamlessly convert your automated tests into all major programming languages and testing frameworks."
-      },
-      {
-        "icon": "Zap",
-        "name": "Single click test execution",
-        "body": "Using seamless integration with HyperExecute. Run your tests in the most efficient manner, 70% faster than traditional cloud."
-      },
-      {
-        "icon": "Sparkles",
-        "name": "Test generation",
-        "body": "Effortlessly using natural language inputs, simplifying the testing process with intelligent automation."
-      }
-    ]
-  },
-  "reviews": {
-    "lead": "Some love from",
-    "title": "our customers"
-  },
   "close": {
     "title": "Experience the power of unified testing cloud",
     "body": "Get access to solutions built on enterprise-grade security, privacy, & compliance.",

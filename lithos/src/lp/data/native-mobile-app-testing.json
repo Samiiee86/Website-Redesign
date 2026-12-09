@@ -8,117 +8,124 @@
     "body": "Eliminate the need of internal device labs, reduce costs, and ensure responsiveness, reliability, and compatibility with TestMu AI.",
     "media": "rdc"
   },
-  "rows": [
+  "blocks": [
     {
-      "title": "Real device cloud for native app automation",
-      "body": "Test on real iOS and Android devices for manual and automated app testing. Get public, dedicated, and on-premise device cloud.",
-      "checks": [
-        "Mimic real-world scenarios",
-        "Achieve 100% test accuracy",
-        "Test native, hybrid, and web apps"
-      ],
-      "media": "rdc"
+      "type": "cards",
+      "lead": "Native mobile app testing",
+      "title": "without a device lab",
+      "body": "Eliminate the need of internal device labs and reduce costs.",
+      "items": [
+        {
+          "title": "Real device cloud for native app automation",
+          "body": "Test on real iOS and Android devices for manual and automated app testing. Get public, dedicated, and on-premise device cloud.",
+          "media": "rdc"
+        },
+        {
+          "title": "Blazing-fast test orchestration cloud",
+          "body": "Next-gen, blazing fast testing cloud to accelerate your test execution up to 70% than traditional cloud grids. Experience the speed of local testing.",
+          "media": "he"
+        },
+        {
+          "title": "Native app automation",
+          "body": "Run automated tests on the most scalable and reliable mobile testing cloud.",
+          "media": "mat"
+        }
+      ]
     },
     {
-      "title": "Blazing-fast test orchestration cloud",
-      "body": "Next-gen, blazing fast testing cloud to accelerate your test execution up to 70% than traditional cloud grids. Experience the speed of local testing.",
-      "media": "he"
-    },
-    {
-      "title": "Native app automation",
-      "body": "Run automated tests on the most scalable and reliable mobile testing cloud.",
-      "checks": [
-        "Support for Appium, Espresso and XCUITest",
-        "Opt for parallel testing to speed up execution times",
-        "AI-native test intelligence and reporting"
-      ],
-      "media": "mat"
-    }
-  ],
-  "features": {
-    "lead": "Advanced native app testing",
-    "title": "on real device cloud",
-    "items": [
-      {
-        "icon": "ScanEye",
-        "name": "Smart UI Inspector",
-        "body": "Streamline app inspection and debugging with advanced UI tools for quick fixes on layout and functionality."
-      },
-      {
-        "icon": "Camera",
-        "name": "Camera image injection",
-        "body": "Test image capturing, QR code, and barcode scanning with seamless mobile sensor integration for efficient app testing."
-      },
-      {
-        "icon": "KeyRound",
-        "name": "Biometric authentication",
-        "body": "Precisely test your app's biometric functionality, enabling secure identity verification across various devices."
-      },
-      {
-        "icon": "MousePointerClick",
-        "name": "Natural gestures",
-        "body": "Test all natural gestures based features including tapping, scrolling, zooming, and swiping, effortlessly."
-      },
-      {
-        "icon": "MapPin",
-        "name": "Geolocation testing",
-        "body": "Perform IP/GPS-based geo-location testing from 170+ regions to ensure your app works flawlessly in different locations worldwide."
-      },
-      {
-        "icon": "Rocket",
-        "name": "Quick app uploads",
-        "body": "Effortlessly upload .aab, .apk, and .ipa files, or install directly from the App Store, Play Store, App Center, and TestFlight."
+      "type": "product",
+      "s": {
+        "type": "caps",
+        "id": null,
+        "head": "Advanced native app testing on real device cloud",
+        "body": [],
+        "items": [
+          [
+            "Smart UI Inspector",
+            "Streamline app inspection and debugging with advanced UI tools for quick fixes on layout and functionality."
+          ],
+          [
+            "Camera image injection",
+            "Test image capturing, QR code, and barcode scanning with seamless mobile sensor integration for efficient app testing."
+          ],
+          [
+            "Biometric authentication",
+            "Precisely test your app's biometric functionality, enabling secure identity verification across various devices."
+          ],
+          [
+            "Natural gestures",
+            "Test all natural gestures based features including tapping, scrolling, zooming, and swiping, effortlessly."
+          ],
+          [
+            "Geolocation testing",
+            "Perform IP/GPS-based geo-location testing from 170+ regions to ensure your app works flawlessly in different locations worldwide."
+          ],
+          [
+            "Quick app uploads",
+            "Effortlessly upload .aab, .apk, and .ipa files, or install directly from the App Store, Play Store, App Center, and TestFlight."
+          ]
+        ]
       }
-    ]
-  },
-  "reviews": {
-    "lead": "Some love from",
-    "title": "our customers"
-  },
-  "faq": [
-    {
-      "q": "Why do we need mobile app testing?",
-      "a": "Mobile app testing is crucial to ensure that apps function as intended across various devices and operating systems. It helps identify and rectify bugs, glitches, and compatibility issues, ensuring a seamless user experience, optimal performance, and the overall success of the app in the competitive mobile landscape."
     },
     {
-      "q": "What are the types of mobile testing?",
-      "a": "Mobile testing includes functional, usability, performance, security, compatibility, and localization testing, ensuring comprehensive validation of app quality and user experience."
+      "type": "stories"
     },
     {
-      "q": "How to test iOS apps?",
-      "a": "Test iOS apps using Xcode, simulators, real devices, and TestMu AI cloud-based platform for functional, performance, and compatibility testing across different iOS versions."
+      "type": "gartner"
     },
     {
-      "q": "How to test web apps on devices?",
-      "a": "Testing web apps on devices ensures optimal performance and compatibility. Key steps include identifying target devices and OS, setting up the testing environment, conducting functional testing, ensuring responsiveness, validating cross-browser compatibility, assessing performance, and conducting usability testing. This process guarantees a seamless user experience across various devices."
+      "type": "reviews",
+      "lead": "Some love from",
+      "title": "our customers"
     },
     {
-      "q": "How to run automated mobile app tests on Real Devices?",
-      "a": "Utilize frameworks like Appium or Espresso with TestMu AI cloud-based platform to execute automated tests on real devices, ensuring accurate results and better coverage."
-    },
-    {
-      "q": "Can JMeter be used for mobile app testing?",
-      "a": "Yes, JMeter can be used for mobile app performance testing, simulating network conditions and user interactions to measure load and response times."
-    },
-    {
-      "q": "How to perform mobile app testing?",
-      "a": "Perform mobile app testing by using real devices, simulators, emulators, and TestMu AI cloud-based platform, covering functional, performance, usability, and compatibility aspects."
-    },
-    {
-      "q": "How to automate mobile app testing?",
-      "a": "Automate mobile app testing with frameworks like Appium, Espresso, or XCTest, and run tests on real devices or TestMu AI cloud-based platform for efficient and scalable testing."
-    },
-    {
-      "q": "How to do mobile app performance testing?",
-      "a": "Conduct mobile app performance testing by measuring load times, responsiveness, and resource usage under different conditions using JMeter with TestMu AI's HyperExecute for faster and better performance testing."
-    },
-    {
-      "q": "How to test mobile apps using Selenium?",
-      "a": "Selenium can be used for web-based mobile app testing by configuring it with mobile browsers and using tools like Appium for more comprehensive mobile testing scenarios."
-    },
-    {
-      "q": "How to test mobile apps on multiple devices?",
-      "a": "Use TestMu AI's real device cloud, or emulators to test mobile apps on multiple devices, ensuring compatibility and performance across different models and operating systems."
+      "type": "faq",
+      "items": [
+        {
+          "q": "Why do we need mobile app testing?",
+          "a": "Mobile app testing is crucial to ensure that apps function as intended across various devices and operating systems. It helps identify and rectify bugs, glitches, and compatibility issues, ensuring a seamless user experience, optimal performance, and the overall success of the app in the competitive mobile landscape."
+        },
+        {
+          "q": "What are the types of mobile testing?",
+          "a": "Mobile testing includes functional, usability, performance, security, compatibility, and localization testing, ensuring comprehensive validation of app quality and user experience."
+        },
+        {
+          "q": "How to test iOS apps?",
+          "a": "Test iOS apps using Xcode, simulators, real devices, and TestMu AI cloud-based platform for functional, performance, and compatibility testing across different iOS versions."
+        },
+        {
+          "q": "How to test web apps on devices?",
+          "a": "Testing web apps on devices ensures optimal performance and compatibility. Key steps include identifying target devices and OS, setting up the testing environment, conducting functional testing, ensuring responsiveness, validating cross-browser compatibility, assessing performance, and conducting usability testing. This process guarantees a seamless user experience across various devices."
+        },
+        {
+          "q": "How to run automated mobile app tests on Real Devices?",
+          "a": "Utilize frameworks like Appium or Espresso with TestMu AI cloud-based platform to execute automated tests on real devices, ensuring accurate results and better coverage."
+        },
+        {
+          "q": "Can JMeter be used for mobile app testing?",
+          "a": "Yes, JMeter can be used for mobile app performance testing, simulating network conditions and user interactions to measure load and response times."
+        },
+        {
+          "q": "How to perform mobile app testing?",
+          "a": "Perform mobile app testing by using real devices, simulators, emulators, and TestMu AI cloud-based platform, covering functional, performance, usability, and compatibility aspects."
+        },
+        {
+          "q": "How to automate mobile app testing?",
+          "a": "Automate mobile app testing with frameworks like Appium, Espresso, or XCTest, and run tests on real devices or TestMu AI cloud-based platform for efficient and scalable testing."
+        },
+        {
+          "q": "How to do mobile app performance testing?",
+          "a": "Conduct mobile app performance testing by measuring load times, responsiveness, and resource usage under different conditions using JMeter with TestMu AI's HyperExecute for faster and better performance testing."
+        },
+        {
+          "q": "How to test mobile apps using Selenium?",
+          "a": "Selenium can be used for web-based mobile app testing by configuring it with mobile browsers and using tools like Appium for more comprehensive mobile testing scenarios."
+        },
+        {
+          "q": "How to test mobile apps on multiple devices?",
+          "a": "Use TestMu AI's real device cloud, or emulators to test mobile apps on multiple devices, ensuring compatibility and performance across different models and operating systems."
+        }
+      ]
     }
   ],
   "close": {
