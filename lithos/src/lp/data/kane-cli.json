@@ -3,7 +3,6 @@
     "title": "Vibe test your AI builds | TestMu AI",
     "description": "Kane CLI is an agentic quality verifier. It runs your app the way a user would, on web and mobile, and returns an evidence-backed pass or fail you can defend."
   },
-  "dark": true,
   "hero": {
     "title": "Vibe test your AI builds",
     "body": "Kane CLI is an \"agentic quality verifier\" which executes software the way a user would, in a real browser and on mobile, and returns an evidence-backed pass or fail you can defend.",
