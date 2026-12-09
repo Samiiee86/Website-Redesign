@@ -15,40 +15,40 @@
       "body": "Test on real Android and iOS devices with all sensors, OS versions, and form factors covered. Test instantly on real devices, run manual and automated tests, and get detailed logs and video recordings."
     },
     {
-      "type": "bento",
+      "type": "features",
       "lead": "Test on real devices",
       "title": "with efficiency and speed",
       "body": "Everything you need to debug, throttle, localize, and ship on real devices.",
       "items": [
         {
-          "title": "Pre-installed DevTools",
-          "body": "Use faster DevTools to debug mobile apps across multiple devices with different screen sizes",
-          "media": "rdc"
+          "icon": "Wrench",
+          "name": "Pre-installed DevTools",
+          "body": "Use faster DevTools to debug mobile apps across multiple devices with different screen sizes"
         },
         {
-          "title": "Network throttling",
-          "body": "Ensure seamless user experience by checking your app's responsiveness on various network profiles, such as 3G, 4G, 5G etc",
-          "media": "rdc"
+          "icon": "Signal",
+          "name": "Network throttling",
+          "body": "Ensure seamless user experience by checking your app's responsiveness on various network profiles, such as 3G, 4G, 5G etc"
         },
         {
-          "title": "Quick app uploads",
-          "body": "Install multiple apps in one session and easily upload .aab, .apk, .ipa files, or install directly from the Play Store/App Store",
-          "media": "mat"
+          "icon": "Smartphone",
+          "name": "Quick app uploads",
+          "body": "Install multiple apps in one session and easily upload .aab, .apk, .ipa files, or install directly from the Play Store/App Store"
         },
         {
-          "title": "Multiple locale support",
-          "body": "Ensure your app supports multiple locales to provide a seamless user experience for diverse language and regional settings",
-          "media": "cbt"
+          "icon": "Languages",
+          "name": "Multiple locale support",
+          "body": "Ensure your app supports multiple locales to provide a seamless user experience for diverse language and regional settings"
         },
         {
-          "title": "Geolocation testing",
-          "body": "Test your website or mobile app from different geoIPs to make sure your users get the perfect experience across all locations",
-          "media": "cbt"
+          "icon": "MapPin",
+          "name": "Geolocation testing",
+          "body": "Test your website or mobile app from different geoIPs to make sure your users get the perfect experience across all locations"
         },
         {
-          "title": "Biometric authentication",
-          "body": "Test biometric authentication in your app with our Beta - Secure and streamline user verification",
-          "media": "mat"
+          "icon": "Lock",
+          "name": "Biometric authentication",
+          "body": "Test biometric authentication in your app with our Beta - Secure and streamline user verification"
         }
       ]
     },
