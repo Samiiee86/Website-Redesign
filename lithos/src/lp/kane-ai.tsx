@@ -16,6 +16,8 @@ import { Fit, Scene } from "../pieces/Screens";
 import Faq from "../sections/Faq";
 import { SHOT, WIDE, ApiScreen, AuthorScreen, CasesScreen, ConditionScreen, CopilotScreen, HealScreen, JiraScreen, RunScreen, VersionScreen } from "./KaneAdScreens";
 import { GartnerCta, Reviews, type Review } from "../alternatives/AlternativePage";
+import type { StoriesContent } from "../sections/Stories";
+import DemoPopup from "./DemoPopup";
 
 /* Ad page: testmuai.com/lp/kane-ai, in the home page's style, built for
    paid traffic like /lp/automation-testing. The ad's own words, in
@@ -25,8 +27,9 @@ import { GartnerCta, Reviews, type Review } from "../alternatives/AlternativePag
    KaneAI's product video on its painted scene), logo wall, the three
    product blocks (co-pilot, test authoring, test case management, with
    the live page's checks and pictures), the six capabilities (feature
-   pointers, 3 x 2), customer stories, the Gartner banner, reviews, the
-   live "Built for enterprise" block as the closing call, slim footer.
+   pointers, 3 x 2), the KaneAI page's case studies, the Gartner banner,
+   reviews, FAQ, the closing call (Book a Demo opens the demo popup), slim
+   footer. Copy follows the LP page changes doc of 8 Dec 2026.
 
    The live page loads five of the six capability texts by script, so
    only "Sophisticated testing" keeps its live words; the other five are
@@ -34,9 +37,40 @@ import { GartnerCta, Reviews, type Review } from "../alternatives/AlternativePag
 
 const START = "https://accounts.testmuai.com/register";
 const TRY_KANE = "https://www.testmuai.com/register/?redirectTo=https://kaneai.lambdatest.com/agent";
-const DEMO = "https://www.testmuai.com/demo/";
 const IMG = "https://assets.testmuai.com/resources/images";
 const ATP = "/kit/atp";
+const SITE = "https://www.testmuai.com";
+
+/* ---------- case studies: the KaneAI page's "Success stories" fold ---------- */
+
+const stories: StoriesContent = {
+  hero: {
+    brand: `${IMG}/customer/fyscal-technologies-main.png`,
+    brandAlt: "Fyscal Technologies",
+    image: `${IMG}/customer/fyscal-technologies-main.webp`,
+    href: `${SITE}/customers/fyscal-technologies/`,
+    stat: "60%",
+    statLabel: "Faster test creation",
+    quote: "With KaneAI and HyperExecute, we’ve achieved a 60% reduction in test execution time, compressed regression cycles from 10 hours to a mere couple of hours.",
+    name: "Fyscal Technologies",
+    role: "Reclaimed 600+ engineering hours every month",
+    action: "Read case study",
+  },
+  cells: [
+    { brand: `${IMG}/customer/bajaj-finserv-main.svg`, href: `${SITE}/customers/bajaj-finserv/`, stat: "38%", desc: "Higher test coverage" },
+    { brand: `${IMG}/customer/Trepp.svg`, href: `${SITE}/customers/trepp/`, stat: "2x", desc: "Increased productivity" },
+  ],
+  wide: {
+    brand: `${IMG}/customer/Snap-One.svg`,
+    brandAlt: "Snap One",
+    brandClass: "brightness-0 invert",
+    href: `${SITE}/customers/snapone/`,
+    stat: "50%",
+    desc: "Faster test execution time",
+    action: "Read case study",
+    image: `${IMG}/customer/customer-snapone.png`,
+  },
+};
 
 /* ---------- hero: the kit's split hero ---------- */
 
@@ -54,7 +88,7 @@ function SplitHero() {
       <div className="tm-frame tm-hero__inner">
         <div className="tm-hero__grid">
           <div>
-            <h1 className="[text-wrap:balance]">KaneAI, the world’s first agentic testing co-pilot</h1>
+            <h1 className="[text-wrap:balance]">KaneAI, end-to-end testing agent for web and mobile</h1>
             <p className="tm-hero__promise">
               Plan, author, and evolve end-to-end tests using KaneAI. Your testing co-pilot that thinks, adapts, and collaborates using natural language processing (NLP).
             </p>
@@ -117,7 +151,7 @@ const rows = [
   {
     label: "KaneAI co-pilot",
     icon: Bot,
-    title: "KaneAI co-pilot, your AI testing companion",
+    title: "Generate test scenarios from any requirement with KaneAI",
     body: "KaneAI enables teams to create, manage, and debug end-to-end automated tests using natural language with no code, just intent, while seamlessly fitting into existing workflows.",
     checks: [
       "Test scenario generation from text, JIRA tickets, documents, media files, and more",
@@ -146,9 +180,9 @@ const rows = [
   {
     label: "Test case management",
     icon: FileStack,
-    title: "Unified test case management",
-    body: "Oversee automated and manual testing with an AI-native test case manager that streamlines workflows, reduces errors, centralizes execution, and simplifies test plan creation.",
-    checks: ["Smart version control for every change", "Automated bug discovery during execution", "Milestone-driven tracking for releases"],
+    title: "Agentic test management built into KaneAI",
+    body: "Keep manual and automated test cases side by side. Select any set of cases, and KaneAI drafts an automation plan for each one for you to review and run.",
+    checks: ["Select many test cases and automate them in one go", "Every edit is versioned, so you can compare and roll back", "Failed runs open a bug with video and logs attached"],
     view: (
       <Scene scene={`${ATP}/scene-rep.jpg`} {...SHOT}>
         <CasesScreen />
@@ -184,7 +218,7 @@ function FeatureRows() {
                 </ul>
                 )}
                 <a href={START} className="btn btn-lg btn-primary btn-arrow btn-arrow-plain mt-8 self-start">
-                  Claim free trial
+                  Start free testing
                   <ArrowChip />
                 </a>
               </Reveal>
@@ -205,20 +239,20 @@ function FeatureRows() {
 const TAB_BAR = "tm-tour__tabs [&>button]:!py-3 [&>button]:!text-b2 [&>button]:whitespace-nowrap";
 
 const tabs = [
-  { tab: "Sophisticated testing", body: "Express complex conditions and assertions in natural language.", scene: "cbt", screen: <ConditionScreen /> },
-  { tab: "API testing", body: "Add API calls and their checks to the same test as your UI steps, in plain words.", scene: "pipe", screen: <ApiScreen /> },
-  { tab: "Jira integration", body: "Tag KaneAI in a Jira ticket to plan, build and run tests straight from it.", scene: "gov", screen: <JiraScreen /> },
-  { tab: "Single click test execution", body: "Schedule and run your tests across browsers and devices with one click.", scene: "he", screen: <RunScreen /> },
-  { tab: "Smart versioning", body: "Keep every change to a test and go back to any earlier version.", scene: "vt", screen: <VersionScreen /> },
-  { tab: "Auto healing", body: "Fix broken locators at runtime, so tests keep passing when the UI changes.", scene: "rdc", screen: <HealScreen /> },
+  { tab: "Sophisticated testing", body: "Express advanced conditions, branching logic, and validations in natural language, without complicated scripting.", scene: "cbt", screen: <ConditionScreen /> },
+  { tab: "API testing", body: "Validate what users see and what your APIs return in the same automated test flow, all in natural language.", scene: "pipe", screen: <ApiScreen /> },
+  { tab: "Jira integration", body: "Mention KaneAI in your Jira tickets to create and run automated tests, without leaving your existing workflow.", scene: "gov", screen: <JiraScreen /> },
+  { tab: "Single click test execution", body: "Run or schedule your tests across multiple browsers and devices in parallel, powered by HyperExecute.", scene: "he", screen: <RunScreen /> },
+  { tab: "Smart versioning", body: "Every change to a test is versioned. Compare versions and roll back to any earlier one without losing work.", scene: "vt", screen: <VersionScreen /> },
+  { tab: "Auto healing", body: "When a locator breaks, KaneAI recovers during the run and suggests the fix for your review, so your team spends less time fixing tests and more time validating releases.", scene: "rdc", screen: <HealScreen /> },
 ];
 
 function Capabilities() {
   return (
     <Section>
       <FoldHead lead="Experience the future of" title="test automation with KaneAI">
-        <a href={DEMO} className="btn btn-lg btn-primary btn-arrow btn-arrow-plain mt-8">
-          Book a Demo
+        <a href={START} className="btn btn-lg btn-primary btn-arrow btn-arrow-plain mt-8">
+          Start free testing
           <ArrowChip />
         </a>
       </FoldHead>
@@ -266,8 +300,8 @@ function Workflow() {
   return (
     <Section>
       <FoldHead
-        lead="From scenario"
-        title="to root cause"
+        lead="From scenario to root cause."
+        title="KaneAI handles it all"
         body="KaneAI closes the whole testing loop: one agent from the first ticket to the last failed step."
       >
         <a href={START} className="btn btn-lg btn-primary btn-arrow btn-arrow-plain mt-8">
@@ -400,32 +434,34 @@ function Page() {
         <FeatureRows />
         <Capabilities />
         <Stories
+          content={stories}
           head={{
-            lead: "Teams that switched to",
-            title: "TestMu AI never looked back",
-            body: "Dashlane cut test execution time in half, Boomi tripled its test coverage, and Best Egg runs tests 4X faster. Your team can start free today.",
-            cta: { label: "Start free testing", href: START },
+            lead: "Success stories of",
+            title: "TestMu AI",
+            body: "See how engineering teams across industries test smarter, ship faster, and release with confidence on TestMu AI.",
+            cta: { label: "Read all customer stories", href: `${SITE}/customers/` },
           }}
         />
         <GartnerCta cta={{ label: "Start free testing", href: START }} />
         <Reviews
           reviews={{
-            lead: "Some love from",
-            title: "our customers",
+            lead: "What our customers are",
+            title: "saying about KaneAI",
             items: reviews,
           }}
         />
-        <Faq items={faq} />
+        <Faq items={faq} title="KaneAI FAQs: what you need to know" />
         <Enterprise
           title="Let KaneAI test your next release"
           body="Describe what to test in plain English, and KaneAI plans, writes and runs it on real browsers and devices. Ready for enterprise with SSO, RBAC, audit logs and SLA-backed support."
           primary="Book a Demo"
-          primaryHref={DEMO}
+          primaryOpen="tm-demo"
           secondary="Try KaneAI"
           secondaryHref={TRY_KANE}
         />
         <Footer slim />
       </main>
+      <DemoPopup />
     </div>
   );
 }

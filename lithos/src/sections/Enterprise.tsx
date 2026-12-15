@@ -10,6 +10,7 @@ export default function Enterprise({
   secondary = enterprise.secondary,
   primaryHref,
   secondaryHref,
+  primaryOpen,
 }: {
   title?: string;
   body?: string;
@@ -19,8 +20,11 @@ export default function Enterprise({
   /* given: the button is a link (ad pages send people to sign-up) */
   primaryHref?: string;
   secondaryHref?: string;
+  /* given: the primary button opens this page's popup (the kit's
+     data-tm-open) instead of leaving the page */
+  primaryOpen?: string;
 } = {}) {
-  const P = primaryHref ? "a" : "button";
+  const P = primaryHref && !primaryOpen ? "a" : "button";
   const S = secondaryHref ? "a" : "button";
   return (
     <section className="relative z-[1] w-full overflow-hidden border-t border-border">
@@ -33,7 +37,8 @@ export default function Enterprise({
 
           <div className="mt-9 flex flex-col items-stretch gap-3 sm:flex-row sm:items-center">
             <P
-              href={primaryHref}
+              href={primaryOpen ? undefined : primaryHref}
+              data-tm-open={primaryOpen}
               data-cursor="Talk to sales"
               className="btn btn-lg btn-primary btn-arrow btn-arrow-plain"
             >

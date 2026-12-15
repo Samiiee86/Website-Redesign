@@ -24,9 +24,10 @@ import { GartnerCta, Reviews, Switch, gartnerFaq, type Review } from "../alterna
 
    slim ad bar, split hero (claim, sign-up, Gartner and security badges on
    the left, the migration screen on the right, all in the first screen),
-   logo wall, head to head, pricing (one tab per product), switch steps,
-   the home page's platform flow, the Gartner banner, customer stories, reviews, FAQ, closing call,
-   footer.
+   logo wall, the home page's platform flow, head to head, pricing (one
+   tab per product), switch steps, the Gartner banner, customer stories,
+   reviews, FAQ (four shown, the rest behind "View more questions"),
+   closing call, footer. Copy follows the LP page changes doc of 8 Dec 2026.
 
    Left out from the live ad: the six AI feature cards (a product tour that
    doesn't answer "why switch") and the Gartner fine print under the FAQ
@@ -54,9 +55,9 @@ function SplitHero() {
       <div className="tm-frame tm-hero__inner">
         <div className="tm-hero__grid">
           <div>
-            <h1 className="[text-wrap:balance]">Switch from BrowserStack and save up to 40%</h1>
+            <h1 className="[text-wrap:balance]">The best alternative to BrowserStack</h1>
             <p className="tm-hero__promise">
-              Run your existing tests on TestMu AI. Change your hub URL and access key, nothing else.
+              Blazing-fast, scalable, and secure test orchestration and execution, built for reliability and priced right.
             </p>
             <div className="tm-actions tm-hero__actions">
               <a className="tm-btn tm-btn--primary tm-btn--arrow" href={START}>
@@ -320,7 +321,7 @@ function Pricing() {
   const q = t.kind === "price" ? t.qty[Math.min(n, t.qty.length - 1)] : null;
   return (
     <Section>
-      <FoldHead lead="TestMu AI vs BrowserStack," title="save up to 40%" body="Monthly list prices, billed annually, as of November 2026.">
+      <FoldHead lead="TestMu AI vs BrowserStack," title="save up to 20%" body="Pick what you run on BrowserStack today and see what you’d save.">
         <div className="mt-8 flex flex-wrap items-center justify-between gap-3">
           <div className="tm-seg flex-wrap" role="group" aria-label="Product">
             {tabs.map((x, i) => (
@@ -509,9 +510,10 @@ function Page() {
       <main className="relative [&_.sticky]:!top-16">
         <GuideLines />
         <TrustedBy />
+        <Flow lead="One AI-native platform." title="End-to-end testing" />
         <CompareDuel
-          lead="Modernize your test stack."
-          title="Run tests faster, smarter"
+          lead="Run tests up to 70% faster,"
+          title="with AI built in"
           body="BrowserStack is stuck with rigid, monolithic architectures that lead to unreliable test runs, sluggish performance, and higher costs, ultimately impacting the customer experience."
           cta="Start free testing"
           rival={{ name: "BrowserStack" }}
@@ -519,13 +521,12 @@ function Page() {
         />
         <Pricing />
         <Switch
-          lead="Make a seamless"
-          title="transition"
+          lead="Make a seamless transition"
+          title="from BrowserStack"
           cta="Start free testing"
           body="Switching from BrowserStack to TestMu AI is straightforward. Simply update the remote WebDriver URL, access key, and TestMu AI endpoint. Define your automation capabilities to run your existing test builds smoothly."
         />
         <GartnerCta cta={{ label: "Start free testing", href: START }} />
-        <Flow />
         <Stories
           head={{
             lead: "Teams that switched to",
@@ -542,7 +543,7 @@ function Page() {
             items: reviews,
           }}
         />
-        <Faq items={faq} />
+        <Faq items={faq} first={4} />
         <Enterprise
           title="Switch from BrowserStack today"
           body="Keep your existing tests and save up to 40%. Update your hub URL and access key, and your suite runs on TestMu AI."

@@ -57,7 +57,7 @@ function SplitHero() {
       <div className="tm-frame tm-hero__inner">
         <div className="tm-hero__grid">
           <div>
-            <h1 className="[text-wrap:balance]">AI-native automation testing, 70% faster</h1>
+            <h1 className="[text-wrap:balance]">The AI-native automation testing platform that runs 70% faster</h1>
             <p className="tm-hero__promise">
               The fastest, most reliable cloud for automated testing across every browser, device, and OS. No infrastructure to build. No grid to maintain.
             </p>

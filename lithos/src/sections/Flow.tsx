@@ -186,14 +186,15 @@ function Stage({
   );
 }
 
-export default function Flow() {
+/* a page can bring its own heading; the home page keeps the default */
+export default function Flow({ lead = "One platform,", title = "every stage of testing" }: { lead?: string; title?: string } = {}) {
   return (
     <Section>
       <Reveal className="mb-12">
         <div className="grid gap-6 lg:grid-cols-[1.4fr_0.9fr] lg:items-center lg:gap-14">
           <h2>
-            <span className="block text-muted-foreground">One platform,</span>
-            <span className="block">every stage of testing</span>
+            <span className="block text-muted-foreground">{lead}</span>
+            <span className="block">{title}</span>
           </h2>
           <p className="max-w-[430px] text-b1 leading-relaxed text-muted-foreground">
             Most teams read this left to right — you don&rsquo;t have to. Test

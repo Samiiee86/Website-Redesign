@@ -17,6 +17,7 @@ export default function Faq({
   items = faq,
   title = "Frequently asked questions",
   stacked = false,
+  first = FIRST,
 }: {
   items?: { q: string; a: ReactNode }[];
   /* a page's own FAQ heading; the home page keeps the default */
@@ -24,10 +25,12 @@ export default function Faq({
   /* the heading on top across the frame, the questions full width under
      it (the product pages, as on the live pages) */
   stacked?: boolean;
+  /* how many questions show before "View more questions" */
+  first?: number;
 }) {
   const [open, setOpen] = useState<number | null>(null);
   const [all, setAll] = useState(false);
-  const shown = all ? items : items.slice(0, FIRST);
+  const shown = all ? items : items.slice(0, first);
 
   return (
     <Section className="!py-0 md:!py-0">
@@ -91,11 +94,11 @@ export default function Faq({
             );
           })}
 
-          {!STATIC && items.length > FIRST && (
+          {!STATIC && items.length > first && (
             <div className="border-t border-border">
               <button
                 onClick={() => {
-                  if (all && open !== null && open >= FIRST) setOpen(null);
+                  if (all && open !== null && open >= first) setOpen(null);
                   setAll((a) => !a);
                 }}
                 aria-expanded={all}
