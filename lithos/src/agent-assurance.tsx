@@ -83,16 +83,16 @@ function PrimaryBtn({ href, children }: { href: string; children: ReactNode }) {
 
 /* ---------- hero ----------
 
-   - The kit's centred hero: heading, promise, then Start free trial (the one
-     primary action) with Read docs as a text link, and under them the setup
-     card (npm or the setup prompt, and Copy).
+   - Heading left, promise right (the kit's media hero), then Start free
+     trial and Read docs, and under them the setup box laid out like Kane
+     CLI's (npm or the setup prompt, and Copy), light, not black.
    - The hero video rebuilt in Retro Glitch (pieces/RookHero), large on the
      page's own painted scene. It plays on its own; its bar has the one
      switch, In terminal / Agent mode. */
 
 function Hero() {
   return (
-    <section className="tm-hero tm-hero--center">
+    <section className="tm-hero tm-hero--media">
       <div className="tm-frame tm-hero__inner">
         <div className="tm-hero__top">
           <h1>
@@ -105,8 +105,8 @@ function Hero() {
             better agents with complete assurance.
           </p>
         </div>
-        <div className="tm-hero__actions flex flex-col items-center gap-12">
-          <div className="tm-actions flex-wrap items-center justify-center gap-6">
+        <div className="tm-hero__actions flex flex-col items-start gap-10">
+          <div className="flex flex-wrap items-center gap-3">
             <a className="tm-btn tm-btn--primary tm-btn--arrow" href={TRIAL}>
               Start free trial
               <span className="tm-chip" aria-hidden="true">
@@ -116,12 +116,8 @@ function Hero() {
                 </span>
               </span>
             </a>
-            <a className="tm-link" href={`${SITE}/support/docs/agent-assurance-quickstart/`}>
+            <a className="tm-btn tm-btn--secondary" href={`${SITE}/support/docs/agent-assurance-quickstart/`}>
               Read docs
-              <span className="tm-arw" aria-hidden="true">
-                <Arrow />
-                <Arrow />
-              </span>
             </a>
           </div>
           <div className="w-full max-w-[600px]">
