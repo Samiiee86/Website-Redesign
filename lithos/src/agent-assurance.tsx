@@ -110,21 +110,19 @@ const TrialBtn = () => (
 
 /* The third layout, agent-assurance-stage.html (body data-hero="stage"),
    in the way of ElevenLabs' connector hero: heading left, promise right, the
-   button, then one row of tabs (Terminal, Claude Code, Codex, Cursor) over
-   the page's painted scene with the demo in its middle. The row is the only
-   control: it picks the film and what Copy gives you (the npm command for
-   Terminal, the setup prompt for a coding agent), so the setup bar and the
-   demo's own tabs are no longer two separate things. */
-const VIEWS: [DemoView, string][] = [
-  ["term", "Terminal"],
-  ["Claude Code", "Claude Code"],
-  ["Codex", "Codex"],
-  ["Cursor", "Cursor"],
-];
+   button, then the page's painted scene with the demo in its middle. One
+   control picks the film and what Copy gives you (the npm command for
+   Terminal, the setup prompt for the coding agents). */
+/* Two choices only: Terminal, or the coding agents (Claude Code, Codex and
+   Cursor merged into one tab, since they take the same setup prompt). The
+   switch and Copy sit together in one white pill inside the scene, over the
+   demo. */
+type StageView = "term" | "agents";
 function StageHero() {
-  const [view, setView] = useState<DemoView>("term");
+  const [view, setView] = useState<StageView>("term");
   const { done, copy } = useCopied();
   const term = view === "term";
+  const demoView: DemoView = term ? "term" : "Claude Code";
   return (
     <section className="tm-hero tm-hero--media">
       <div className="tm-frame tm-hero__inner">
@@ -142,41 +140,55 @@ function StageHero() {
         <div className="tm-actions tm-hero__actions">
           <TrialBtn />
         </div>
-        <div className="mt-16 flex flex-wrap items-center gap-4">
-          <div role="tablist" aria-label="Run Rook from" className="flex flex-wrap items-center gap-1">
-            {VIEWS.map(([v, label]) => (
-              <button
-                key={v}
-                type="button"
-                role="tab"
-                aria-selected={view === v}
-                onClick={() => setView(v)}
-                className={`pill flex h-10 items-center gap-2 rounded-full border px-4 text-b3 transition-colors ${
-                  view === v
-                    ? "border-border bg-surface font-medium text-foreground [box-shadow:var(--tm-shadow-resting-xs)]"
-                    : "border-transparent text-muted-foreground hover:text-foreground"
-                }`}
-              >
-                {v === "term" ? <SquareTerminal size={16} strokeWidth={1.5} aria-hidden /> : <AgentMark name={v} size={16} />}
-                {label}
-              </button>
-            ))}
-          </div>
-          <button
-            type="button"
-            onClick={() => copy(term ? INSTALL : PROMPT)}
-            className="tm-btn tm-btn--secondary ml-auto gap-2"
-            aria-label={term ? "Copy the install command" : `Copy the setup prompt for ${view}`}
-          >
-            {done ? <Check size={16} strokeWidth={1.5} aria-hidden /> : <Copy size={16} strokeWidth={1.5} aria-hidden />}
-            {done ? "Copied" : term ? "Copy npm install" : "Copy setup prompt"}
-            <span className="sr-only" aria-live="polite">{done ? "Copied" : ""}</span>
-          </button>
-        </div>
-        <div className="tm-hero__stage !mt-4">
+        <div className="tm-hero__stage">
           <img className="tm-scene" src="/kit/hero/agent-assurance/hero-bg.jpg" alt="" />
-          <div className="relative z-[1] w-full max-w-[1072px] [box-shadow:var(--tm-shadow-floating-lg)]">
-            <RookDemo agent="Claude Code" view={view} />
+          <div className="relative z-[1] flex w-full max-w-[1072px] flex-col items-center gap-6">
+            <div className="pill flex max-w-full items-center justify-center gap-1 rounded-full bg-surface p-1 [box-shadow:var(--tm-shadow-floating-sm)]">
+              <div role="tablist" aria-label="Run Rook from" className="flex items-center gap-1">
+                {(
+                  [
+                    ["term", "Terminal"],
+                    ["agents", "Coding agents"],
+                  ] as const
+                ).map(([v, label]) => (
+                  <button
+                    key={v}
+                    type="button"
+                    role="tab"
+                    aria-selected={view === v}
+                    onClick={() => setView(v)}
+                    className={`pill flex h-10 items-center gap-2 whitespace-nowrap rounded-full px-3 text-b3 transition-colors sm:px-4 ${
+                      view === v ? "bg-[var(--tm-bg-muted)] font-medium text-foreground" : "text-muted-foreground hover:text-foreground"
+                    }`}
+                  >
+                    {v === "term" ? (
+                      <SquareTerminal size={16} strokeWidth={1.5} aria-hidden />
+                    ) : (
+                      <span className="flex items-center gap-1" title="Claude Code, Codex and Cursor">
+                        {(["Claude Code", "Codex", "Cursor"] as const).map((a) => (
+                          <AgentMark key={a} name={a} size={16} />
+                        ))}
+                      </span>
+                    )}
+                    <span className={v === "agents" ? "hidden sm:inline" : ""}>{label}</span>
+                  </button>
+                ))}
+              </div>
+              <span className="mx-2 hidden h-5 w-px bg-[var(--tm-border-default)] sm:block" aria-hidden />
+              <button
+                type="button"
+                onClick={() => copy(term ? INSTALL : PROMPT)}
+                className="pill flex h-10 items-center gap-2 whitespace-nowrap rounded-full px-3 text-b3 font-medium sm:px-4 text-foreground transition-colors hover:bg-[var(--tm-bg-fill)]"
+                aria-label={term ? "Copy the install command" : "Copy the setup prompt for Claude Code, Codex or Cursor"}
+              >
+                {done ? <Check size={16} strokeWidth={1.5} aria-hidden /> : <Copy size={16} strokeWidth={1.5} aria-hidden />}
+                {done ? "Copied" : <><span className="sm:hidden">Copy</span><span className="hidden sm:inline">{term ? "Copy npm install" : "Copy setup prompt"}</span></>}
+                <span className="sr-only" aria-live="polite">{done ? "Copied" : ""}</span>
+              </button>
+            </div>
+            <div className="w-full [box-shadow:var(--tm-shadow-floating-lg)]">
+              <RookDemo agent="Claude Code" view={demoView} />
+            </div>
           </div>
         </div>
       </div>
