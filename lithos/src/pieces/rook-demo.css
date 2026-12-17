@@ -54,6 +54,7 @@
 .rg-t12 { font-size: 12px; line-height: 18px; } /* ds-ignore: Retro Glitch, approved by Sameer 2026-12-17 */
 .rg-t11 { font-size: 11px; line-height: 16px; } /* ds-ignore: Retro Glitch, approved by Sameer 2026-12-17 */
 .rg-t13 { font-size: 13px; line-height: 22px; } /* ds-ignore: Retro Glitch, approved by Sameer 2026-12-17 */
+.rg-t16 { font-size: 16px; line-height: 24px; } /* ds-ignore: Retro Glitch, approved by Sameer 2026-12-17 */
 .rg-t18 { font-size: 18px; line-height: 26px; font-weight: 600; letter-spacing: -0.2px; } /* ds-ignore: Retro Glitch, approved by Sameer 2026-12-17 */
 .rg-semi { font-weight: 600; } /* ds-ignore: Retro Glitch, approved by Sameer 2026-12-17 */
 
@@ -67,7 +68,7 @@
 .rg-plain { color: var(--rg-muted); background: var(--rg-tint); border-color: var(--rg-border); } /* ds-ignore: Retro Glitch, approved by Sameer 2026-12-17 */
 
 /* the mode toggle: selected is white with a hairline, focus is the 2px inside blue border */
-.rg-tab { height: 28px; padding: 0 10px; border-radius: 6px; border: 1px solid transparent; color: var(--rg-muted); } /* ds-ignore: Retro Glitch, approved by Sameer 2026-12-17 */
+.rg-tab { height: 40px; padding: 0 16px; border-radius: 6px; border: 1px solid transparent; color: var(--rg-muted); } /* ds-ignore: Retro Glitch, approved by Sameer 2026-12-17 */
 .rg-tab[aria-selected="true"] { background: #fff; border-color: var(--rg-border); color: var(--rg-ink); font-weight: 600; } /* ds-ignore: Retro Glitch, approved by Sameer 2026-12-17 */
 .rg-tab:focus { outline: none; } /* ds-ignore */
 .rg-tab:focus-visible { box-shadow: inset 0 0 0 2px var(--rg-blue); } /* ds-ignore: Retro Glitch focus, approved by Sameer 2026-12-17 */

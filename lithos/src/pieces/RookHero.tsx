@@ -67,8 +67,8 @@ export function useCopied() {
 }
 
 /* the setup box: one white box. Its top bar has the npm / Prompt tabs on the
-   left (the selected one underlined in black); under a hairline, what you
-   copy with Copy beside it. npm is one line; Prompt keeps the same height
+   left (the selected one underlined in black) and Copy on the right; under
+   a hairline, what you copy. npm is one line; Prompt keeps the same height
    and scrolls through the whole setup prompt. */
 export function SetupCard() {
   const [tab, setTab] = useState<"npm" | "prompt">("npm");
@@ -105,9 +105,19 @@ export function SetupCard() {
             ))}
           </span>
         )}
+        <button
+          type="button"
+          onClick={() => copy(npm ? INSTALL : PROMPT)}
+          aria-label={npm ? "Copy the install command" : "Copy the setup prompt for Claude Code, Codex or Cursor"}
+          className="button my-2 ml-auto flex flex-none items-center gap-2 rounded-md px-3 text-b3 font-medium text-foreground transition-colors hover:bg-[var(--tm-bg-muted)]"
+        >
+          {done ? <Check size={16} strokeWidth={1.5} aria-hidden /> : <Copy size={16} strokeWidth={1.5} aria-hidden />}
+          {done ? "Copied" : "Copy"}
+          <span className="sr-only" aria-live="polite">{done ? "Copied" : ""}</span>
+        </button>
       </div>
-      {/* the same height for both: one line of npm, or the whole prompt scrolling in it; Copy sits in the row */}
-      <div className="flex h-16 items-start gap-3 pl-4 pr-2">
+      {/* the same height for both: one line of npm, or the whole prompt scrolling in it */}
+      <div className="flex h-16 px-4">
         <div tabIndex={npm ? undefined : 0} aria-label={npm ? undefined : "Setup prompt"} className="h-full min-w-0 flex-1 overflow-y-auto overflow-x-hidden py-5 font-mono text-b3">
           {npm ? (
             <p className="flex gap-3 font-mono">
@@ -118,16 +128,6 @@ export function SetupCard() {
             <p className="whitespace-pre-wrap font-mono [overflow-wrap:anywhere]">{PROMPT}</p>
           )}
         </div>
-        <button
-          type="button"
-          onClick={() => copy(npm ? INSTALL : PROMPT)}
-          aria-label={npm ? "Copy the install command" : "Copy the setup prompt for Claude Code, Codex or Cursor"}
-          className="button my-3 flex h-10 flex-none items-center gap-2 rounded-md px-3 text-b3 font-medium text-foreground transition-colors hover:bg-[var(--tm-bg-muted)]"
-        >
-          {done ? <Check size={16} strokeWidth={1.5} aria-hidden /> : <Copy size={16} strokeWidth={1.5} aria-hidden />}
-          {done ? "Copied" : "Copy"}
-          <span className="sr-only" aria-live="polite">{done ? "Copied" : ""}</span>
-        </button>
       </div>
     </div>
   );
@@ -708,7 +708,7 @@ const agentPage = (t: number): Page => (t < CA.run ? "agent" : t < CA.verdict + 
 
 type Mode = "term" | "agent";
 const W = 1152;
-const H = 620;
+const H = 632;
 
 /* `view` lets the page drive the film from outside (the stage version's tab
    row); then the screen hides its own bar. */
@@ -756,10 +756,10 @@ function Screen({ agent: own, view }: { agent: SetupAgent; view?: DemoView }) {
   const credits = (40978 - used).toLocaleString("en-US", { maximumFractionDigits: 0 });
 
   return (
-    <div ref={root} style={{ width: W, height: bar ? H : H - 44 }} className="rg rg-sans flex flex-col overflow-hidden border border-[var(--rg-border)] bg-white text-[var(--rg-ink)]">
+    <div ref={root} style={{ width: W, height: bar ? H : H - 56 }} className="rg rg-sans flex flex-col overflow-hidden border border-[var(--rg-border)] bg-white text-[var(--rg-ink)]">
       {/* the bar: the one control (hidden when the page drives the film) */}
-      {bar && <div className="flex h-11 flex-none items-center gap-4 border-b border-[var(--rg-border)] bg-[var(--rg-tint)] px-3">
-        <span role="tablist" aria-label="Watch Rook" className="rg-t12 flex items-center gap-1">
+      {bar && <div className="flex h-14 flex-none items-center gap-4 border-b border-[var(--rg-border)] bg-[var(--rg-tint)] px-3">
+        <span role="tablist" aria-label="Watch Rook" className="rg-t16 flex items-center gap-1">
           {(
             [
               ["term", "In terminal"],
@@ -778,12 +778,12 @@ function Screen({ agent: own, view }: { agent: SetupAgent; view?: DemoView }) {
               }}
               className="button rg-tab flex items-center gap-2"
             >
-              {m === "term" ? <SquareTerminal size={14} strokeWidth={1.75} aria-hidden /> : <Bot size={14} strokeWidth={1.75} aria-hidden />}
+              {m === "term" ? <SquareTerminal size={18} strokeWidth={1.75} aria-hidden /> : <Bot size={18} strokeWidth={1.75} aria-hidden />}
               {label}
             </button>
           ))}
         </span>
-        <span className="rg-t12 rg-mono ml-auto text-[var(--rg-muted)]">rook.testmuai.com</span>
+        <span className="rg-t14 rg-mono ml-auto text-[var(--rg-muted)]">rook.testmuai.com</span>
       </div>}
 
       {/* the terminal and the web app, side by side, a single line between them */}
