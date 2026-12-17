@@ -27,6 +27,8 @@ export default defineConfig({
         kaneCli: resolve(__dirname, 'kane-cli.html'),
         // the agent assurance page, built from kit folds
         agentAssurance: resolve(__dirname, 'agent-assurance.html'),
+        // the same page with the centred hero, like Kane CLI's live page
+        agentAssuranceCenter: resolve(__dirname, 'agent-assurance-center.html'),
       },
     },
   },

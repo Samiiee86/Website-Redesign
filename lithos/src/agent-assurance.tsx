@@ -89,14 +89,32 @@ function PrimaryBtn({ href, children }: { href: string; children: ReactNode }) {
    - The hero video, rebuilt as a Rook screen you can click through: the
      terminal on the left, the app it tests on the right, on the page ground. */
 
+/* Two hero layouts. agent-assurance.html: heading left, promise right, the
+   button with the setup bar beside it. agent-assurance-center.html (body
+   data-hero="center"): the kit's centred hero, like Kane CLI's live page,
+   with the setup bar large in the middle and the button under it. */
+const CENTER = typeof document !== "undefined" && document.body.dataset.hero === "center";
+
+const TrialBtn = () => (
+  <a className="tm-btn tm-btn--primary tm-btn--arrow" href={TRIAL}>
+    Start free trial
+    <span className="tm-chip" aria-hidden="true">
+      <span>
+        <Arrow />
+        <Arrow />
+      </span>
+    </span>
+  </a>
+);
+
 function Hero() {
   return (
-    <section className="tm-hero tm-hero--media">
+    <section className={`tm-hero ${CENTER ? "tm-hero--center" : "tm-hero--media"}`}>
       <div className="tm-frame tm-hero__inner">
         <div className="tm-hero__top">
           <h1>
-            <span className="tm-nowrap">AI agent assurance for</span>
-            <span className="tm-nowrap">your agent deployments</span>
+            <span className="tm-nowrap block">AI agent assurance for</span>
+            <span className="tm-nowrap block">your agent deployments</span>
           </h1>
           <p className="tm-hero__promise">
             Test how your agents actually behave across workflows, tools, and
@@ -104,20 +122,21 @@ function Hero() {
             better agents with complete assurance.
           </p>
         </div>
-        <div className="tm-actions tm-hero__actions flex-wrap items-center">
-          <a className="tm-btn tm-btn--primary tm-btn--arrow" href={TRIAL}>
-            Start free trial
-            <span className="tm-chip" aria-hidden="true">
-              <span>
-                <Arrow />
-                <Arrow />
-              </span>
+        {CENTER ? (
+          <div className="mt-10 flex flex-col items-center gap-6">
+            <span className="w-full max-w-[720px]">
+              <SetupBar size="lg" />
             </span>
-          </a>
-          <span className="w-full sm:w-[520px]">
-            <SetupBar />
-          </span>
-        </div>
+            <TrialBtn />
+          </div>
+        ) : (
+          <div className="tm-actions tm-hero__actions flex-wrap items-center">
+            <TrialBtn />
+            <span className="w-full sm:w-[520px]">
+              <SetupBar />
+            </span>
+          </div>
+        )}
         {/* the hero video, rebuilt in Retro Glitch: it plays on its own; the only control switches terminal / coding agent */}
         <div className="mt-16 md:mt-20 [box-shadow:var(--tm-shadow-floating-lg)]">
           <RookDemo agent="Claude Code" />

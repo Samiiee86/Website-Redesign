@@ -68,11 +68,12 @@ function useCopied() {
 
 /* one white field, nothing boxed inside it: two words to switch, a hairline,
    the line, and Copy */
-export function SetupBar() {
+export function SetupBar({ size = "md" }: { size?: "md" | "lg" }) {
   const [tab, setTab] = useState<"prompt" | "npm">("prompt");
   const { done, copy } = useCopied();
+  const lg = size === "lg";
   return (
-    <div className="input flex h-12 w-full items-center gap-4 rounded-md border border-border bg-surface pl-4 pr-2">
+    <div className={`input flex w-full items-center rounded-md border border-border bg-surface ${lg ? "h-16 gap-6 pl-6 pr-3 [box-shadow:var(--tm-shadow-resting-xs)]" : "h-12 gap-4 pl-4 pr-2"}`}>
       <span className="flex flex-none items-center gap-3" role="tablist" aria-label="Set up Rook with">
         {(
           [
@@ -86,7 +87,7 @@ export function SetupBar() {
             role="tab"
             aria-selected={tab === k}
             onClick={() => setTab(k)}
-            className={`button font-mono text-b4 underline-offset-8 transition-colors ${tab === k ? "text-foreground underline" : "text-muted-foreground hover:text-foreground"}`}
+            className={`button font-mono underline-offset-8 transition-colors ${lg ? "text-b3" : "text-b4"} ${tab === k ? "text-foreground underline" : "text-muted-foreground hover:text-foreground"}`}
           >
             {label}
           </button>
@@ -97,22 +98,22 @@ export function SetupBar() {
         <span className="flex min-w-0 flex-1 items-center gap-2 text-left">
           <span className="flex flex-none items-center gap-1 text-foreground" title="For Claude Code, Codex or Cursor">
             {SETUP_AGENTS.map((a) => (
-              <AgentMark key={a} name={a} />
+              <AgentMark key={a} name={a} size={lg ? 20 : 16} />
             ))}
           </span>
-          <span className="hidden min-w-0 truncate text-b3 text-muted-foreground sm:block">Setup prompt for coding agents</span>
+          <span className={`hidden min-w-0 truncate text-muted-foreground sm:block ${lg ? "text-b2" : "text-b3"}`}>Setup prompt for coding agents</span>
         </span>
       ) : (
-        <code className="min-w-0 flex-1 truncate text-left font-mono text-b3">{INSTALL}</code>
+        <code className={`min-w-0 flex-1 truncate text-left font-mono ${lg ? "text-b2" : "text-b3"}`}>{INSTALL}</code>
       )}
       <button
         type="button"
         onClick={() => copy(tab === "prompt" ? PROMPT : INSTALL)}
         aria-label={tab === "prompt" ? "Copy the setup prompt for Claude Code, Codex or Cursor" : "Copy the install command"}
-        className="button flex h-9 flex-none items-center gap-2 rounded-md px-2 text-foreground transition-colors hover:bg-[var(--tm-bg-fill)]"
+        className={`button flex flex-none items-center gap-2 rounded-md text-foreground ${lg ? "h-10 px-3" : "h-9 px-2"} transition-colors hover:bg-[var(--tm-bg-fill)]`}
       >
         {done ? <Check size={16} strokeWidth={1.5} aria-hidden /> : <Copy size={16} strokeWidth={1.5} aria-hidden />}
-        <span className="text-b4 font-medium">{done ? "Copied" : "Copy"}</span>
+        <span className={`font-medium ${lg ? "text-b3" : "text-b4"}`}>{done ? "Copied" : "Copy"}</span>
         <span className="sr-only" aria-live="polite">{done ? "Copied" : ""}</span>
       </button>
     </div>
