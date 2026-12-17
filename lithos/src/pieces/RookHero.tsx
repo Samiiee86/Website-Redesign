@@ -75,7 +75,7 @@ export function SetupCard() {
   const { done, copy } = useCopied();
   const npm = tab === "npm";
   return (
-    <div className="w-full border border-[var(--tm-border-frame)] bg-surface text-left [box-shadow:var(--tm-shadow-resting-xs)]">
+    <div className="input w-full overflow-hidden [border-radius:var(--tm-radius-btn)] border border-[var(--tm-border-frame)] bg-surface text-left [box-shadow:var(--tm-shadow-resting-xs)]">
       <div className="flex h-12 items-stretch border-b border-[var(--tm-border-frame)] pr-2">
         <div role="tablist" aria-label="Set up Rook with" className="flex items-stretch">
           {(
