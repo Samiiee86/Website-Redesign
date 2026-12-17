@@ -66,9 +66,10 @@ export function useCopied() {
   return { done, copy };
 }
 
-/* the setup box, laid out like Kane CLI's: the kit's segment control (npm,
-   Prompt) above a light box with a title bar and Copy, and what you copy
-   under it. npm is one line; Prompt shows the start of the setup prompt. */
+/* the setup box: one white box. Its top bar has the npm / Prompt tabs on the
+   left (the selected one underlined in black) and Copy on the right; under a
+   hairline, what you copy. npm is one line; Prompt shows the start of the
+   setup prompt. */
 const PROMPT_LINES = PROMPT.split("\n").filter((l) => l.trim() !== "");
 export function SetupCard() {
   const [tab, setTab] = useState<"npm" | "prompt">("npm");
@@ -76,51 +77,55 @@ export function SetupCard() {
   const npm = tab === "npm";
   const lines = npm ? [INSTALL] : PROMPT_LINES.slice(0, 3);
   return (
-    <div className="flex w-full flex-col gap-3">
-      <div role="tablist" aria-label="Set up Rook with" className="tm-seg tm-seg--sm self-start">
-        {(
-          [
-            ["npm", "npm"],
-            ["prompt", "Prompt"],
-          ] as const
-        ).map(([k, label]) => (
-          <button key={k} type="button" role="tab" aria-selected={tab === k} onClick={() => setTab(k)}>
-            {label}
-          </button>
-        ))}
-      </div>
-      <div className="border border-border bg-surface text-left [box-shadow:var(--tm-shadow-resting-xs)]">
-        <div className="flex h-12 items-center gap-3 border-b border-border bg-[var(--tm-bg-fill)] pl-4 pr-2">
-          <span className="min-w-0 truncate font-mono text-b4 text-muted-foreground">
-            {npm ? "Copy this command to install Rook in your terminal" : "Paste this prompt into your coding agent"}
-          </span>
-          {!npm && (
-            <span className="hidden flex-none items-center gap-1 text-foreground sm:flex" title="Claude Code, Codex or Cursor">
-              {SETUP_AGENTS.map((a) => (
-                <AgentMark key={a} name={a} size={16} />
-              ))}
-            </span>
-          )}
-          <button
-            type="button"
-            onClick={() => copy(npm ? INSTALL : PROMPT)}
-            aria-label={npm ? "Copy the install command" : "Copy the setup prompt"}
-            className="button ml-auto flex h-8 flex-none items-center gap-2 rounded-md border border-border bg-surface px-3 text-b4 font-medium text-foreground transition-colors hover:bg-[var(--tm-bg-muted)]"
-          >
-            {done ? <Check size={16} strokeWidth={1.5} aria-hidden /> : <Copy size={16} strokeWidth={1.5} aria-hidden />}
-            {done ? "Copied" : "Copy"}
-            <span className="sr-only" aria-live="polite">{done ? "Copied" : ""}</span>
-          </button>
-        </div>
-        <ol className={`flex flex-col gap-1 px-4 py-4 font-mono text-b3 ${npm ? "" : "[mask-image:linear-gradient(to_bottom,black_45%,transparent)]"}`}>
-          {lines.map((l, i) => (
-            <li key={i} className="flex gap-4">
-              <span className="w-4 flex-none text-right font-mono text-[var(--tm-fg-subtle)]">{i + 1}</span>
-              <span className="min-w-0 truncate font-mono">{l}</span>
-            </li>
+    <div className="w-full border border-[var(--tm-border-frame)] bg-surface text-left [box-shadow:var(--tm-shadow-resting-xs)]">
+      <div className="flex h-12 items-stretch border-b border-[var(--tm-border-frame)] pr-2">
+        <div role="tablist" aria-label="Set up Rook with" className="flex items-stretch">
+          {(
+            [
+              ["npm", "npm"],
+              ["prompt", "Prompt"],
+            ] as const
+          ).map(([k, label]) => (
+            <button
+              key={k}
+              type="button"
+              role="tab"
+              aria-selected={tab === k}
+              onClick={() => setTab(k)}
+              className={`tab px-4 text-b3 font-medium transition-colors ${
+                tab === k ? "text-foreground [box-shadow:inset_0_-2px_0_var(--tm-border-emphasis)]" : "text-muted-foreground hover:text-foreground"
+              }`}
+            >
+              {label}
+            </button>
           ))}
-        </ol>
+        </div>
+        {!npm && (
+          <span className="ml-2 hidden items-center gap-1 text-foreground sm:flex" title="For Claude Code, Codex or Cursor">
+            {SETUP_AGENTS.map((a) => (
+              <AgentMark key={a} name={a} size={16} />
+            ))}
+          </span>
+        )}
+        <button
+          type="button"
+          onClick={() => copy(npm ? INSTALL : PROMPT)}
+          aria-label={npm ? "Copy the install command" : "Copy the setup prompt for Claude Code, Codex or Cursor"}
+          className="button my-2 ml-auto flex flex-none items-center gap-2 rounded-md px-3 text-b3 font-medium text-foreground transition-colors hover:bg-[var(--tm-bg-muted)]"
+        >
+          {done ? <Check size={16} strokeWidth={1.5} aria-hidden /> : <Copy size={16} strokeWidth={1.5} aria-hidden />}
+          {done ? "Copied" : "Copy"}
+          <span className="sr-only" aria-live="polite">{done ? "Copied" : ""}</span>
+        </button>
       </div>
+      <ol className={`flex flex-col gap-1 px-4 py-4 font-mono text-b3 ${npm ? "" : "[mask-image:linear-gradient(to_bottom,black_45%,transparent)]"}`}>
+        {lines.map((l, i) => (
+          <li key={i} className="flex gap-3">
+            {npm && <span className="flex-none font-mono text-[var(--tm-fg-subtle)]">$</span>}
+            <span className="min-w-0 truncate font-mono">{l}</span>
+          </li>
+        ))}
+      </ol>
     </div>
   );
 }
