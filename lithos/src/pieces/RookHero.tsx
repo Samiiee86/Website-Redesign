@@ -67,15 +67,13 @@ export function useCopied() {
 }
 
 /* the setup box: one white box. Its top bar has the npm / Prompt tabs on the
-   left (the selected one underlined in black) and Copy on the right; under a
-   hairline, what you copy. npm is one line; Prompt shows the start of the
-   setup prompt. */
-const PROMPT_LINES = PROMPT.split("\n").filter((l) => l.trim() !== "");
+   left (the selected one underlined in black); under a hairline, what you
+   copy with Copy beside it. npm is one line; Prompt keeps the same height
+   and scrolls through the whole setup prompt. */
 export function SetupCard() {
   const [tab, setTab] = useState<"npm" | "prompt">("npm");
   const { done, copy } = useCopied();
   const npm = tab === "npm";
-  const lines = npm ? [INSTALL] : PROMPT_LINES.slice(0, 3);
   return (
     <div className="w-full border border-[var(--tm-border-frame)] bg-surface text-left [box-shadow:var(--tm-shadow-resting-xs)]">
       <div className="flex h-12 items-stretch border-b border-[var(--tm-border-frame)] pr-2">
@@ -107,25 +105,30 @@ export function SetupCard() {
             ))}
           </span>
         )}
+      </div>
+      {/* the same height for both: one line of npm, or the whole prompt scrolling in it; Copy sits in the row */}
+      <div className="flex h-16 items-start gap-3 pl-4 pr-2">
+        <div tabIndex={npm ? undefined : 0} aria-label={npm ? undefined : "Setup prompt"} className="h-full min-w-0 flex-1 overflow-y-auto overflow-x-hidden py-5 font-mono text-b3">
+          {npm ? (
+            <p className="flex gap-3 font-mono">
+              <span className="flex-none font-mono text-[var(--tm-fg-subtle)]">$</span>
+              <span className="min-w-0 truncate font-mono">{INSTALL}</span>
+            </p>
+          ) : (
+            <p className="whitespace-pre-wrap font-mono [overflow-wrap:anywhere]">{PROMPT}</p>
+          )}
+        </div>
         <button
           type="button"
           onClick={() => copy(npm ? INSTALL : PROMPT)}
           aria-label={npm ? "Copy the install command" : "Copy the setup prompt for Claude Code, Codex or Cursor"}
-          className="button my-2 ml-auto flex flex-none items-center gap-2 rounded-md px-3 text-b3 font-medium text-foreground transition-colors hover:bg-[var(--tm-bg-muted)]"
+          className="button my-3 flex h-10 flex-none items-center gap-2 rounded-md px-3 text-b3 font-medium text-foreground transition-colors hover:bg-[var(--tm-bg-muted)]"
         >
           {done ? <Check size={16} strokeWidth={1.5} aria-hidden /> : <Copy size={16} strokeWidth={1.5} aria-hidden />}
           {done ? "Copied" : "Copy"}
           <span className="sr-only" aria-live="polite">{done ? "Copied" : ""}</span>
         </button>
       </div>
-      <ol className={`flex flex-col gap-1 px-4 py-4 font-mono text-b3 ${npm ? "" : "[mask-image:linear-gradient(to_bottom,black_45%,transparent)]"}`}>
-        {lines.map((l, i) => (
-          <li key={i} className="flex gap-3">
-            {npm && <span className="flex-none font-mono text-[var(--tm-fg-subtle)]">$</span>}
-            <span className="min-w-0 truncate font-mono">{l}</span>
-          </li>
-        ))}
-      </ol>
     </div>
   );
 }

@@ -124,7 +124,7 @@ function Hero() {
             <SetupCard />
           </div>
         </div>
-        <div className="tm-hero__stage !mt-20 !min-h-0 !p-4 md:!p-6 lg:!p-10">
+        <div className="tm-hero__stage !mt-20 !min-h-0 !p-6 md:!p-12 lg:!p-20">
           <img className="tm-scene" src="/kit/hero/agent-assurance/hero-bg.jpg" alt="" />
           <div className="relative z-[1] w-full [box-shadow:var(--tm-shadow-floating-lg)]">
             <RookDemo agent="Claude Code" />
