@@ -40,7 +40,7 @@ import Footer from "./sections/Footer";
 import { FoldHead } from "./pieces/compare/parts";
 import MatrixTable, { type MatrixGroup } from "./pieces/compare/MatrixTable";
 import { SpecSheet, type SpecRow } from "./pieces/SpecTable";
-import { AgentMark, INSTALL, PROMPT, RookDemo, SetupBar, useCopied, type DemoView } from "./pieces/RookHero";
+import { INSTALL, PROMPT, RookDemo, SetupBar, useCopied, type DemoView } from "./pieces/RookHero";
 
 /* Agent Assurance page (agent-assurance.html).
 
@@ -113,8 +113,8 @@ const TrialBtn = () => (
    button, then the page's painted scene with the demo in its middle. One
    control picks the film and what Copy gives you (the npm command for
    Terminal, the setup prompt for the coding agents). */
-/* Two choices only: Terminal, or the coding agents (Claude Code, Codex and
-   Cursor merged into one tab, since they take the same setup prompt). The
+/* Two choices, as on Kane CLI: In terminal, or Agent mode (a coding agent
+   such as Claude Code reads Rook's agents.md and runs Rook for you). The
    switch and Copy sit together in one white pill inside the scene, over the
    demo. */
 type StageView = "term" | "agents";
@@ -137,8 +137,11 @@ function StageHero() {
             better agents with complete assurance.
           </p>
         </div>
-        <div className="tm-actions tm-hero__actions">
+        <div className="tm-actions tm-hero__actions flex-wrap items-center">
           <TrialBtn />
+          <a className="tm-btn tm-btn--ghost" href={`${SITE}/support/docs/agent-assurance-quickstart/`}>
+            Read docs
+          </a>
         </div>
         <div className="tm-hero__stage">
           <img className="tm-scene" src="/kit/hero/agent-assurance/hero-bg.jpg" alt="" />
@@ -148,7 +151,7 @@ function StageHero() {
                 {(
                   [
                     ["term", "Terminal"],
-                    ["agents", "Coding agents"],
+                    ["agents", "Agent mode"],
                   ] as const
                 ).map(([v, label]) => (
                   <button
@@ -161,16 +164,8 @@ function StageHero() {
                       view === v ? "bg-[var(--tm-bg-muted)] font-medium text-foreground" : "text-muted-foreground hover:text-foreground"
                     }`}
                   >
-                    {v === "term" ? (
-                      <SquareTerminal size={16} strokeWidth={1.5} aria-hidden />
-                    ) : (
-                      <span className="flex items-center gap-1" title="Claude Code, Codex and Cursor">
-                        {(["Claude Code", "Codex", "Cursor"] as const).map((a) => (
-                          <AgentMark key={a} name={a} size={16} />
-                        ))}
-                      </span>
-                    )}
-                    <span className={v === "agents" ? "hidden sm:inline" : ""}>{label}</span>
+                    {v === "term" ? <SquareTerminal size={16} strokeWidth={1.5} aria-hidden /> : <Bot size={16} strokeWidth={1.5} aria-hidden />}
+                    {v === "term" ? "In terminal" : label}
                   </button>
                 ))}
               </div>

@@ -1,6 +1,6 @@
 import { useEffect, useLayoutEffect, useRef, useState, type ReactNode } from "react";
 import { useInView, useReducedMotion } from "motion/react";
-import { Check, Copy, SquareTerminal } from "lucide-react";
+import { Bot, Check, Copy, SquareTerminal } from "lucide-react";
 import { agents } from "./kaneAgents";
 import { Fit } from "./Screens";
 import "./rook-demo.css";
@@ -330,8 +330,12 @@ const TERM_TYPE: [number, number, string][] = [
 ];
 const TERM_END = 24;
 
-/* the coding agent's film: one ask, Rook through its skill, the verdict with evidence */
-const CA = { ask: 1.2, skill: 2.0, who: 2.6, plan: 3.4, yes: 4.1, run: 4.6, f4: 6.0, f5: 7.0, verdict: 7.9 };
+/* agent mode, as Kane CLI shows it: the coding agent is pointed at Rook's
+   agents.md, fetches it, runs Rook through its skill, and answers with the
+   verdict and the evidence */
+const AGENTS_MD = "https://www.testmuai.com/agent-assurance/agents.md";
+const ASK = `Read this agents.md [${AGENTS_MD}] and test my triage agent for false P1s before I ship.`;
+const CA = { ask: 1.8, fetch: 2.5, skill: 3.0, who: 3.5, plan: 4.2, yes: 4.8, run: 5.2, f4: 6.5, f5: 7.4, verdict: 8.2 };
 const agentFilm = (agent: SetupAgent): Line[] => [
   {
     t: 0,
@@ -348,8 +352,21 @@ const agentFilm = (agent: SetupAgent): Line[] => [
       </span>
     ),
   },
-  { t: CA.ask, n: <span className="text-[var(--rg-white)]"> &gt; Test my triage agent for false P1s before I ship.</span> },
+  {
+    t: CA.ask,
+    block: true,
+    n: <div className="rg-in ml-16 border border-[var(--rg-tline)] bg-[var(--rg-tline)] px-4 py-2 text-[var(--rg-white)]">{ASK}</div>,
+  },
   { t: CA.ask, n: "", gap: true },
+  {
+    t: CA.fetch,
+    n: (
+      <span>
+        <span className={c.ok}> ⏺</span> <span className={c.w}>Fetch</span>
+        <span className={c.m}>(testmuai.com/agent-assurance/agents.md)</span>
+      </span>
+    ),
+  },
   {
     t: CA.skill,
     n: (
@@ -420,7 +437,7 @@ const agentFilm = (agent: SetupAgent): Line[] => [
   },
   { t: CA.verdict + 0.9, n: <span className={c.m}>   Want me to fix the rule and run Rook again?</span> },
 ];
-const AGENT_TYPE: [number, number, string][] = [[0.3, CA.ask, "Test my triage agent for false P1s before I ship."]];
+const AGENT_TYPE: [number, number, string][] = [[0.3, CA.ask, ASK]];
 const AGENT_END = 17;
 
 /* ---------- the Rook web app (Retro Glitch), page by page ---------- */
@@ -733,7 +750,7 @@ function Screen({ agent: own, view }: { agent: SetupAgent; view?: DemoView }) {
           {(
             [
               ["term", "In terminal"],
-              ["agent", `In ${agent}`],
+              ["agent", "Agent mode"],
             ] as const
           ).map(([m, label]) => (
             <button
@@ -748,7 +765,7 @@ function Screen({ agent: own, view }: { agent: SetupAgent; view?: DemoView }) {
               }}
               className="button rg-tab flex items-center gap-2"
             >
-              {m === "term" ? <SquareTerminal size={14} strokeWidth={1.75} aria-hidden /> : <AgentMark name={agent} size={14} />}
+              {m === "term" ? <SquareTerminal size={14} strokeWidth={1.75} aria-hidden /> : <Bot size={14} strokeWidth={1.75} aria-hidden />}
               {label}
             </button>
           ))}
@@ -782,7 +799,7 @@ function Screen({ agent: own, view }: { agent: SetupAgent; view?: DemoView }) {
             ) : (
               <span className="flex items-center gap-2">
                 <span className="rg-blink inline-block h-4 w-2 bg-[var(--rg-amber)]" />
-                <span className={c.d}>{mode === "term" ? "/report   tab to complete" : `Ask ${agent} to do something`}</span>
+                <span className={c.d}>{mode === "term" ? "/report   tab to complete" : `Ask ${agent} to test a change`}</span>
               </span>
             )}
           </div>
