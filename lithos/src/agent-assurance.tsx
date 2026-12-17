@@ -114,11 +114,11 @@ function Hero() {
               </span>
             </span>
           </a>
-          <span className="w-full lg:ml-auto lg:w-auto lg:min-w-[520px]">
+          <span className="w-full sm:w-[520px]">
             <SetupBar />
           </span>
         </div>
-        {/* the demo on the page ground, no painted scene */}
+        {/* the hero video, rebuilt in Retro Glitch: it plays on its own; the only control switches terminal / coding agent */}
         <div className="mt-16 md:mt-20 [box-shadow:var(--tm-shadow-floating-lg)]">
           <RookDemo agent="Claude Code" />
         </div>

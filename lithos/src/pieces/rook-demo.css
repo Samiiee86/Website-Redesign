@@ -1,0 +1,80 @@
+/* The Agent Assurance hero demo, in Retro Glitch (the product look), with
+   the exact palette and fonts of the rebuilt hero video
+   (Web redesign/retro-glitch/assurance). Sameer approved these values past
+   the TestMu colour checker on 2026-12-17, for this demo only: every line
+   with a value carries ds-ignore. Nothing outside .rg uses them. */
+
+.rg {
+  --rg-term: #0a0f17; /* ds-ignore: Retro Glitch, approved by Sameer 2026-12-17 */
+  --rg-tline: #1f2836; /* ds-ignore: Retro Glitch, approved by Sameer 2026-12-17 */
+  --rg-tfg: #dbe2ee; /* ds-ignore: Retro Glitch, approved by Sameer 2026-12-17 */
+  --rg-tmuted: #8b97ab; /* ds-ignore: Retro Glitch, approved by Sameer 2026-12-17 */
+  --rg-tdim: #5b6578; /* ds-ignore: Retro Glitch, approved by Sameer 2026-12-17 */
+  --rg-white: #f3f6fb; /* ds-ignore: Retro Glitch, approved by Sameer 2026-12-17 */
+  --rg-amber: #f0a33a; /* ds-ignore: Retro Glitch, approved by Sameer 2026-12-17 */
+  --rg-cyan: #56c8d8; /* ds-ignore: Retro Glitch, approved by Sameer 2026-12-17 */
+  --rg-pass: #5fd3a6; /* ds-ignore: Retro Glitch, approved by Sameer 2026-12-17 */
+  --rg-red: #ff7b72; /* ds-ignore: Retro Glitch, approved by Sameer 2026-12-17 */
+  --rg-ink: #24292f; /* ds-ignore: Retro Glitch, approved by Sameer 2026-12-17 */
+  --rg-muted: #636c76; /* ds-ignore: Retro Glitch, approved by Sameer 2026-12-17 */
+  --rg-line: #d8dee4; /* ds-ignore: Retro Glitch, approved by Sameer 2026-12-17 */
+  --rg-border: #d0d7de; /* ds-ignore: Retro Glitch, approved by Sameer 2026-12-17 */
+  --rg-tint: #f6f8fa; /* ds-ignore: Retro Glitch, approved by Sameer 2026-12-17 */
+  --rg-sel: #eaeef2; /* ds-ignore: Retro Glitch, approved by Sameer 2026-12-17 */
+  --rg-green: #1f883d; /* ds-ignore: Retro Glitch, approved by Sameer 2026-12-17 */
+  --rg-green-t: #1a7f37; /* ds-ignore: Retro Glitch, approved by Sameer 2026-12-17 */
+  --rg-green-bg: #dafbe1; /* ds-ignore: Retro Glitch, approved by Sameer 2026-12-17 */
+  --rg-rd: #cf222e; /* ds-ignore: Retro Glitch, approved by Sameer 2026-12-17 */
+  --rg-rd-bg: #ffebe9; /* ds-ignore: Retro Glitch, approved by Sameer 2026-12-17 */
+  --rg-rd-line: #f3b8b3; /* ds-ignore: Retro Glitch, approved by Sameer 2026-12-17 */
+  --rg-warn: #9a6700; /* ds-ignore: Retro Glitch, approved by Sameer 2026-12-17 */
+  --rg-warn-bg: #fff8c5; /* ds-ignore: Retro Glitch, approved by Sameer 2026-12-17 */
+  --rg-blue: #0969da; /* ds-ignore: Retro Glitch, approved by Sameer 2026-12-17 */
+  --rg-orange: #ed5f00; /* ds-ignore: Retro Glitch, approved by Sameer 2026-12-17 */
+  --rg-eye: #1c2230; /* ds-ignore: Retro Glitch, approved by Sameer 2026-12-17 */
+  --rg-edge: #7d8594; /* ds-ignore: Retro Glitch, approved by Sameer 2026-12-17 */
+  --rg-ver: #a89f86; /* ds-ignore: Retro Glitch, approved by Sameer 2026-12-17 */
+  --rg-mono: "SF Mono", ui-monospace, Menlo, monospace; /* ds-ignore: Retro Glitch, approved by Sameer 2026-12-17 */
+  --rg-sans: "SF Pro Text", -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; /* ds-ignore: Retro Glitch, approved by Sameer 2026-12-17 */
+  -webkit-font-smoothing: antialiased;
+}
+
+/* the fonts, past the site's `* { font-family }` rule */
+.rg-sans,
+.rg-sans * {
+  font-family: var(--rg-sans); /* ds-ignore: Retro Glitch, approved by Sameer 2026-12-17 */
+}
+.rg-mono,
+.rg-mono * {
+  font-family: var(--rg-mono); /* ds-ignore: Retro Glitch, approved by Sameer 2026-12-17 */
+}
+
+/* type: Retro Glitch body 14/20 and 12/18, the terminal at 13/22 */
+.rg-t14 { font-size: 14px; line-height: 20px; } /* ds-ignore: Retro Glitch, approved by Sameer 2026-12-17 */
+.rg-t12 { font-size: 12px; line-height: 18px; } /* ds-ignore: Retro Glitch, approved by Sameer 2026-12-17 */
+.rg-t11 { font-size: 11px; line-height: 16px; } /* ds-ignore: Retro Glitch, approved by Sameer 2026-12-17 */
+.rg-t13 { font-size: 13px; line-height: 22px; } /* ds-ignore: Retro Glitch, approved by Sameer 2026-12-17 */
+.rg-t18 { font-size: 18px; line-height: 26px; font-weight: 600; letter-spacing: -0.2px; } /* ds-ignore: Retro Glitch, approved by Sameer 2026-12-17 */
+.rg-semi { font-weight: 600; } /* ds-ignore: Retro Glitch, approved by Sameer 2026-12-17 */
+
+/* controls and panels: radius 6 for controls, 8 for panels, pills round */
+.rg-r6 { border-radius: 6px; } /* ds-ignore: Retro Glitch, approved by Sameer 2026-12-17 */
+.rg-r8 { border-radius: 8px; } /* ds-ignore: Retro Glitch, approved by Sameer 2026-12-17 */
+.rg-chip { display: inline-flex; align-items: center; gap: 4px; height: 20px; padding: 0 8px; border-radius: 100px; font-size: 11px; font-weight: 600; border: 1px solid; white-space: nowrap; } /* ds-ignore: Retro Glitch label, approved by Sameer 2026-12-17 */
+.rg-fail { color: var(--rg-rd); background: var(--rg-rd-bg); border-color: rgba(207, 34, 46, 0.25); } /* ds-ignore: Retro Glitch, approved by Sameer 2026-12-17 */
+.rg-ok { color: var(--rg-green-t); background: var(--rg-green-bg); border-color: rgba(31, 136, 61, 0.25); } /* ds-ignore: Retro Glitch, approved by Sameer 2026-12-17 */
+.rg-run { color: var(--rg-warn); background: var(--rg-warn-bg); border-color: rgba(154, 103, 0, 0.25); } /* ds-ignore: Retro Glitch, approved by Sameer 2026-12-17 */
+.rg-plain { color: var(--rg-muted); background: var(--rg-tint); border-color: var(--rg-border); } /* ds-ignore: Retro Glitch, approved by Sameer 2026-12-17 */
+
+/* the mode toggle: selected is white with a hairline, focus is the 2px inside blue border */
+.rg-tab { height: 28px; padding: 0 10px; border-radius: 6px; border: 1px solid transparent; color: var(--rg-muted); } /* ds-ignore: Retro Glitch, approved by Sameer 2026-12-17 */
+.rg-tab[aria-selected="true"] { background: #fff; border-color: var(--rg-border); color: var(--rg-ink); font-weight: 600; } /* ds-ignore: Retro Glitch, approved by Sameer 2026-12-17 */
+.rg-tab:focus { outline: none; } /* ds-ignore */
+.rg-tab:focus-visible { box-shadow: inset 0 0 0 2px var(--rg-blue); } /* ds-ignore: Retro Glitch focus, approved by Sameer 2026-12-17 */
+
+/* terminal lines: one line each, cut with an ellipsis */
+.rg-ln { height: 22px; white-space: pre; overflow: hidden; text-overflow: ellipsis; } /* ds-ignore: Retro Glitch, approved by Sameer 2026-12-17 */
+.rg-blink { animation: rg-blink 1s steps(1) infinite; }
+@keyframes rg-blink { 50% { opacity: 0.25; } }
+.rg-in { animation: rg-in 0.25s ease-out both; }
+@keyframes rg-in { from { opacity: 0; transform: translateY(4px); } }
