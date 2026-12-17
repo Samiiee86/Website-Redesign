@@ -83,13 +83,11 @@ function PrimaryBtn({ href, children }: { href: string; children: ReactNode }) {
 
 /* ---------- hero: one primary action, the setup prompt, a demo to use ----------
 
-   - Start free trial is the one black button; Book a demo is the white one.
+   - Start free trial is the only button, with the setup bar beside it.
    - The setup bar: copy one prompt for Claude Code, Codex or Cursor, or the
      npm command (pieces/RookHero).
-   - The hero video, rebuilt as a Rook screen you can click through, on the
-     hero fold's own scene. */
-
-const HERO = "/kit/hero/agent-assurance";
+   - The hero video, rebuilt as a Rook screen you can click through: the
+     terminal on the left, the app it tests on the right, on the page ground. */
 
 function Hero() {
   return (
@@ -116,18 +114,13 @@ function Hero() {
               </span>
             </span>
           </a>
-          <a className="tm-btn tm-btn--secondary" href={DEMO}>
-            Book a demo
-          </a>
           <span className="w-full lg:ml-auto lg:w-auto lg:min-w-[520px]">
             <SetupBar />
           </span>
         </div>
-        <div className="tm-hero__stage">
-          <img className="tm-scene" src={`${HERO}/hero-bg.jpg`} alt="" />
-          <div className="tm-hero__screen !max-w-[1072px] !aspect-[1072/552] [box-shadow:var(--tm-shadow-floating-lg)]">
-            <RookDemo agent="Claude Code" />
-          </div>
+        {/* the demo on the page ground, no painted scene */}
+        <div className="mt-16 md:mt-20 [box-shadow:var(--tm-shadow-floating-lg)]">
+          <RookDemo agent="Claude Code" />
         </div>
       </div>
     </section>
