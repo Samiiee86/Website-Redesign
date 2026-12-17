@@ -40,14 +40,15 @@ import Footer from "./sections/Footer";
 import { FoldHead } from "./pieces/compare/parts";
 import MatrixTable, { type MatrixGroup } from "./pieces/compare/MatrixTable";
 import { SpecSheet, type SpecRow } from "./pieces/SpecTable";
+import { RookDemo, SetupConsole, type SetupAgent } from "./pieces/RookHero";
 
 /* Agent Assurance page (agent-assurance.html).
 
    - Shared folds, the same as on the home page: header, logo wall,
      customer stories, more reasons, FAQ with this page's questions, the
      closing enterprise call and the footer.
-   - The hero is the page's own hero fold (Web redesign/hero-folds/
-     agent-assurance): its copy, video, scene and copyable install line.
+   - The hero keeps the hero fold's copy and scene, with the setup prompt
+     console and a clickable Rook demo in place of the video.
    - Every other section starts from a kit fold, with no eyebrow labels
      over the headings: statement (what agent verification is),
      the home page's Pioneer layout (graded on evidence), the pieces library's
@@ -80,33 +81,18 @@ function PrimaryBtn({ href, children }: { href: string; children: ReactNode }) {
   );
 }
 
-/* ---------- hero: the page's hero fold, in the kit's hero-media ---------- */
+/* ---------- hero: one primary action, the setup prompt, a demo to use ----------
+
+   - Start free trial is the one black button; Book a demo is the white one.
+   - The setup console: paste one prompt into Claude Code, Codex or Cursor,
+     or run the commands in a terminal (pieces/RookHero).
+   - The hero video, rebuilt as a Rook screen you can click through, on the
+     hero fold's own scene. */
 
 const HERO = "/kit/hero/agent-assurance";
-const INSTALL = "npm install -g @testmuai/rook";
-
-function CopyInstall() {
-  const [done, setDone] = useState(false);
-  return (
-    <button
-      type="button"
-      className="tm-btn tm-btn--secondary"
-      aria-label={`Copy install command: ${INSTALL}`}
-      onClick={() => {
-        navigator.clipboard?.writeText(INSTALL).then(() => {
-          setDone(true);
-          setTimeout(() => setDone(false), 1600);
-        });
-      }}
-    >
-      <code className="font-mono text-b3">{INSTALL}</code>
-      {done ? <Check size={16} strokeWidth={1.5} aria-hidden /> : <Copy size={16} strokeWidth={1.5} aria-hidden />}
-      <span className="sr-only" aria-live="polite">{done ? "Copied" : ""}</span>
-    </button>
-  );
-}
 
 function Hero() {
+  const [agent, setAgent] = useState<SetupAgent>("Claude Code");
   return (
     <section className="tm-hero tm-hero--media">
       <div className="tm-frame tm-hero__inner">
@@ -122,8 +108,8 @@ function Hero() {
           </p>
         </div>
         <div className="tm-actions tm-hero__actions">
-          <a className="tm-btn tm-btn--primary tm-btn--arrow" href={DEMO}>
-            Book a demo
+          <a className="tm-btn tm-btn--primary tm-btn--arrow" href={TRIAL}>
+            Start free trial
             <span className="tm-chip" aria-hidden="true">
               <span>
                 <Arrow />
@@ -131,24 +117,15 @@ function Hero() {
               </span>
             </span>
           </a>
-          <CopyInstall />
+          <a className="tm-btn tm-btn--secondary" href={DEMO}>
+            Book a demo
+          </a>
         </div>
+        <SetupConsole agent={agent} setAgent={setAgent} />
         <div className="tm-hero__stage">
           <img className="tm-scene" src={`${HERO}/hero-bg.jpg`} alt="" />
-          {/* the hero fold's own frame: 1072 x 552, the videos' ratio (the kit draws 1000 x 552 and trims the sides) */}
-          <div className="tm-hero__screen !max-w-[1072px] !aspect-[1072/552]">
-            <video
-              autoPlay
-              muted
-              loop
-              playsInline
-              preload="auto"
-              poster={`${HERO}/aa-demo-poster.jpg`}
-              aria-label="Product demo: the Rook CLI generates and runs assurance scenarios against an agent, then reports results"
-            >
-              <source src={`${HERO}/aa-demo.webm`} type="video/webm" />
-              <source src={`${HERO}/aa-demo.mp4`} type="video/mp4" />
-            </video>
+          <div className="tm-hero__screen !max-w-[1072px] !aspect-[1072/552] !bg-[var(--tm-bg-inverse)] [box-shadow:var(--tm-shadow-floating-lg)]">
+            <RookDemo agent={agent} />
           </div>
         </div>
       </div>
