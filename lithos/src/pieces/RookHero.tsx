@@ -69,7 +69,7 @@ export function useCopied() {
 /* one white field, nothing boxed inside it: two words to switch, a hairline,
    the line, and Copy */
 export function SetupBar({ size = "md" }: { size?: "md" | "lg" }) {
-  const [tab, setTab] = useState<"prompt" | "npm">("prompt");
+  const [tab, setTab] = useState<"prompt" | "npm">("npm");
   const { done, copy } = useCopied();
   const lg = size === "lg";
   return (
@@ -77,8 +77,8 @@ export function SetupBar({ size = "md" }: { size?: "md" | "lg" }) {
       <span className="flex flex-none items-center gap-3" role="tablist" aria-label="Set up Rook with">
         {(
           [
-            ["prompt", "Prompt"],
             ["npm", "npm"],
+            ["prompt", "Prompt"],
           ] as const
         ).map(([k, label]) => (
           <button

@@ -40,7 +40,7 @@ import Footer from "./sections/Footer";
 import { FoldHead } from "./pieces/compare/parts";
 import MatrixTable, { type MatrixGroup } from "./pieces/compare/MatrixTable";
 import { SpecSheet, type SpecRow } from "./pieces/SpecTable";
-import { INSTALL, PROMPT, RookDemo, SetupBar, useCopied, type DemoView } from "./pieces/RookHero";
+import { RookDemo, SetupBar } from "./pieces/RookHero";
 
 /* Agent Assurance page (agent-assurance.html).
 
@@ -113,16 +113,9 @@ const TrialBtn = () => (
    button, then the page's painted scene with the demo in its middle. One
    control picks the film and what Copy gives you (the npm command for
    Terminal, the setup prompt for the coding agents). */
-/* Two choices, as on Kane CLI: In terminal, or Agent mode (a coding agent
-   such as Claude Code reads Rook's agents.md and runs Rook for you). The
-   switch and Copy sit together in one white pill inside the scene, over the
-   demo. */
-type StageView = "term" | "agents";
+/* The setup bar (npm first, then the prompt) sits inside the scene over
+   the demo; the demo keeps its own In terminal / Agent mode tabs in its bar. */
 function StageHero() {
-  const [view, setView] = useState<StageView>("term");
-  const { done, copy } = useCopied();
-  const term = view === "term";
-  const demoView: DemoView = term ? "term" : "Claude Code";
   return (
     <section className="tm-hero tm-hero--media">
       <div className="tm-frame tm-hero__inner">
@@ -139,50 +132,22 @@ function StageHero() {
         </div>
         <div className="tm-actions tm-hero__actions flex-wrap items-center">
           <TrialBtn />
-          <a className="tm-btn tm-btn--ghost" href={`${SITE}/support/docs/agent-assurance-quickstart/`}>
+          <a className="tm-link" href={`${SITE}/support/docs/agent-assurance-quickstart/`}>
             Read docs
+            <span className="tm-arw" aria-hidden="true">
+              <Arrow />
+              <Arrow />
+            </span>
           </a>
         </div>
         <div className="tm-hero__stage">
           <img className="tm-scene" src="/kit/hero/agent-assurance/hero-bg.jpg" alt="" />
           <div className="relative z-[1] flex w-full max-w-[1072px] flex-col items-center gap-6">
-            <div className="pill flex max-w-full items-center justify-center gap-1 rounded-full bg-surface p-1 [box-shadow:var(--tm-shadow-floating-sm)]">
-              <div role="tablist" aria-label="Run Rook from" className="flex items-center gap-1">
-                {(
-                  [
-                    ["term", "Terminal"],
-                    ["agents", "Agent mode"],
-                  ] as const
-                ).map(([v, label]) => (
-                  <button
-                    key={v}
-                    type="button"
-                    role="tab"
-                    aria-selected={view === v}
-                    onClick={() => setView(v)}
-                    className={`pill flex h-10 items-center gap-2 whitespace-nowrap rounded-full px-3 text-b3 transition-colors sm:px-4 ${
-                      view === v ? "bg-[var(--tm-bg-muted)] font-medium text-foreground" : "text-muted-foreground hover:text-foreground"
-                    }`}
-                  >
-                    {v === "term" ? <SquareTerminal size={16} strokeWidth={1.5} aria-hidden /> : <Bot size={16} strokeWidth={1.5} aria-hidden />}
-                    {v === "term" ? "In terminal" : label}
-                  </button>
-                ))}
-              </div>
-              <span className="mx-2 hidden h-5 w-px bg-[var(--tm-border-default)] sm:block" aria-hidden />
-              <button
-                type="button"
-                onClick={() => copy(term ? INSTALL : PROMPT)}
-                className="pill flex h-10 items-center gap-2 whitespace-nowrap rounded-full px-3 text-b3 font-medium sm:px-4 text-foreground transition-colors hover:bg-[var(--tm-bg-fill)]"
-                aria-label={term ? "Copy the install command" : "Copy the setup prompt for Claude Code, Codex or Cursor"}
-              >
-                {done ? <Check size={16} strokeWidth={1.5} aria-hidden /> : <Copy size={16} strokeWidth={1.5} aria-hidden />}
-                {done ? "Copied" : <><span className="sm:hidden">Copy</span><span className="hidden sm:inline">{term ? "Copy npm install" : "Copy setup prompt"}</span></>}
-                <span className="sr-only" aria-live="polite">{done ? "Copied" : ""}</span>
-              </button>
-            </div>
+            <span className="w-full max-w-[600px] [box-shadow:var(--tm-shadow-floating-sm)]">
+              <SetupBar />
+            </span>
             <div className="w-full [box-shadow:var(--tm-shadow-floating-lg)]">
-              <RookDemo agent="Claude Code" view={demoView} />
+              <RookDemo agent="Claude Code" />
             </div>
           </div>
         </div>
@@ -217,7 +182,7 @@ function Hero() {
         ) : (
           <div className="tm-actions tm-hero__actions flex-wrap items-center">
             <TrialBtn />
-            <span className="w-full sm:w-[520px]">
+            <span className="w-full sm:w-[600px]">
               <SetupBar />
             </span>
           </div>
