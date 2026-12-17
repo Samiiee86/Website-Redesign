@@ -125,7 +125,7 @@ function Hero() {
         </div>
         <div className="tm-hero__stage">
           <img className="tm-scene" src={`${HERO}/hero-bg.jpg`} alt="" />
-          <div className="tm-hero__screen !max-w-[1072px] !aspect-[1072/552] !bg-[var(--tm-bg-inverse)] [box-shadow:var(--tm-shadow-floating-lg)]">
+          <div className="tm-hero__screen !max-w-[1072px] !aspect-[1072/552] [box-shadow:var(--tm-shadow-floating-lg)]">
             <RookDemo agent="Claude Code" />
           </div>
         </div>

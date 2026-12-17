@@ -23,8 +23,8 @@ import { Fit } from "./Screens";
    - SetupBar: the way in, as small as Kane CLI's install box: copy the
      setup prompt for Claude Code, Codex or Cursor, or the npm command.
    - RookDemo: the hero video rebuilt as a screen you can use, in the Rook
-     TUI's own look (dark screen, amber prompts, the ROOK status bar) and the
-     page's white glitch cards. It plays on its own; click a phase, switch to
+     TUI's layout (orange prompts, the ROOK status bar) on a light, white
+     screen, with the page's white glitch cards. It plays on its own; click a phase, switch to
      the coding agent, approve the run or replay it. */
 
 
@@ -68,9 +68,9 @@ const PROMPT = `Set up Rook so you can test the AI agents I build, for me.
 
 const INSTALL = "npm install -g @testmuai/rook@latest";
 
-const D_LINE = "border-[var(--tm-bg-inverse-muted)]";
-const D_MUTED = "text-[var(--tm-fg-inverse-muted)]";
-const D_AMBER = "text-[var(--tm-orange-300)]";
+const D_LINE = "border-[var(--tm-border-muted)]";
+const D_MUTED = "text-[var(--tm-fg-subtle)]";
+const D_AMBER = "text-[var(--tm-orange-500)]";
 
 function useCopied() {
   const [done, setDone] = useState(false);
@@ -166,10 +166,10 @@ function Wordmark({ px }: { px: number }) {
 
 /* ---------- the demo ---------- */
 
-const T_FG = "text-[var(--tm-fg-inverse)]";
-const T_CYAN = "text-[var(--tm-blue-300)]";
-const T_FAIL = "text-[var(--tm-red-300)]";
-const T_PASS = "text-[var(--tm-green-300)]";
+const T_FG = "text-[var(--tm-fg-default)]";
+const T_CYAN = "text-[var(--tm-fg-muted)]";
+const T_FAIL = "text-[var(--tm-fg-error)]";
+const T_PASS = "text-[var(--tm-fg-success)]";
 
 const Ln = ({ k, children, className = "" }: { k?: ReactNode; children?: ReactNode; className?: string }) => (
   <p className={`flex min-w-0 gap-4 whitespace-pre ${className}`}>
@@ -302,7 +302,7 @@ const PHASES = [
 const askLines = (agent: SetupAgent) => [
   <div className="flex items-start gap-3">
     <span className={D_MUTED}>›</span>
-    <span className="bg-[var(--tm-bg-inverse-muted)] px-3 py-1">Test my triage agent for false P1s before I ship.</span>
+    <span className="bg-[var(--tm-bg-fill)] px-3 py-1">Test my triage agent for false P1s before I ship.</span>
   </div>,
   <div className="flex items-start gap-3">
     <span className={D_AMBER}>●</span>
@@ -363,7 +363,7 @@ function VerdictCards() {
       </div>
       <span className="flex h-6 flex-col items-center">
         <Dot />
-        <span className="w-px flex-1 bg-[var(--tm-fg-inverse-muted)]" />
+        <span className="w-px flex-1 bg-[var(--tm-fg-default)]" />
         <Dot />
       </span>
       <div className={`${CARD} w-full justify-between`}>
@@ -447,14 +447,14 @@ function Screen({ agent }: { agent: SetupAgent }) {
   return (
     <div
       ref={root}
-      className={`relative flex h-[552px] w-[1072px] flex-col overflow-hidden border ${D_LINE} bg-[var(--tm-bg-inverse)] font-mono text-b3 ${T_FG} [&_p]:font-mono [&_span]:font-mono`}
+      className={`relative flex h-[552px] w-[1072px] flex-col overflow-hidden border ${D_LINE} bg-surface font-mono text-b3 ${T_FG} [&_p]:font-mono [&_span]:font-mono`}
     >
       {/* window bar: path, the two ways to run it, replay */}
       <div className={`grid h-12 flex-none grid-cols-[1fr_auto_1fr] items-center border-b ${D_LINE} px-4`}>
         <span className={`flex items-center gap-3 text-b4 ${D_MUTED}`}>
           <span className="flex gap-1.5">
             {[0, 1, 2].map((i) => (
-              <span key={i} className="size-2.5 rounded-full bg-[var(--tm-bg-inverse-muted)]" />
+              <span key={i} className="size-2.5 rounded-full bg-[var(--tm-border-default)]" />
             ))}
           </span>
           ~/support/ticket-triage
@@ -473,7 +473,7 @@ function Screen({ agent }: { agent: SetupAgent }) {
               aria-selected={mode === m}
               onClick={() => mode !== m && switchMode(m)}
               className={`button flex h-8 items-center gap-2 rounded px-3 !font-sans text-b4 font-medium transition-colors ${
-                mode === m ? "bg-[var(--tm-bg-inverse-muted)] text-[var(--tm-fg-inverse)]" : `${D_MUTED} hover:text-[var(--tm-fg-inverse)]`
+                mode === m ? "bg-[var(--tm-bg-muted)] text-foreground" : `${D_MUTED} hover:text-foreground`
               }`}
             >
               {m === "term" ? <SquareTerminal size={16} strokeWidth={1.5} aria-hidden /> : <AgentMark name={agent} />}
@@ -482,7 +482,7 @@ function Screen({ agent }: { agent: SetupAgent }) {
           ))}
         </span>
         <span className="flex justify-end">
-          <button type="button" onClick={replay} className={`button flex h-8 items-center gap-2 rounded px-3 !font-sans text-b4 ${D_MUTED} hover:text-[var(--tm-fg-inverse)]`}>
+          <button type="button" onClick={replay} className={`button flex h-8 items-center gap-2 rounded px-3 !font-sans text-b4 ${D_MUTED} hover:text-foreground`}>
             <RotateCw size={16} strokeWidth={1.5} aria-hidden />
             Replay
           </button>
@@ -505,7 +505,7 @@ function Screen({ agent }: { agent: SetupAgent }) {
                   }}
                   aria-current={i === phase ? "step" : undefined}
                   className={`button flex items-start gap-3 border-r ${D_LINE} px-5 py-3 text-left transition-colors last:border-r-0 ${
-                    i === phase ? "bg-[var(--tm-bg-inverse-muted)]" : "hover:bg-[var(--tm-bg-inverse-muted)]"
+                    i === phase ? "bg-[var(--tm-bg-fill)]" : "hover:bg-[var(--tm-bg-fill)]"
                   }`}
                 >
                   <p.icon size={16} strokeWidth={1.5} className={`mt-0.5 flex-none ${state === "off" ? D_MUTED : D_AMBER}`} aria-hidden />
@@ -571,10 +571,10 @@ function Screen({ agent }: { agent: SetupAgent }) {
             ))}
             {ok === null ? (
               <div className="ml-6 flex gap-2">
-                <button type="button" onClick={() => decide(true)} className="tm-btn tm-btn--secondary !h-10 !font-sans">
+                <button type="button" onClick={() => decide(true)} className="tm-btn tm-btn--primary !h-10 !font-sans">
                   Approve · 10 credits
                 </button>
-                <button type="button" onClick={() => decide(false)} className={`button h-10 rounded-md bg-[var(--tm-bg-inverse-muted)] px-4 !font-sans text-b3 ${D_MUTED} hover:text-[var(--tm-fg-inverse)]`}>
+                <button type="button" onClick={() => decide(false)} className={`button h-10 rounded-md bg-[var(--tm-bg-muted)] px-4 !font-sans text-b3 ${D_MUTED} hover:text-foreground`}>
                   Not now
                 </button>
               </div>
@@ -600,11 +600,11 @@ function Screen({ agent }: { agent: SetupAgent }) {
 
       {/* the input line and the ROOK status bar */}
       <div className={`flex h-11 flex-none items-center gap-3 border-t ${D_LINE} px-5 text-b4 ${D_MUTED}`}>
-        <span className="inline-block h-4 w-2 animate-pulse bg-[var(--tm-orange-300)]" />
+        <span className="inline-block h-4 w-2 animate-pulse bg-[var(--tm-orange-400)]" />
         <span className={mode === "term" && phase >= 0 ? T_FG : ""}>{input}</span>
         <span className="opacity-60">{mode === "term" ? "tab to complete" : "enter to send"}</span>
       </div>
-      <div className={`flex h-8 flex-none items-center gap-3 text-b4 ${D_MUTED}`}>
+      <div className={`flex h-8 flex-none items-center gap-3 border-t ${D_LINE} bg-[var(--tm-bg-fill)] text-b4 ${D_MUTED}`}>
         <span className="flex h-full items-center gap-2 bg-[var(--tm-orange-300)] px-3 font-medium text-[var(--tm-fg-default)]">
           <Pixels rows={ROOK_ICON} px={1} />
           ROOK
