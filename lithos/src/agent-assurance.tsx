@@ -83,16 +83,16 @@ function PrimaryBtn({ href, children }: { href: string; children: ReactNode }) {
 
 /* ---------- hero ----------
 
-   - Heading left, promise right, as the kit's media hero.
-   - Start free trial (the one primary action) and Read docs as a text link;
-     the setup card on the right (npm or the setup prompt, and Copy).
+   - The kit's centred hero: heading, promise, then Start free trial (the one
+     primary action) with Read docs as a text link, and under them the setup
+     card (npm or the setup prompt, and Copy).
    - The hero video rebuilt in Retro Glitch (pieces/RookHero), large on the
      page's own painted scene. It plays on its own; its bar has the one
      switch, In terminal / Agent mode. */
 
 function Hero() {
   return (
-    <section className="tm-hero tm-hero--media">
+    <section className="tm-hero tm-hero--center">
       <div className="tm-frame tm-hero__inner">
         <div className="tm-hero__top">
           <h1>
@@ -105,8 +105,8 @@ function Hero() {
             better agents with complete assurance.
           </p>
         </div>
-        <div className="tm-hero__actions flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
-          <div className="tm-actions flex-wrap items-center">
+        <div className="tm-hero__actions flex flex-col items-center gap-12">
+          <div className="tm-actions flex-wrap items-center justify-center gap-6">
             <a className="tm-btn tm-btn--primary tm-btn--arrow" href={TRIAL}>
               Start free trial
               <span className="tm-chip" aria-hidden="true">
@@ -124,11 +124,11 @@ function Hero() {
               </span>
             </a>
           </div>
-          <div className="w-full lg:w-[440px]">
+          <div className="w-full max-w-[600px]">
             <SetupCard />
           </div>
         </div>
-        <div className="tm-hero__stage !min-h-0 !p-4 md:!p-6 lg:!p-10">
+        <div className="tm-hero__stage !mt-20 !min-h-0 !p-4 md:!p-6 lg:!p-10">
           <img className="tm-scene" src="/kit/hero/agent-assurance/hero-bg.jpg" alt="" />
           <div className="relative z-[1] w-full [box-shadow:var(--tm-shadow-floating-lg)]">
             <RookDemo agent="Claude Code" />

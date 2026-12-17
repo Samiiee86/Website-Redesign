@@ -93,7 +93,7 @@ export function SetupCard() {
               aria-selected={tab === k}
               onClick={() => setTab(k)}
               className={`button h-8 rounded-md px-3 font-mono text-b4 transition-colors ${
-                tab === k ? "bg-[var(--tm-bg-inverse)] text-[var(--tm-fg-inverse)]" : "text-muted-foreground hover:text-foreground"
+                tab === k ? "border border-border bg-surface text-foreground" : "border border-transparent text-muted-foreground hover:text-foreground"
               }`}
             >
               {label}
@@ -118,7 +118,7 @@ export function SetupCard() {
           <span className="sr-only" aria-live="polite">{done ? "Copied" : ""}</span>
         </button>
       </div>
-      <ol className={`flex flex-col gap-1 px-4 py-4 font-mono text-b4 ${npm ? "" : "[mask-image:linear-gradient(to_bottom,black_55%,transparent)]"}`}>
+      <ol className={`flex flex-col gap-1 px-5 py-5 text-left font-mono text-b3 ${npm ? "" : "[mask-image:linear-gradient(to_bottom,black_55%,transparent)]"}`}>
         {lines.map((l, i) => (
           <li key={i} className="flex gap-4">
             <span className="w-4 flex-none text-right font-mono text-[var(--tm-fg-subtle)]">{npm ? "$" : i + 1}</span>
