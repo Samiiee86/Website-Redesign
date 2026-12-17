@@ -40,7 +40,7 @@ import Footer from "./sections/Footer";
 import { FoldHead } from "./pieces/compare/parts";
 import MatrixTable, { type MatrixGroup } from "./pieces/compare/MatrixTable";
 import { SpecSheet, type SpecRow } from "./pieces/SpecTable";
-import { RookDemo, SetupBar } from "./pieces/RookHero";
+import { RookDemo, SetupCard } from "./pieces/RookHero";
 
 /* Agent Assurance page (agent-assurance.html).
 
@@ -81,41 +81,16 @@ function PrimaryBtn({ href, children }: { href: string; children: ReactNode }) {
   );
 }
 
-/* ---------- hero: one primary action, the setup prompt, a demo to use ----------
+/* ---------- hero ----------
 
-   - Start free trial is the only button, with the setup bar beside it.
-   - The setup bar: copy one prompt for Claude Code, Codex or Cursor, or the
-     npm command (pieces/RookHero).
-   - The hero video, rebuilt as a Rook screen you can click through: the
-     terminal on the left, the app it tests on the right, on the page ground. */
+   - Heading left, promise right, as the kit's media hero.
+   - Start free trial (the one primary action) and Read docs as a text link;
+     the setup card on the right (npm or the setup prompt, and Copy).
+   - The hero video rebuilt in Retro Glitch (pieces/RookHero), large on the
+     page's own painted scene. It plays on its own; its bar has the one
+     switch, In terminal / Agent mode. */
 
-/* Two hero layouts. agent-assurance.html: heading left, promise right, the
-   button with the setup bar beside it. agent-assurance-center.html (body
-   data-hero="center"): the kit's centred hero, like Kane CLI's live page,
-   with the setup bar large in the middle and the button under it. */
-const HERO_LAYOUT = typeof document !== "undefined" ? document.body.dataset.hero : undefined;
-const CENTER = HERO_LAYOUT === "center";
-
-const TrialBtn = () => (
-  <a className="tm-btn tm-btn--primary tm-btn--arrow" href={TRIAL}>
-    Start free trial
-    <span className="tm-chip" aria-hidden="true">
-      <span>
-        <Arrow />
-        <Arrow />
-      </span>
-    </span>
-  </a>
-);
-
-/* The third layout, agent-assurance-stage.html (body data-hero="stage"),
-   in the way of ElevenLabs' connector hero: heading left, promise right, the
-   button, then the page's painted scene with the demo in its middle. One
-   control picks the film and what Copy gives you (the npm command for
-   Terminal, the setup prompt for the coding agents). */
-/* The setup bar (npm first, then the prompt) sits inside the scene over
-   the demo; the demo keeps its own In terminal / Agent mode tabs in its bar. */
-function StageHero() {
+function Hero() {
   return (
     <section className="tm-hero tm-hero--media">
       <div className="tm-frame tm-hero__inner">
@@ -130,66 +105,34 @@ function StageHero() {
             better agents with complete assurance.
           </p>
         </div>
-        <div className="tm-actions tm-hero__actions flex-wrap items-center">
-          <TrialBtn />
-          <a className="tm-link" href={`${SITE}/support/docs/agent-assurance-quickstart/`}>
-            Read docs
-            <span className="tm-arw" aria-hidden="true">
-              <Arrow />
-              <Arrow />
-            </span>
-          </a>
+        <div className="tm-hero__actions flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
+          <div className="tm-actions flex-wrap items-center">
+            <a className="tm-btn tm-btn--primary tm-btn--arrow" href={TRIAL}>
+              Start free trial
+              <span className="tm-chip" aria-hidden="true">
+                <span>
+                  <Arrow />
+                  <Arrow />
+                </span>
+              </span>
+            </a>
+            <a className="tm-link" href={`${SITE}/support/docs/agent-assurance-quickstart/`}>
+              Read docs
+              <span className="tm-arw" aria-hidden="true">
+                <Arrow />
+                <Arrow />
+              </span>
+            </a>
+          </div>
+          <div className="w-full lg:w-[440px]">
+            <SetupCard />
+          </div>
         </div>
-        <div className="tm-hero__stage">
+        <div className="tm-hero__stage !min-h-0 !p-4 md:!p-6 lg:!p-10">
           <img className="tm-scene" src="/kit/hero/agent-assurance/hero-bg.jpg" alt="" />
-          <div className="relative z-[1] flex w-full max-w-[1072px] flex-col items-center gap-6">
-            <span className="w-full max-w-[600px] [box-shadow:var(--tm-shadow-floating-sm)]">
-              <SetupBar />
-            </span>
-            <div className="w-full [box-shadow:var(--tm-shadow-floating-lg)]">
-              <RookDemo agent="Claude Code" />
-            </div>
+          <div className="relative z-[1] w-full [box-shadow:var(--tm-shadow-floating-lg)]">
+            <RookDemo agent="Claude Code" />
           </div>
-        </div>
-      </div>
-    </section>
-  );
-}
-
-function Hero() {
-  if (HERO_LAYOUT === "stage") return <StageHero />;
-  return (
-    <section className={`tm-hero ${CENTER ? "tm-hero--center" : "tm-hero--media"}`}>
-      <div className="tm-frame tm-hero__inner">
-        <div className="tm-hero__top">
-          <h1>
-            <span className="tm-nowrap block">AI agent assurance for</span>
-            <span className="tm-nowrap block">your agent deployments</span>
-          </h1>
-          <p className="tm-hero__promise">
-            Test how your agents actually behave across workflows, tools, and
-            actions. Catch failures and vulnerabilities before they ship. Build
-            better agents with complete assurance.
-          </p>
-        </div>
-        {CENTER ? (
-          <div className="mt-10 flex flex-col items-center gap-6">
-            <span className="w-full max-w-[720px]">
-              <SetupBar size="lg" />
-            </span>
-            <TrialBtn />
-          </div>
-        ) : (
-          <div className="tm-actions tm-hero__actions flex-wrap items-center">
-            <TrialBtn />
-            <span className="w-full sm:w-[600px]">
-              <SetupBar />
-            </span>
-          </div>
-        )}
-        {/* the hero video, rebuilt in Retro Glitch: it plays on its own; the only control switches terminal / coding agent */}
-        <div className="mt-16 md:mt-20 [box-shadow:var(--tm-shadow-floating-lg)]">
-          <RookDemo agent="Claude Code" />
         </div>
       </div>
     </section>
