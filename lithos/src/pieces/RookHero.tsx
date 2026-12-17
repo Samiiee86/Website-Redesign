@@ -90,7 +90,7 @@ export function SetupCard() {
               role="tab"
               aria-selected={tab === k}
               onClick={() => setTab(k)}
-              className={`tab px-4 text-b3 font-medium transition-colors ${
+              className={`tab px-4 text-b3 font-medium transition-colors focus:outline-none focus-visible:outline focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-[var(--tm-fg-link)] ${
                 tab === k ? "text-foreground [box-shadow:inset_0_-2px_0_var(--tm-border-emphasis)]" : "text-muted-foreground hover:text-foreground"
               }`}
             >
@@ -98,13 +98,11 @@ export function SetupCard() {
             </button>
           ))}
         </div>
-        {!npm && (
-          <span className="ml-2 hidden items-center gap-1 text-foreground sm:flex" title="For Claude Code, Codex or Cursor">
-            {SETUP_AGENTS.map((a) => (
-              <AgentMark key={a} name={a} size={16} />
-            ))}
-          </span>
-        )}
+        <span className="ml-2 hidden items-center gap-1 text-foreground sm:flex" title="The prompt works in Claude Code, Codex or Cursor">
+          {SETUP_AGENTS.map((a) => (
+            <AgentMark key={a} name={a} size={16} />
+          ))}
+        </span>
         <button
           type="button"
           onClick={() => copy(npm ? INSTALL : PROMPT)}
@@ -333,7 +331,7 @@ const TERM: Line[] = [
   { t: TR + 4.3, n: worked("Worked for 36s · 5.70 credits") },
   { t: TU, n: "", gap: true },
   { t: TU, n: cmd("/ui") },
-  { t: TU + 0.3, n: dot("https://rook.testmuai.com · agents · features · scenarios · runs · evidence") },
+  { t: TU + 0.3, n: dot("https://rook.lambdatest.com · agents · features · scenarios · runs · evidence") },
 ];
 const TERM_TYPE: [number, number, string][] = [
   [1.3, TE, "/explore ."],
@@ -444,7 +442,7 @@ const agentFilm = (agent: SetupAgent): Line[] => [
     n: (
       <span>
         {"   "}
-        <span className={c.m}>Evidence</span> <span className={c.cy}>rook.testmuai.com/runs/2026-10-16T11-45-29Z</span>
+        <span className={c.m}>Evidence</span> <span className={c.cy}>rook.lambdatest.com/runs/2026-10-16T11-45-29Z</span>
       </span>
     ),
   },
@@ -783,7 +781,7 @@ function Screen({ agent: own, view }: { agent: SetupAgent; view?: DemoView }) {
             </button>
           ))}
         </span>
-        <span className="rg-t14 rg-mono ml-auto text-[var(--rg-muted)]">rook.testmuai.com</span>
+        <span className="rg-t14 rg-mono ml-auto text-[var(--rg-muted)]">rook.lambdatest.com</span>
       </div>}
 
       {/* the terminal and the web app, side by side, a single line between them */}

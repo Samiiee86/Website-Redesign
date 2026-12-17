@@ -84,7 +84,7 @@ function PrimaryBtn({ href, children }: { href: string; children: ReactNode }) {
 /* ---------- hero ----------
 
    - Heading left, promise right (the kit's media hero), then Start free
-     trial and Read docs, and under them the setup box laid out like Kane
+     trial, and under it the setup box laid out like Kane
      CLI's (npm or the setup prompt, and Copy), light, not black.
    - The hero video rebuilt in Retro Glitch (pieces/RookHero), large on the
      page's own painted scene. It plays on its own; its bar has the one
@@ -115,9 +115,6 @@ function Hero() {
                   <Arrow />
                 </span>
               </span>
-            </a>
-            <a className="tm-btn tm-btn--secondary" href={`${SITE}/support/docs/agent-assurance-quickstart/`}>
-              Read docs
             </a>
           </div>
           <div className="w-full max-w-[600px]">
