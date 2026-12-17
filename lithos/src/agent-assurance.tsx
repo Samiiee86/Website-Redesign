@@ -40,7 +40,7 @@ import Footer from "./sections/Footer";
 import { FoldHead } from "./pieces/compare/parts";
 import MatrixTable, { type MatrixGroup } from "./pieces/compare/MatrixTable";
 import { SpecSheet, type SpecRow } from "./pieces/SpecTable";
-import { RookDemo, SetupBar } from "./pieces/RookHero";
+import { AgentMark, INSTALL, PROMPT, RookDemo, SetupBar, useCopied, type DemoView } from "./pieces/RookHero";
 
 /* Agent Assurance page (agent-assurance.html).
 
@@ -93,7 +93,8 @@ function PrimaryBtn({ href, children }: { href: string; children: ReactNode }) {
    button with the setup bar beside it. agent-assurance-center.html (body
    data-hero="center"): the kit's centred hero, like Kane CLI's live page,
    with the setup bar large in the middle and the button under it. */
-const CENTER = typeof document !== "undefined" && document.body.dataset.hero === "center";
+const HERO_LAYOUT = typeof document !== "undefined" ? document.body.dataset.hero : undefined;
+const CENTER = HERO_LAYOUT === "center";
 
 const TrialBtn = () => (
   <a className="tm-btn tm-btn--primary tm-btn--arrow" href={TRIAL}>
@@ -107,7 +108,84 @@ const TrialBtn = () => (
   </a>
 );
 
+/* The third layout, agent-assurance-stage.html (body data-hero="stage"),
+   in the way of ElevenLabs' connector hero: heading left, promise right, the
+   button, then one row of tabs (Terminal, Claude Code, Codex, Cursor) over
+   the page's painted scene with the demo in its middle. The row is the only
+   control: it picks the film and what Copy gives you (the npm command for
+   Terminal, the setup prompt for a coding agent), so the setup bar and the
+   demo's own tabs are no longer two separate things. */
+const VIEWS: [DemoView, string][] = [
+  ["term", "Terminal"],
+  ["Claude Code", "Claude Code"],
+  ["Codex", "Codex"],
+  ["Cursor", "Cursor"],
+];
+function StageHero() {
+  const [view, setView] = useState<DemoView>("term");
+  const { done, copy } = useCopied();
+  const term = view === "term";
+  return (
+    <section className="tm-hero tm-hero--media">
+      <div className="tm-frame tm-hero__inner">
+        <div className="tm-hero__top">
+          <h1>
+            <span className="tm-nowrap block">AI agent assurance for</span>
+            <span className="tm-nowrap block">your agent deployments</span>
+          </h1>
+          <p className="tm-hero__promise">
+            Test how your agents actually behave across workflows, tools, and
+            actions. Catch failures and vulnerabilities before they ship. Build
+            better agents with complete assurance.
+          </p>
+        </div>
+        <div className="tm-actions tm-hero__actions">
+          <TrialBtn />
+        </div>
+        <div className="mt-16 flex flex-wrap items-center gap-4">
+          <div role="tablist" aria-label="Run Rook from" className="flex flex-wrap items-center gap-1">
+            {VIEWS.map(([v, label]) => (
+              <button
+                key={v}
+                type="button"
+                role="tab"
+                aria-selected={view === v}
+                onClick={() => setView(v)}
+                className={`pill flex h-10 items-center gap-2 rounded-full border px-4 text-b3 transition-colors ${
+                  view === v
+                    ? "border-border bg-surface font-medium text-foreground [box-shadow:var(--tm-shadow-resting-xs)]"
+                    : "border-transparent text-muted-foreground hover:text-foreground"
+                }`}
+              >
+                {v === "term" ? <SquareTerminal size={16} strokeWidth={1.5} aria-hidden /> : <AgentMark name={v} size={16} />}
+                {label}
+              </button>
+            ))}
+          </div>
+          <button
+            type="button"
+            onClick={() => copy(term ? INSTALL : PROMPT)}
+            className="tm-btn tm-btn--secondary ml-auto gap-2"
+            aria-label={term ? "Copy the install command" : `Copy the setup prompt for ${view}`}
+          >
+            {done ? <Check size={16} strokeWidth={1.5} aria-hidden /> : <Copy size={16} strokeWidth={1.5} aria-hidden />}
+            {done ? "Copied" : term ? "Copy npm install" : "Copy setup prompt"}
+            <span className="sr-only" aria-live="polite">{done ? "Copied" : ""}</span>
+          </button>
+        </div>
+        <div className="tm-hero__stage !mt-4">
+          <img className="tm-scene" src="/kit/hero/agent-assurance/hero-bg.jpg" alt="" />
+          <div className="relative z-[1] w-full max-w-[1072px] [box-shadow:var(--tm-shadow-floating-lg)]">
+            <RookDemo agent="Claude Code" view={view} />
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
 function Hero() {
+  if (HERO_LAYOUT === "stage") return <StageHero />;
   return (
     <section className={`tm-hero ${CENTER ? "tm-hero--center" : "tm-hero--media"}`}>
       <div className="tm-frame tm-hero__inner">

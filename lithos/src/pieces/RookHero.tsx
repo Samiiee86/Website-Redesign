@@ -38,7 +38,7 @@ export function AgentMark({ name, size = 16 }: { name: string; size?: number }) 
 
 /* ---------- the setup bar ---------- */
 
-const PROMPT = `Set up Rook so you can test the AI agents I build, for me.
+export const PROMPT = `Set up Rook so you can test the AI agents I build, for me.
 
 1. If \`rook --version\` fails, install it: npm install -g @testmuai/rook@latest
 2. Install the Rook skill for your coding agent: npx @testmuai/rook-skill
@@ -54,9 +54,9 @@ const PROMPT = `Set up Rook so you can test the AI agents I build, for me.
    Rook (say what it will cost first) and give me the verdict and the run's
    evidence path.`;
 
-const INSTALL = "npm install -g @testmuai/rook@latest";
+export const INSTALL = "npm install -g @testmuai/rook@latest";
 
-function useCopied() {
+export function useCopied() {
   const [done, setDone] = useState(false);
   const copy = (text: string) =>
     navigator.clipboard?.writeText(text).then(() => {
@@ -680,13 +680,22 @@ type Mode = "term" | "agent";
 const W = 1232;
 const H = 640;
 
-function Screen({ agent }: { agent: SetupAgent }) {
+/* `view` lets the page drive the film from outside (the stage version's tab
+   row); then the screen hides its own bar. */
+export type DemoView = "term" | SetupAgent;
+function Screen({ agent: own, view }: { agent: SetupAgent; view?: DemoView }) {
   const root = useRef<HTMLDivElement>(null);
   const scroll = useRef<HTMLDivElement>(null);
   const inView = useInView(root, { amount: 0.3 });
   const reduce = useReducedMotion();
-  const [mode, setMode] = useState<Mode>("term");
+  const [ownMode, setMode] = useState<Mode>("term");
   const [t, setT] = useState(0);
+  const mode: Mode = view ? (view === "term" ? "term" : "agent") : ownMode;
+  const agent: SetupAgent = view && view !== "term" ? view : own;
+  const bar = !view;
+
+  /* a new film starts from the beginning */
+  useEffect(() => setT(0), [view]);
 
   const film = mode === "term" ? TERM : agentFilm(agent);
   const end = mode === "term" ? TERM_END : AGENT_END;
@@ -717,9 +726,9 @@ function Screen({ agent }: { agent: SetupAgent }) {
   const credits = (40978 - used).toLocaleString("en-US", { maximumFractionDigits: 0 });
 
   return (
-    <div ref={root} style={{ width: W, height: H }} className="rg rg-sans flex flex-col overflow-hidden border border-[var(--rg-border)] bg-white text-[var(--rg-ink)]">
-      {/* the bar: the one control */}
-      <div className="flex h-11 flex-none items-center gap-4 border-b border-[var(--rg-border)] bg-[var(--rg-tint)] px-3">
+    <div ref={root} style={{ width: W, height: bar ? H : H - 44 }} className="rg rg-sans flex flex-col overflow-hidden border border-[var(--rg-border)] bg-white text-[var(--rg-ink)]">
+      {/* the bar: the one control (hidden when the page drives the film) */}
+      {bar && <div className="flex h-11 flex-none items-center gap-4 border-b border-[var(--rg-border)] bg-[var(--rg-tint)] px-3">
         <span role="tablist" aria-label="Watch Rook" className="rg-t12 flex items-center gap-1">
           {(
             [
@@ -745,7 +754,7 @@ function Screen({ agent }: { agent: SetupAgent }) {
           ))}
         </span>
         <span className="rg-t12 rg-mono ml-auto text-[var(--rg-muted)]">rook.testmuai.com</span>
-      </div>
+      </div>}
 
       {/* the terminal and the web app, side by side, a single line between them */}
       <div className="grid min-h-0 flex-1 grid-cols-[minmax(0,1.1fr)_minmax(0,1fr)]">
@@ -799,10 +808,10 @@ function Screen({ agent }: { agent: SetupAgent }) {
   );
 }
 
-export function RookDemo({ agent }: { agent: SetupAgent }) {
+export function RookDemo({ agent, view }: { agent: SetupAgent; view?: DemoView }) {
   return (
-    <Fit w={W} h={H}>
-      <Screen agent={agent} />
+    <Fit w={W} h={view ? H - 44 : H}>
+      <Screen agent={agent} view={view} />
     </Fit>
   );
 }
