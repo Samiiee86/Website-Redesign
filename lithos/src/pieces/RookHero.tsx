@@ -90,19 +90,21 @@ export function SetupCard() {
               role="tab"
               aria-selected={tab === k}
               onClick={() => setTab(k)}
-              className={`tab px-4 text-b3 font-medium transition-colors focus:outline-none focus-visible:outline focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-[var(--tm-fg-link)] ${
+              className={`tab flex items-center gap-2 px-4 text-b3 font-medium transition-colors focus:outline-none focus-visible:outline focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-[var(--tm-fg-link)] ${
                 tab === k ? "text-foreground [box-shadow:inset_0_-2px_0_var(--tm-border-emphasis)]" : "text-muted-foreground hover:text-foreground"
               }`}
             >
               {label}
+              {k === "prompt" && (
+                <span className="hidden items-center gap-1 text-foreground sm:flex" title="For Claude Code, Codex or Cursor">
+                  {SETUP_AGENTS.map((a) => (
+                    <AgentMark key={a} name={a} size={16} />
+                  ))}
+                </span>
+              )}
             </button>
           ))}
         </div>
-        <span className="ml-2 hidden items-center gap-1 text-foreground sm:flex" title="The prompt works in Claude Code, Codex or Cursor">
-          {SETUP_AGENTS.map((a) => (
-            <AgentMark key={a} name={a} size={16} />
-          ))}
-        </span>
         <button
           type="button"
           onClick={() => copy(npm ? INSTALL : PROMPT)}
@@ -114,9 +116,15 @@ export function SetupCard() {
           <span className="sr-only" aria-live="polite">{done ? "Copied" : ""}</span>
         </button>
       </div>
-      {/* the same height for both: one line of npm, or the whole prompt scrolling in it */}
-      <div className="flex h-16 px-4">
-        <div tabIndex={npm ? undefined : 0} aria-label={npm ? undefined : "Setup prompt"} className="h-full min-w-0 flex-1 overflow-y-auto overflow-x-hidden py-5 font-mono text-b3">
+      {/* the same height for both: one line of npm, or the whole prompt scrolling in it; a click on it copies, like Copy */}
+      <div className="flex h-16">
+        <div
+          tabIndex={npm ? undefined : 0}
+          aria-label={npm ? undefined : "Setup prompt"}
+          title="Click to copy"
+          onClick={() => copy(npm ? INSTALL : PROMPT)}
+          className="h-full min-w-0 flex-1 cursor-pointer overflow-y-auto overflow-x-hidden px-4 py-5 font-mono text-b3 transition-colors hover:bg-[var(--tm-bg-default)]"
+        >
           {npm ? (
             <p className="flex gap-3 font-mono">
               <span className="flex-none font-mono text-[var(--tm-fg-subtle)]">$</span>
