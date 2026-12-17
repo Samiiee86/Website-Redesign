@@ -40,7 +40,7 @@ import Footer from "./sections/Footer";
 import { FoldHead } from "./pieces/compare/parts";
 import MatrixTable, { type MatrixGroup } from "./pieces/compare/MatrixTable";
 import { SpecSheet, type SpecRow } from "./pieces/SpecTable";
-import { RookDemo, SetupConsole, type SetupAgent } from "./pieces/RookHero";
+import { RookDemo, SetupBar } from "./pieces/RookHero";
 
 /* Agent Assurance page (agent-assurance.html).
 
@@ -84,15 +84,14 @@ function PrimaryBtn({ href, children }: { href: string; children: ReactNode }) {
 /* ---------- hero: one primary action, the setup prompt, a demo to use ----------
 
    - Start free trial is the one black button; Book a demo is the white one.
-   - The setup console: paste one prompt into Claude Code, Codex or Cursor,
-     or run the commands in a terminal (pieces/RookHero).
+   - The setup bar: copy one prompt for Claude Code, Codex or Cursor, or the
+     npm command (pieces/RookHero).
    - The hero video, rebuilt as a Rook screen you can click through, on the
      hero fold's own scene. */
 
 const HERO = "/kit/hero/agent-assurance";
 
 function Hero() {
-  const [agent, setAgent] = useState<SetupAgent>("Claude Code");
   return (
     <section className="tm-hero tm-hero--media">
       <div className="tm-frame tm-hero__inner">
@@ -107,7 +106,7 @@ function Hero() {
             better agents with complete assurance.
           </p>
         </div>
-        <div className="tm-actions tm-hero__actions">
+        <div className="tm-actions tm-hero__actions flex-wrap items-center">
           <a className="tm-btn tm-btn--primary tm-btn--arrow" href={TRIAL}>
             Start free trial
             <span className="tm-chip" aria-hidden="true">
@@ -120,12 +119,14 @@ function Hero() {
           <a className="tm-btn tm-btn--secondary" href={DEMO}>
             Book a demo
           </a>
+          <span className="w-full lg:ml-auto lg:w-auto lg:min-w-[520px]">
+            <SetupBar />
+          </span>
         </div>
-        <SetupConsole agent={agent} setAgent={setAgent} />
         <div className="tm-hero__stage">
           <img className="tm-scene" src={`${HERO}/hero-bg.jpg`} alt="" />
           <div className="tm-hero__screen !max-w-[1072px] !aspect-[1072/552] !bg-[var(--tm-bg-inverse)] [box-shadow:var(--tm-shadow-floating-lg)]">
-            <RookDemo agent={agent} />
+            <RookDemo agent="Claude Code" />
           </div>
         </div>
       </div>

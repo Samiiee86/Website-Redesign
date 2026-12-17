@@ -1,15 +1,10 @@
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { AnimatePresence, motion, useInView, useReducedMotion } from "motion/react";
 import {
-  Blocks,
-  BookOpen,
-  Bot,
   Check,
   CircleHelp,
   Copy,
-  Download,
   FileChartColumn,
-  KeyRound,
   Play,
   RotateCw,
   Search,
@@ -25,17 +20,13 @@ import { Fit } from "./Screens";
 
 /* The Agent Assurance hero's two working parts.
 
-   - SetupConsole: the way in, said once and clearly. One dark console with
-     two tabs: the setup prompt to paste into a coding agent (Claude Code,
-     Codex or Cursor), or the commands for a terminal. Copy sits top right,
-     and a short list beside the prompt says what the agent will do.
+   - SetupBar: the way in, as small as Kane CLI's install box: copy the
+     setup prompt for Claude Code, Codex or Cursor, or the npm command.
    - RookDemo: the hero video rebuilt as a screen you can use, in the Rook
      TUI's own look (dark screen, amber prompts, the ROOK status bar) and the
      page's white glitch cards. It plays on its own; click a phase, switch to
      the coding agent, approve the run or replay it. */
 
-const SITE = "https://www.testmuai.com";
-const AGENTS_MD = `${SITE}/agent-assurance/agents.md`;
 
 export const SETUP_AGENTS = ["Claude Code", "Codex", "Cursor"] as const;
 export type SetupAgent = (typeof SETUP_AGENTS)[number];
@@ -75,51 +66,11 @@ const PROMPT = `Set up Rook so you can test the AI agents I build, for me.
    Rook (say what it will cost first) and give me the verdict and the run's
    evidence path.`;
 
-const COMMANDS = [
-  { note: "install Rook CLI", cmd: "npm install -g @testmuai/rook@latest" },
-  { note: "add the Rook skill to your coding agent", cmd: "npx @testmuai/rook-skill" },
-  { note: "sign in, then check who you are", cmd: "rook login" },
-  { cmd: "rook whoami" },
-  { note: "open Rook and point it at your agent", cmd: "rook" },
-];
-
-const AGENT_STEPS = [
-  { icon: Download, text: "Install Rook CLI, if it is missing" },
-  { icon: Blocks, text: "Add the Rook skill" },
-  { icon: BookOpen, text: "Follow agents.md for every agent test" },
-  { icon: KeyRound, text: "Sign you in, never asking for a key" },
-  { icon: ShieldCheck, text: "Prove the setup, about 30 credits, asked first" },
-  { icon: RotateCw, text: "Check each agent change and show the evidence" },
-];
-
-const TUI_STEPS = [
-  { cmd: "/explore", text: "point rook at a codebase, start here" },
-  { cmd: "/generate", text: "write scenarios for it" },
-  { cmd: "/profile add", text: "tell rook how to invoke it" },
-  { cmd: "/run", text: "execute them against the live agent" },
-];
+const INSTALL = "npm install -g @testmuai/rook@latest";
 
 const D_LINE = "border-[var(--tm-bg-inverse-muted)]";
 const D_MUTED = "text-[var(--tm-fg-inverse-muted)]";
 const D_AMBER = "text-[var(--tm-orange-300)]";
-
-/* commands and inline code in the prompt, picked out in amber; the words stay as written */
-const HOT = /(`[^`]+`|npm install -g @testmuai\/rook@latest|npx @testmuai\/rook-skill|https:\/\/\S+)/;
-function Hot({ text }: { text: string }) {
-  return (
-    <>
-      {text.split(HOT).map((part, i) =>
-        HOT.test(part) ? (
-          <span key={i} className={D_AMBER}>
-            {part}
-          </span>
-        ) : (
-          part
-        ),
-      )}
-    </>
-  );
-}
 
 function useCopied() {
   const [done, setDone] = useState(false);
@@ -131,128 +82,60 @@ function useCopied() {
   return { done, copy };
 }
 
-export function SetupConsole({ agent, setAgent }: { agent: SetupAgent; setAgent: (a: SetupAgent) => void }) {
-  const [mode, setMode] = useState<"agent" | "term">("agent");
+/* the way in, as small as Kane CLI's install box: a white field with two
+   tabs (the coding-agent prompt or npm), one line, and Copy. The prompt tab
+   copies the whole setup prompt; the line shows the agents it is for. */
+export function SetupBar() {
+  const [tab, setTab] = useState<"prompt" | "npm">("prompt");
   const { done, copy } = useCopied();
-  const lines = PROMPT.split("\n");
-  const text = mode === "agent" ? PROMPT : COMMANDS.map((c) => c.cmd).join("\n");
-
   return (
-    <div className={`mt-10 border ${D_LINE} bg-[var(--tm-bg-inverse)] text-[var(--tm-fg-inverse)] [box-shadow:var(--tm-shadow-floating-md)]`}>
-      {/* the bar: two ways in, the coding agent, and Copy */}
-      <div className={`flex flex-wrap items-center gap-3 border-b ${D_LINE} px-3 py-3 md:px-4`}>
-        <div role="tablist" aria-label="Set up Rook" className="flex rounded-md bg-[var(--tm-bg-inverse-muted)] p-1">
-          {(
-            [
-              ["agent", Bot, "With your coding agent", "Coding agent"],
-              ["term", SquareTerminal, "In your terminal", "Terminal"],
-            ] as const
-          ).map(([k, Icon, label, short]) => (
-            <button
-              key={k}
-              type="button"
-              role="tab"
-              aria-selected={mode === k}
-              onClick={() => setMode(k)}
-              className={`button flex h-9 items-center gap-2 whitespace-nowrap rounded px-3 text-b3 font-medium transition-colors ${
-                mode === k ? "bg-[var(--tm-bg-surface)] text-[var(--tm-fg-default)]" : `${D_MUTED} hover:text-[var(--tm-fg-inverse)]`
-              }`}
-            >
-              <Icon size={16} strokeWidth={1.5} aria-hidden />
-              <span className="hidden sm:inline">{label}</span>
-              <span className="sm:hidden">{short}</span>
-            </button>
-          ))}
-        </div>
-        {mode === "agent" && (
-          <div className="flex items-center gap-1" role="radiogroup" aria-label="Coding agent">
+    <div className="input flex h-12 w-full max-w-[520px] items-center gap-3 rounded-md border border-border bg-surface pl-1.5 pr-1.5 [box-shadow:var(--tm-shadow-resting-xs)]">
+      <span className="tm-seg flex flex-none" role="tablist" aria-label="Set up Rook with">
+        {(
+          [
+            ["prompt", "Prompt"],
+            ["npm", "npm"],
+          ] as const
+        ).map(([k, label]) => (
+          <button
+            key={k}
+            type="button"
+            role="tab"
+            aria-selected={tab === k}
+            onClick={() => setTab(k)}
+            className={`button h-9 whitespace-nowrap rounded-md px-3 font-mono text-b4 transition-colors ${
+              tab === k ? "bg-[var(--tm-bg-muted)] text-foreground" : "text-muted-foreground hover:text-foreground"
+            }`}
+          >
+            {label}
+          </button>
+        ))}
+      </span>
+      {tab === "prompt" ? (
+        <span className="flex min-w-0 flex-1 items-center gap-2 text-left">
+          <span className="flex flex-none items-center gap-1 text-foreground" title="For Claude Code, Codex or Cursor">
             {SETUP_AGENTS.map((a) => (
-              <button
-                key={a}
-                type="button"
-                role="radio"
-                aria-checked={agent === a}
-                onClick={() => setAgent(a)}
-                className={`pill flex h-9 items-center gap-2 rounded-full px-3 text-b4 transition-colors ${
-                  agent === a ? "bg-[var(--tm-bg-inverse-muted)] text-[var(--tm-fg-inverse)]" : `${D_MUTED} hover:text-[var(--tm-fg-inverse)]`
-                }`}
-              >
-                <AgentMark name={a} />
-                {a}
-              </button>
+              <AgentMark key={a} name={a} />
             ))}
-          </div>
-        )}
-        <button
-          type="button"
-          onClick={() => copy(text)}
-          className="tm-btn tm-btn--secondary ml-auto !h-10 gap-2"
-          aria-label={mode === "agent" ? "Copy the setup prompt" : "Copy the commands"}
-        >
-          {done ? <Check size={16} strokeWidth={1.5} aria-hidden /> : <Copy size={16} strokeWidth={1.5} aria-hidden />}
-          {done ? "Copied" : mode === "agent" ? "Copy setup prompt" : "Copy commands"}
-          <span className="sr-only" aria-live="polite">{done ? "Copied" : ""}</span>
-        </button>
-      </div>
-
-      <div className="grid lg:grid-cols-[minmax(0,1fr)_320px]">
-        {/* the prompt or the commands, numbered like a file */}
-        <div className="overflow-x-auto px-3 py-5 font-mono text-b3 md:px-6 [&_span]:font-mono [&_p]:font-mono">
-          {mode === "agent"
-            ? lines.map((l, i) => (
-                <p key={i} className="grid grid-cols-[24px_minmax(0,1fr)] gap-3">
-                  <span className={`select-none text-right ${D_MUTED} opacity-60`}>{i + 1}</span>
-                  <span className="whitespace-pre-wrap">
-                    {l ? <Hot text={l} /> : " "}
-                    {i === lines.length - 1 && <span className="ml-1 inline-block h-4 w-2 translate-y-0.5 animate-pulse bg-[var(--tm-orange-300)]" />}
-                  </span>
-                </p>
-              ))
-            : COMMANDS.flatMap((c, i) => [
-                c.note ? (
-                  <p key={`n${i}`} className={`${i ? "mt-3" : ""} ${D_MUTED}`}>
-                    # {c.note}
-                  </p>
-                ) : null,
-                <p key={`c${i}`} className="flex gap-3">
-                  <span className={`select-none ${D_MUTED}`}>$</span>
-                  <span className={c.cmd.startsWith("npm") || c.cmd.startsWith("npx") ? D_AMBER : ""}>{c.cmd}</span>
-                </p>,
-              ])}
-        </div>
-
-        {/* what happens next, in plain words */}
-        <div className={`flex flex-col gap-4 border-t ${D_LINE} px-3 py-5 md:px-6 lg:border-l lg:border-t-0`}>
-          <p className={`font-mono text-b5 uppercase tracking-[1px] ${D_MUTED}`}>
-            {mode === "agent" ? `What ${agent} will do` : "Then, inside Rook"}
-          </p>
-          {mode === "agent" ? (
-            <ol className="flex flex-col gap-3">
-              {AGENT_STEPS.map((s) => (
-                <li key={s.text} className="flex items-start gap-3 text-b3">
-                  <s.icon size={16} strokeWidth={1.5} className={`mt-0.5 flex-none ${D_AMBER}`} aria-hidden />
-                  {s.text}
-                </li>
-              ))}
-            </ol>
-          ) : (
-            <ol className="flex flex-col gap-3">
-              {TUI_STEPS.map((s) => (
-                <li key={s.cmd} className="flex flex-col gap-0.5 text-b3">
-                  <span className={`font-mono ${D_AMBER}`}>{s.cmd}</span>
-                  <span className={D_MUTED}>{s.text}</span>
-                </li>
-              ))}
-            </ol>
-          )}
-          <p className={`mt-auto flex flex-wrap items-center gap-x-3 gap-y-1 border-t ${D_LINE} pt-4 text-b4 ${D_MUTED}`}>
-            {mode === "agent" ? <>Paste it into {agent} and press enter.</> : <>Needs Node 18 or later.</>}
-            <a href={AGENTS_MD} className="link border-b border-[var(--tm-fg-inverse-muted)] text-[var(--tm-fg-inverse)]">
-              Read agents.md
-            </a>
-          </p>
-        </div>
-      </div>
+          </span>
+          <span className="hidden min-w-0 truncate text-b3 text-muted-foreground sm:block">Setup prompt for coding agents</span>
+        </span>
+      ) : (
+        <code className="min-w-0 flex-1 truncate text-left font-mono text-b3">
+          <span className="font-medium">npm</span>
+          {INSTALL.slice(3)}
+        </code>
+      )}
+      <button
+        type="button"
+        onClick={() => copy(tab === "prompt" ? PROMPT : INSTALL)}
+        aria-label={tab === "prompt" ? "Copy the setup prompt for Claude Code, Codex or Cursor" : "Copy the install command"}
+        className="tm-btn tm-btn--secondary !h-9 flex-none gap-2 !border-0 !px-3"
+      >
+        {done ? <Check size={16} strokeWidth={1.5} aria-hidden /> : <Copy size={16} strokeWidth={1.5} aria-hidden />}
+        <span className="text-b4">{done ? "Copied" : "Copy"}</span>
+        <span className="sr-only" aria-live="polite">{done ? "Copied" : ""}</span>
+      </button>
     </div>
   );
 }
