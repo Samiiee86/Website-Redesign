@@ -187,6 +187,23 @@ export const RookIcon = ({ c = "var(--rg-amber)", s = 12 }: { c?: string; s?: nu
   </svg>
 );
 
+/* The Rook logo: the amber rook with two eyes. */
+export const RookLogo = ({ s = 16 }: { s?: number }) => (
+  <svg width={s} height={Math.round(s * 1.18)} viewBox="94 74 212 250" aria-hidden className="inline-block flex-none">
+    <g fill="var(--rg-amber)">
+      <path d="M136 80h19a13 13 0 0 0 26 0h38a13 13 0 0 0 26 0h19a6 6 0 0 1 6 6v45a6 6 0 0 1-6 6H136a6 6 0 0 1-6-6V86a6 6 0 0 1 6-6Z" />
+      <path d="M150 137h100l18 113H132Z" />
+      <rect x="128" y="150" width="144" height="15" rx="7.5" />
+      <rect x="115" y="250" width="170" height="27" rx="6" />
+      <rect x="106" y="286" width="188" height="32" rx="8" />
+    </g>
+    <rect x="163" y="150" width="24" height="48" rx="12" fill="var(--rg-eye)" />
+    <rect x="213" y="150" width="24" height="48" rx="12" fill="var(--rg-eye)" />
+    <circle cx="170" cy="161" r="4" fill="var(--rg-white)" />
+    <circle cx="220" cy="161" r="4" fill="var(--rg-white)" />
+  </svg>
+);
+
 /* ---------- the films ----------
 
    Each film is a list of lines, each with the second it appears; the
@@ -465,7 +482,7 @@ type ChipKind = "fail" | "ok" | "run" | "plain";
 const chip = (k: ChipKind, s: string) => <span className={`rg-chip rg-${k}`}>{s}</span>;
 const Crumb = ({ last }: { last: string }) => (
   <div className="rg-t12 flex items-center gap-1.5 whitespace-nowrap text-[var(--rg-muted)]">
-    <RookIcon c="var(--rg-orange)" s={11} />
+    <RookLogo s={12} />
     Agent Assurance <span>/</span> Ticket Triage Demo <span>/</span> <span className="rg-semi text-[var(--rg-ink)]">{last}</span>
   </div>
 );
@@ -552,7 +569,7 @@ function Web({ page, t, at }: { page: Page; t: number; at: Marks }) {
           <Crumb last="Agents" />
           <Title>Agents</Title>
           <Card className="flex flex-col items-center gap-2 px-6 py-10 text-center">
-            <RookIcon c="var(--rg-muted)" s={20} />
+            <RookLogo s={24} />
             <span className="rg-t14 rg-semi">No agents yet</span>
             <Sub>Run /explore in Rook to find the agents in this project.</Sub>
           </Card>

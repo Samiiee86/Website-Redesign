@@ -3,7 +3,7 @@ import { useInView, useReducedMotion } from "motion/react";
 import { Bot, Check, Copy, TabletSmartphone, UserX } from "lucide-react";
 import { AndroidLogo, AppleLogo, LinuxLogo, XcodeLogo } from "./OsLogos";
 import "./rook-demo.css";
-import { PROMPT, RookIcon, useCopied } from "./RookHero";
+import { PROMPT, RookLogo, useCopied } from "./RookHero";
 
 /* "Built for agents": the fold under the Agent Assurance hero, rebuilt
    from Sameer's screenshot with its copy word for word.
@@ -98,8 +98,8 @@ function PassVisual() {
       <div className="rg-r8 relative grid grid-cols-1 overflow-hidden border border-[var(--rg-border)] bg-white [box-shadow:var(--tm-shadow-resting-sm)] sm:grid-cols-[minmax(0,1fr)_160px]">
         <div className="flex flex-col p-6">
           <div className="flex flex-wrap items-start gap-3 sm:flex-nowrap">
-            <span className="rg-r6 flex size-11 flex-none items-center justify-center bg-[var(--rg-ink)] text-white">
-              <RookIcon c="var(--rg-orange)" s={18} />
+            <span className="rg-r6 flex size-11 flex-none items-center justify-center border border-[var(--rg-border)] bg-[var(--rg-tint)]">
+              <RookLogo s={28} />
             </span>
             <span className="flex flex-col items-start gap-1">
               <span className="rg-t16 rg-semi">Agent assurance</span>
