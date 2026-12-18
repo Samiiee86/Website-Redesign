@@ -79,3 +79,6 @@
 @keyframes rg-blink { 50% { opacity: 0.25; } }
 .rg-in { animation: rg-in 0.25s ease-out both; }
 @keyframes rg-in { from { opacity: 0; transform: translateY(4px); } }
+
+/* the agent pass ticket (Built for agents fold): its big credit count */
+.rg-big { font-size: 64px; line-height: 64px; font-weight: 600; letter-spacing: -2px; } /* ds-ignore: Retro Glitch, approved by Sameer 2026-12-17 */

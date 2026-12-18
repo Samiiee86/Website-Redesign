@@ -1,6 +1,6 @@
-import { useEffect, useRef, useState, type ReactNode } from "react";
+import { useEffect, useRef, useState } from "react";
 import { useInView, useReducedMotion } from "motion/react";
-import { Apple, Bot, Check, Copy, Lock, Smartphone, UserX } from "lucide-react";
+import { Apple, Bot, Check, Copy, Smartphone, UserX } from "lucide-react";
 import "./rook-demo.css";
 import { PROMPT, useCopied } from "./RookHero";
 
@@ -10,10 +10,10 @@ import { PROMPT, useCopied } from "./RookHero";
    - Left: label, two-line heading (the second line in the accent blue),
      the paragraph, then Copy the agent prompt (copies the Rook setup
      prompt) and "No sign-up form, no card".
-   - Right: the TestMu Embody sandbox screen in Retro Glitch (the product
-     look): started by an agent with no sign-up or card, the time and
-     credits left (counting down while on screen), and the environments,
-     with real phones locked behind an account. Static with reduced motion. */
+   - Right: the agent pass ticket in Retro Glitch (the product look) on a
+     painted scene: claimed, 100 free credits, emulator, Linux and macOS,
+     and a trial ring counting down while on screen (static with reduced
+     motion), over the faded sign-up form it skips. */
 
 const Linux = () => (
   <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinejoin="round" aria-hidden>
@@ -47,124 +47,108 @@ function useClock(seen: boolean, still: boolean | null) {
   return left;
 }
 
-/* ---------- the TestMu Embody sandbox screen, in Retro Glitch ----------
+/* ---------- the agent pass, in Retro Glitch ----------
    Product look from the Retro Glitch file, with the palette the hero demo
    already uses (rook-demo.css, approved past the colour checker). */
 
-type Kind = "ok" | "run" | "plain";
-const Chip = ({ k, children }: { k: Kind; children: ReactNode }) => <span className={`rg-chip rg-${k}`}>{children}</span>;
-const RgCard = ({ children, className = "" }: { children: ReactNode; className?: string }) => (
-  <div className={`rg-r8 overflow-hidden border border-[var(--rg-border)] bg-white ${className}`}>{children}</div>
-);
-const I = { size: 16, strokeWidth: 1.875, "aria-hidden": true } as const;
+const R = 52;
+const C = 2 * Math.PI * R;
 
-const ENVS: { name: string; spec: string; icon: ReactNode; state: "boot" | "ready" | "locked" }[] = [
-  { name: "Android emulator", spec: "Pixel 8 · Android 15", icon: <Android />, state: "boot" },
-  { name: "Linux", spec: "Ubuntu 24.04 · Chrome", icon: <Linux />, state: "ready" },
-  { name: "macOS", spec: "iOS Simulator · iPhone 16", icon: <Apple {...I} />, state: "ready" },
-  { name: "Real phones", spec: "Needs an account", icon: <Smartphone {...I} />, state: "locked" },
-];
-
-function Meter({ label, value, part }: { label: string; value: ReactNode; part: number }) {
+/* the trial clock as a ring on the ticket's stub */
+function TrialRing({ left }: { left: number }) {
+  const mm = String(Math.floor(left / 60)).padStart(2, "0");
+  const ss = String(left % 60).padStart(2, "0");
   return (
-    <div className="flex min-w-0 flex-1 flex-col gap-2 px-4 py-3">
-      <span className="rg-t11 text-[var(--rg-muted)]">{label}</span>
-      <span className="rg-t18 flex flex-wrap items-baseline gap-x-1 tabular-nums">{value}</span>
-      <span className="h-1.5 w-full overflow-hidden rounded-full bg-[var(--rg-sel)]">
-        <span className="block h-full rounded-full bg-[var(--rg-green)] transition-[width] duration-1000 ease-linear" style={{ width: `${part * 100}%` }} />
+    <div className="relative size-32">
+      <svg viewBox="0 0 120 120" className="size-32 -rotate-90" aria-hidden>
+        <circle cx="60" cy="60" r={R} fill="none" stroke="var(--rg-sel)" strokeWidth="6" />
+        <circle
+          cx="60"
+          cy="60"
+          r={R}
+          fill="none"
+          stroke="var(--rg-blue)"
+          strokeWidth="6"
+          strokeLinecap="round"
+          strokeDasharray={C}
+          strokeDashoffset={C * (1 - left / TOTAL)}
+          className="transition-[stroke-dashoffset] duration-1000 ease-linear"
+        />
+      </svg>
+      <span className="absolute inset-0 flex flex-col items-center justify-center">
+        <span className="rg-mono rg-t18 tabular-nums">
+          {mm}:{ss}
+        </span>
+        <span className="rg-t12 text-[var(--rg-muted)]">trial</span>
       </span>
     </div>
   );
 }
 
+/* the agent pass: a Retro Glitch ticket over the sign-up form it skips */
 function PassVisual() {
   const ref = useRef<HTMLDivElement>(null);
   const seen = useInView(ref, { amount: 0.35 });
   const still = useReducedMotion();
   const left = useClock(seen, still);
-  const mm = String(Math.floor(left / 60)).padStart(2, "0");
-  const ss = String(left % 60).padStart(2, "0");
-  const spent = TOTAL - 1 - left;
-  const credits = Math.max(0, 100 - spent * 0.05);
-  const booted = still || spent >= 2;
+  const I = { size: 16, strokeWidth: 1.875, "aria-hidden": true } as const;
 
   return (
     <div
       ref={ref}
       role="img"
-      aria-label="TestMu Embody sandbox started by an agent: no sign-up form, no card, 60 minutes and 100 credits on the Android emulator, Linux and macOS with the iOS Simulator. Real phones need an account."
-      className="rg rg-sans rg-r8 w-full overflow-hidden border border-[var(--rg-border)] bg-white text-[var(--rg-ink)] [box-shadow:var(--tm-shadow-resting-sm)]"
+      aria-label="Agent pass agt_cd67, claimed: 100 free credits on the emulator, Linux and macOS, with a 60 minute trial. The sign-up form is not needed."
+      className="rg rg-sans relative pt-12 text-[var(--rg-ink)] sm:pl-10"
     >
-      {/* app bar */}
-      <div className="flex h-12 items-center gap-3 border-b border-[var(--rg-border)] bg-[var(--rg-tint)] px-4">
-        <span className="rg-t12 flex min-w-0 items-center gap-1.5 overflow-hidden whitespace-nowrap text-[var(--rg-muted)]">
-          <Bot size={14} strokeWidth={1.875} className="flex-none text-[var(--rg-orange)]" aria-hidden />
-          TestMu Embody <span>/</span> <span className="hidden sm:inline">Sandboxes</span> <span className="hidden sm:inline">/</span>
-          <span className="rg-mono rg-semi truncate text-[var(--rg-ink)]">agt_cd67</span>
+      {/* the sign-up form the agent skips */}
+      <div aria-hidden className="rg-r8 absolute left-0 top-0 hidden w-[280px] -rotate-6 border border-[var(--rg-border)] bg-white/80 p-5 sm:block">
+        <span className="rg-t16 rg-semi text-[var(--rg-muted)]">Create account</span>
+        <span className="mt-4 flex flex-col gap-3">
+          <span className="rg-r6 h-9 bg-[var(--rg-tint)]" />
+          <span className="rg-r6 h-9 bg-[var(--rg-tint)]" />
+          <span className="rg-r6 h-9 w-1/2 bg-[var(--rg-sel)]" />
         </span>
-        <span className="ml-auto">
-          <Chip k="plain">Free trial</Chip>
+        <span className="absolute -top-3 right-6 rotate-3">
+          <span className="rg-chip rg-plain">Not needed</span>
         </span>
       </div>
 
-      <div className="flex flex-col gap-4 bg-white p-4 sm:p-5">
-        {/* title */}
-        <div className="flex flex-wrap items-center gap-2">
-          <span className="rg-t18">Agent sandbox</span>
-          {booted ? <Chip k="ok">Running</Chip> : <Chip k="run">Starting</Chip>}
-          <span className="rg-t12 ml-auto hidden text-[var(--rg-muted)] sm:inline">Started by an agent, no human</span>
-        </div>
-
-        {/* how it got in */}
-        <RgCard className="rg-t12 grid grid-cols-1 sm:grid-cols-3">
-          {[
-            ["Started by", <span className="rg-mono">agt_cd67</span>],
-            ["Sign-up form", <span className="flex items-center gap-1"><UserX size={14} strokeWidth={1.875} className="text-[var(--rg-muted)]" aria-hidden />Skipped</span>],
-            ["Card", <span className="flex items-center gap-1"><Check size={14} strokeWidth={1.875} className="text-[var(--rg-green-t)]" aria-hidden />Not needed</span>],
-          ].map(([k, v], i) => (
-            <div key={k as string} className={`flex min-w-0 items-center justify-between gap-3 px-4 py-3 sm:block ${i ? "border-t border-[var(--rg-border)] sm:border-l sm:border-t-0" : ""}`}>
-              <span className="block text-[var(--rg-muted)]">{k}</span>
-              <span className="rg-semi block truncate">{v}</span>
-            </div>
-          ))}
-        </RgCard>
-
-        {/* what it has left */}
-        <RgCard className="flex">
-          <Meter label="Time left" value={<>{mm}:{ss} <span className="rg-t12 font-normal text-[var(--rg-muted)]">of 60 min</span></>} part={left / TOTAL} />
-          <div className="border-l border-[var(--rg-border)]" />
-          <Meter label="Credits left" value={<>{credits.toFixed(0)} <span className="rg-t12 font-normal text-[var(--rg-muted)]">of 100</span></>} part={credits / 100} />
-        </RgCard>
-
-        {/* where it can run */}
-        <RgCard>
-          <div className="rg-t11 rg-semi flex h-8 items-center bg-[var(--rg-tint)] px-4 text-[var(--rg-muted)]">
-            <span className="flex-1">Environment</span>
-            <span>Status</span>
+      {/* the pass */}
+      <div className="rg-r8 relative grid grid-cols-1 overflow-hidden border border-[var(--rg-border)] bg-white [box-shadow:var(--tm-shadow-resting-sm)] sm:grid-cols-[minmax(0,1fr)_160px]">
+        <div className="flex flex-col p-6">
+          <div className="flex flex-wrap items-start gap-3 sm:flex-nowrap">
+            <span className="rg-r6 flex size-11 flex-none items-center justify-center bg-[var(--rg-ink)] text-white">
+              <Bot size={20} strokeWidth={1.875} aria-hidden />
+            </span>
+            <span className="flex flex-col items-start gap-1">
+              <span className="rg-t16 rg-semi">Agent pass</span>
+              <span className="rg-mono rg-t12 rg-r6 border border-[var(--rg-border)] bg-[var(--rg-tint)] px-1.5 text-[var(--rg-muted)]">agt_cd67</span>
+            </span>
+            <span className="ml-auto">
+              <span className="rg-chip rg-ok">
+                <Check size={12} strokeWidth={2} aria-hidden />
+                Claimed
+              </span>
+            </span>
           </div>
-          {ENVS.map((e) => {
-            const locked = e.state === "locked";
-            return (
-              <div key={e.name} className={`rg-t12 flex h-12 items-center gap-3 border-t border-[var(--rg-line)] px-4 ${locked ? "bg-[var(--rg-tint)]" : ""}`}>
-                <span className={`flex-none ${locked ? "text-[var(--rg-muted)]" : "text-[var(--rg-ink)]"}`}>{e.icon}</span>
-                <span className="min-w-0 flex-1">
-                  <span className={`rg-semi block ${locked ? "text-[var(--rg-muted)]" : ""}`}>{e.name}</span>
-                  <span className="rg-t11 hidden truncate text-[var(--rg-muted)] sm:block">{e.spec}</span>
-                </span>
-                {locked ? (
-                  <Chip k="plain">
-                    <Lock size={10} strokeWidth={2} aria-hidden />
-                    Account
-                  </Chip>
-                ) : e.state === "boot" ? (
-                  booted ? <Chip k="ok">Running</Chip> : <Chip k="run">Booting</Chip>
-                ) : (
-                  <Chip k="plain">Ready</Chip>
-                )}
-              </div>
-            );
-          })}
-        </RgCard>
+          <p className="mt-6 flex flex-wrap items-baseline gap-x-3">
+            <span className="rg-big tabular-nums">100</span>
+            <span className="rg-t16 whitespace-nowrap text-[var(--rg-muted)]">free credits</span>
+          </p>
+          <div className="mt-6 flex flex-wrap items-center gap-3 border-t border-[var(--rg-line)] pt-4">
+            <span className="rg-t14 whitespace-nowrap text-[var(--rg-muted)]">Emulator, Linux, macOS</span>
+            <span className="ml-auto flex items-center gap-3 text-[var(--rg-ink)]">
+              <Linux />
+              <Apple {...I} />
+              <Android />
+              <Smartphone {...I} />
+            </span>
+          </div>
+        </div>
+        {/* the stub, behind a perforated line */}
+        <div className="flex items-center justify-center border-t border-dashed border-[var(--rg-border)] p-6 sm:border-l sm:border-t-0">
+          <TrialRing left={left} />
+        </div>
       </div>
     </div>
   );
@@ -173,7 +157,7 @@ function PassVisual() {
 export default function AgentPass() {
   const { done, copy } = useCopied();
   return (
-    <div className="grid grid-cols-1 items-center gap-16 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] [&_svg]:flex-none">
+    <div className="grid grid-cols-1 items-center gap-16 lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)] [&_svg]:flex-none">
       <div className="flex max-w-[560px] flex-col items-start">
         <span className="flex items-center gap-2 font-mono text-b4 uppercase tracking-[1px] text-muted-foreground">
           <Bot size={16} strokeWidth={1.5} aria-hidden />
@@ -204,7 +188,7 @@ export default function AgentPass() {
       </div>
       {/* the screen on a painted scene (the AI test orchestration hero's
           sea cliffs, not used elsewhere on this page) */}
-      <div className="relative w-full overflow-hidden p-4 sm:p-10">
+      <div className="relative w-full overflow-hidden p-4 sm:p-8">
         <img src="/kit/aa/scene-sea-cliffs.jpg" alt="" loading="lazy" className="absolute inset-0 size-full object-cover" />
         <div className="relative">
           <PassVisual />
