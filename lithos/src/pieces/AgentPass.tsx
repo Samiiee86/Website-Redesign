@@ -146,15 +146,15 @@ export default function AgentPass() {
           Built for agents
         </span>
         <h2 className="mt-6 text-h2 font-medium text-foreground [text-wrap:balance]">
-          <span className="block">Your agent can try it on its own.</span>
-          <span className="block">Humanless.</span>
+          <span className="block">Your agent can start testing on its own.</span>
+          <span className="block">No account needed.</span>
         </h2>
         <p className="mt-6 text-b1 text-foreground">
-          An agent can find TestMu Embody, start a capped sandbox and get to
-          work without a sign-up form. With no account, a free trial gives the
-          agent 60 minutes and 100 credits on the Android emulator, Linux and
-          macOS with the iOS Simulator. Real phones need an account, and the
-          free plan adds 500 credits once.
+          An AI coding agent can start a one-hour Rook CLI trial without a
+          TestMu AI account. It runs <code className="font-mono">rook --free-onboarding</code>, solves a small
+          challenge, signs in under its own name and tests your agent on your
+          machine. Results stay local, and the trial gives you a claim link to
+          keep the work before the hour ends.
         </p>
         <div className="mt-10 flex flex-wrap items-center gap-6">
           <button type="button" onClick={() => copy(PROMPT)} className="tm-btn tm-btn--primary">
@@ -164,7 +164,7 @@ export default function AgentPass() {
           </button>
           <span className="flex items-center gap-2 text-b2 text-muted-foreground">
             <UserX size={20} strokeWidth={1.5} aria-hidden />
-            No sign-up form, no card
+            No account, no sign-up form
           </span>
         </div>
       </div>
