@@ -1,7 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { useInView, useReducedMotion } from "motion/react";
-import { Bot, Check, Copy, TabletSmartphone, UserX } from "lucide-react";
-import { AndroidLogo, AppleLogo, LinuxLogo, XcodeLogo } from "./OsLogos";
+import { Bot, Check, Copy, UserX } from "lucide-react";
 import "./rook-demo.css";
 import { PROMPT, RookLogo, useCopied } from "./RookHero";
 
@@ -78,7 +77,7 @@ function PassVisual() {
     <div
       ref={ref}
       role="img"
-      aria-label="Agent assurance pass agt_cd67, claimed: 100 free credits on the emulator, Linux and macOS, with a 60 minute trial. The sign-up form is not needed."
+      aria-label="Agent assurance pass agt_cd67, claimed: 100 free credits, with a 60 minute trial. The sign-up form is not needed."
       className="rg rg-sans relative pt-12 text-[var(--rg-ink)] sm:pl-10"
     >
       {/* the sign-up form the agent skips */}
@@ -116,16 +115,6 @@ function PassVisual() {
             <span className="rg-big tabular-nums">100</span>
             <span className="rg-t16 whitespace-nowrap text-[var(--rg-muted)]">free credits</span>
           </p>
-          <div className="mt-6 flex flex-wrap items-center gap-3 border-t border-[var(--rg-line)] pt-4">
-            <span className="rg-t14 whitespace-nowrap text-[var(--rg-muted)]">Emulator, Linux, macOS</span>
-            <span className="ml-auto flex items-center gap-2 text-[var(--rg-ink)]">
-              <LinuxLogo title="Linux" size={16} />
-              <AppleLogo title="macOS" size={16} />
-              <AndroidLogo title="Android emulator" size={16} />
-              <XcodeLogo title="iOS Simulator" size={16} />
-              <TabletSmartphone size={16} strokeWidth={1.5} aria-label="Devices" />
-            </span>
-          </div>
         </div>
         {/* the stub, behind a perforated line */}
         <div className="flex items-center justify-center border-t border-dashed border-[var(--rg-border)] p-6 sm:border-l sm:border-t-0">
@@ -151,7 +140,7 @@ export default function AgentPass() {
         </h2>
         <p className="mt-6 text-b1 text-foreground">
           An AI coding agent can start a one-hour Rook CLI trial without a
-          TestMu AI account. It runs <code className="font-mono">rook --free-onboarding</code>, solves a small
+          TestMu AI account. It runs <code className="whitespace-nowrap font-mono">rook --free-onboarding</code>, solves a small
           challenge, signs in under its own name and tests your agent on your
           machine. Results stay local, and the trial gives you a claim link to
           keep the work before the hour ends.
