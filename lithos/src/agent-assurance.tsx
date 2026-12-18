@@ -41,6 +41,7 @@ import { FoldHead } from "./pieces/compare/parts";
 import MatrixTable, { type MatrixGroup } from "./pieces/compare/MatrixTable";
 import { SpecSheet, type SpecRow } from "./pieces/SpecTable";
 import { RookDemo, SetupCard } from "./pieces/RookHero";
+import AgentPass from "./pieces/AgentPass";
 
 /* Agent Assurance page (agent-assurance.html).
 
@@ -1300,6 +1301,10 @@ function Page() {
       <main className="relative [&_.sticky]:!top-16">
         <GuideLines />
 
+        {/* built for agents: an agent can start on its own, no sign-up */}
+        <Section>
+          <AgentPass />
+        </Section>
         <TrustedBy />
         <Statement />
         <Evidence />
