@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { useInView, useReducedMotion } from "motion/react";
-import { Apple, Bot, Check, Copy, Smartphone, UserX } from "lucide-react";
+import { Bot, Check, Copy, TabletSmartphone, UserX } from "lucide-react";
+import { AndroidLogo, AppleLogo, LinuxLogo, XcodeLogo } from "./OsLogos";
 import "./rook-demo.css";
 import { PROMPT, RookIcon, useCopied } from "./RookHero";
 
@@ -14,25 +15,6 @@ import { PROMPT, RookIcon, useCopied } from "./RookHero";
      painted scene: claimed, 100 free credits, emulator, Linux and macOS,
      and a trial ring counting down while on screen (static with reduced
      motion), over the faded sign-up form it skips. */
-
-const Linux = () => (
-  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinejoin="round" aria-hidden>
-    <path d="M12 2.5c-2.6 0-4 2.1-4 4.8 0 1.6-.6 2.6-1.6 4.1C5.3 13 4.5 14.6 4.5 16.6c0 3 3.3 4.9 7.5 4.9s7.5-1.9 7.5-4.9c0-2-.8-3.6-1.9-5.2-1-1.5-1.6-2.5-1.6-4.1 0-2.7-1.4-4.8-4-4.8Z" />
-    <ellipse cx="12" cy="15.6" rx="3.1" ry="4" />
-    <circle cx="10.6" cy="7.2" r=".6" fill="currentColor" />
-    <circle cx="13.4" cy="7.2" r=".6" fill="currentColor" />
-    <path d="M10.8 9.2 12 10.2l1.2-1Z" fill="currentColor" />
-  </svg>
-);
-
-const Android = () => (
-  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" aria-hidden>
-    <path d="M3.5 17.5a8.5 8.5 0 0 1 17 0Z" fill="currentColor" />
-    <path d="m6.5 9.5-2-3M17.5 9.5l2-3" />
-    <circle cx="8.6" cy="13.8" r=".9" fill="var(--tm-bg-surface)" stroke="none" />
-    <circle cx="15.4" cy="13.8" r=".9" fill="var(--tm-bg-surface)" stroke="none" />
-  </svg>
-);
 
 const TOTAL = 60 * 60;
 
@@ -91,7 +73,6 @@ function PassVisual() {
   const seen = useInView(ref, { amount: 0.35 });
   const still = useReducedMotion();
   const left = useClock(seen, still);
-  const I = { size: 16, strokeWidth: 1.875, "aria-hidden": true } as const;
 
   return (
     <div
@@ -137,11 +118,12 @@ function PassVisual() {
           </p>
           <div className="mt-6 flex flex-wrap items-center gap-3 border-t border-[var(--rg-line)] pt-4">
             <span className="rg-t14 whitespace-nowrap text-[var(--rg-muted)]">Emulator, Linux, macOS</span>
-            <span className="ml-auto flex items-center gap-3 text-[var(--rg-ink)]">
-              <Linux />
-              <Apple {...I} />
-              <Android />
-              <Smartphone {...I} />
+            <span className="ml-auto flex items-center gap-2 text-[var(--rg-ink)]">
+              <LinuxLogo title="Linux" size={16} />
+              <AppleLogo title="macOS" size={16} />
+              <AndroidLogo title="Android emulator" size={16} />
+              <XcodeLogo title="iOS Simulator" size={16} />
+              <TabletSmartphone size={16} strokeWidth={1.5} aria-label="Devices" />
             </span>
           </div>
         </div>
