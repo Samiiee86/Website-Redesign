@@ -1,6 +1,6 @@
-import { useEffect, useRef, useState } from "react";
-import { useInView, useReducedMotion } from "motion/react";
-import { Apple, Bot, Check, Copy, MonitorSmartphone, Smartphone, UserX } from "lucide-react";
+import { useEffect, useRef, useState, type ReactNode } from "react";
+import { motion, useInView, useReducedMotion } from "motion/react";
+import { Apple, Bot, Check, Copy, Lock, Smartphone, UserX } from "lucide-react";
 import { PROMPT, useCopied } from "./RookHero";
 
 /* "Built for agents": the fold under the Agent Assurance hero, rebuilt
@@ -9,9 +9,10 @@ import { PROMPT, useCopied } from "./RookHero";
    - Left: label, two-line heading (the second line in the accent blue),
      the paragraph, then Copy the agent prompt (copies the Rook setup
      prompt) and "No sign-up form, no card".
-   - Right: an agent pass ticket over a faded sign-up form stamped
-     "Not needed". The trial ring counts down from 59:59 while it is on
-     screen (static with reduced motion). */
+   - Right: a live agent session. What the agent did on its own (found
+     Embody, skipped sign-up, started the sandbox), the time and credits it
+     has left (counting down while on screen), and where it can run, with
+     real phones locked behind an account. Static with reduced motion. */
 
 const Linux = () => (
   <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinejoin="round" aria-hidden>
@@ -33,106 +34,117 @@ const Android = () => (
 );
 
 const TOTAL = 60 * 60;
-const R = 56;
-const C = 2 * Math.PI * R;
+const EASE = [0.16, 1, 0.3, 1] as const;
 
-function TrialRing() {
-  const ref = useRef<HTMLDivElement>(null);
-  const seen = useInView(ref, { amount: 0.4 });
-  const still = useReducedMotion();
+/* the sandbox clock: counts down while on screen; credits drain with it */
+function useClock(seen: boolean, still: boolean | null) {
   const [left, setLeft] = useState(TOTAL - 1);
   useEffect(() => {
     if (!seen || still) return;
-    const id = setInterval(() => setLeft((s) => (s <= 1 ? TOTAL - 1 : s - 1)), 1000);
+    const id = setInterval(() => setLeft((s) => (s <= TOTAL - 600 ? TOTAL - 1 : s - 1)), 1000);
     return () => clearInterval(id);
   }, [seen, still]);
-  const mm = String(Math.floor(left / 60)).padStart(2, "0");
-  const ss = String(left % 60).padStart(2, "0");
+  return left;
+}
+
+const STEPS = [
+  { title: "Found TestMu Embody", meta: "agents.md" },
+  { title: "Skipped the sign-up form", meta: "no account, no card" },
+  { title: "Started a capped sandbox", meta: "60 min · 100 credits" },
+];
+
+const ENVS: { name: string; icon: ReactNode; live: boolean }[] = [
+  { name: "Android emulator", icon: <Android />, live: true },
+  { name: "Linux", icon: <Linux />, live: true },
+  { name: "macOS, iOS Simulator", icon: <Apple size={16} strokeWidth={1.5} aria-hidden />, live: true },
+  { name: "Real phones", icon: <Smartphone size={16} strokeWidth={1.5} aria-hidden />, live: false },
+];
+
+function Meter({ label, value, unit, part }: { label: string; value: string; unit: string; part: number }) {
   return (
-    <div ref={ref} className="relative size-32" role="img" aria-label={`Trial time left ${mm} minutes ${ss} seconds`}>
-      <svg viewBox="0 0 128 128" className="size-32 -rotate-90" aria-hidden>
-        <circle cx="64" cy="64" r={R} fill="none" stroke="var(--tm-border-muted)" strokeWidth="5" />
-        <circle
-          cx="64"
-          cy="64"
-          r={R}
-          fill="none"
-          stroke="var(--tm-fg-link)"
-          strokeWidth="5"
-          strokeLinecap="round"
-          strokeDasharray={C}
-          strokeDashoffset={C * (1 - left / TOTAL)}
-          className="transition-[stroke-dashoffset] duration-1000 ease-linear"
-        />
-      </svg>
-      <span className="absolute inset-0 flex flex-col items-center justify-center">
-        <span className="font-mono text-h5 font-medium tabular-nums text-foreground">
-          {mm}:{ss}
-        </span>
-        <span className="text-b4 text-muted-foreground">trial</span>
+    <div className="flex flex-col gap-3 bg-surface p-5">
+      <span className="font-mono text-b4 uppercase tracking-[1px] text-muted-foreground">{label}</span>
+      <span className="flex flex-wrap items-baseline gap-x-2">
+        <span className="font-medium tabular-nums text-foreground [font-size:var(--tm-h3-size)] [letter-spacing:var(--tm-h3-tracking)] [line-height:var(--tm-h3-line)]">{value}</span>
+        <span className="whitespace-nowrap text-b3 text-muted-foreground">{unit}</span>
+      </span>
+      <span className="mt-auto h-1 w-full overflow-hidden rounded-full bg-[var(--tm-bg-muted)]">
+        <span className="block h-full rounded-full bg-[var(--tm-fg-link)] transition-[width] duration-1000 ease-linear" style={{ width: `${part * 100}%` }} />
       </span>
     </div>
   );
 }
 
 function PassVisual() {
+  const ref = useRef<HTMLDivElement>(null);
+  const seen = useInView(ref, { amount: 0.35 });
+  const once = useInView(ref, { amount: 0.35, once: true });
+  const still = useReducedMotion();
+  const left = useClock(seen, still);
+  const mm = String(Math.floor(left / 60)).padStart(2, "0");
+  const ss = String(left % 60).padStart(2, "0");
+  const credits = Math.max(0, 100 - (TOTAL - 1 - left) * 0.05);
+  const show = (i: number) =>
+    still
+      ? { initial: false as const }
+      : { initial: { opacity: 0, y: 8 }, animate: once ? { opacity: 1, y: 0 } : undefined, transition: { delay: 0.15 + i * 0.35, duration: 0.45, ease: EASE } };
+
   return (
-    <div className="relative mx-auto w-full max-w-[600px] pt-12 sm:pl-12">
-      {/* the sign-up form the agent skips */}
-      <div
-        aria-hidden
-        className="absolute left-0 top-0 hidden w-[300px] -rotate-6 border border-[var(--tm-border-frame)] bg-surface p-6 opacity-60 sm:block"
-      >
-        <span className="text-h5 font-medium text-[var(--tm-fg-subtle)]">Create account</span>
-        <span className="mt-4 flex flex-col gap-3">
-          <span className="h-10 rounded-md bg-[var(--tm-bg-fill)]" />
-          <span className="h-10 rounded-md bg-[var(--tm-bg-fill)]" />
-          <span className="h-10 rounded-md bg-[var(--tm-bg-fill)]" />
-          <span className="h-10 w-1/2 rounded-md bg-[var(--tm-bg-muted)]" />
+    <div ref={ref} className="w-full border border-[var(--tm-border-frame)] bg-surface [box-shadow:var(--tm-shadow-resting-sm)]">
+      {/* who: the agent, on its own */}
+      <div className="flex flex-wrap items-center gap-3 border-b border-[var(--tm-border-frame)] px-5 py-4">
+        <span className="flex size-10 flex-none items-center justify-center rounded-full bg-[var(--tm-bg-accent-muted)] text-[var(--tm-fg-link)]">
+          <Bot size={20} strokeWidth={1.5} aria-hidden />
         </span>
-        <span className="pill absolute -top-4 right-6 rotate-3 rounded-full border border-[var(--tm-border-frame)] bg-surface px-3 py-1 text-b4 font-medium text-[var(--tm-fg-subtle)]">
-          Not needed
+        <span className="flex flex-col">
+          <span className="text-b2 font-medium text-foreground">Agent session</span>
+          <span className="font-mono text-b4 text-muted-foreground">agt_cd67</span>
+        </span>
+        <span className="pill ml-auto flex items-center gap-2 rounded-full border border-[var(--tm-border-frame)] px-3 py-1 text-b4 font-medium text-foreground">
+          <UserX size={16} strokeWidth={1.5} aria-hidden />
+          No human needed
         </span>
       </div>
 
-      {/* the agent pass */}
-      <div className="relative grid grid-cols-1 border border-[var(--tm-border-frame)] bg-surface [box-shadow:var(--tm-shadow-resting-sm)] sm:grid-cols-[minmax(0,1fr)_160px]">
-        <div className="flex flex-col p-6">
-          <div className="flex flex-wrap items-start gap-3">
-            <span className="flex size-12 flex-none items-center justify-center rounded-md bg-[var(--tm-bg-inverse)] text-[var(--tm-fg-inverse)]">
-              <Bot size={20} strokeWidth={1.5} aria-hidden />
-            </span>
-            <span className="flex flex-col items-start gap-1">
-              <span className="whitespace-nowrap text-b2 font-medium text-foreground">Agent pass</span>
-              <span className="tag rounded-sm bg-[var(--tm-bg-muted)] px-2 font-mono text-b4 text-muted-foreground">agt_cd67</span>
-            </span>
-            <span className="pill ml-auto flex items-center gap-1 rounded-full bg-[var(--tm-green-000)] px-3 py-1 text-b4 font-medium text-[var(--tm-fg-success)]">
+      {/* what it did */}
+      <ol className="flex flex-col gap-4 px-5 py-5">
+        {STEPS.map((st, i) => (
+          <motion.li key={st.title} {...show(i)} className="flex items-center gap-3">
+            <span className="flex size-6 flex-none items-center justify-center rounded-full bg-[var(--tm-green-000)] text-[var(--tm-fg-success)]">
               <Check size={16} strokeWidth={1.5} aria-hidden />
-              Claimed
             </span>
-          </div>
-          <p className="mt-6 flex items-baseline gap-3">
-            <span className="font-medium text-foreground [font-size:var(--tm-h1-size)] [letter-spacing:var(--tm-h1-tracking)] [line-height:var(--tm-h1-line)]">100</span>
-            <span className="text-b2 text-muted-foreground">free credits</span>
-          </p>
-          <div className="mt-6 flex flex-wrap items-center gap-3 border-t border-[var(--tm-border-frame)] pt-4">
-            <span className="whitespace-nowrap text-b3 text-muted-foreground">Emulator, Linux, macOS</span>
-            <span className="ml-auto flex items-center gap-2 text-foreground" title="Linux, macOS, Android emulator, iOS Simulator">
-              <Linux />
-              <Apple size={16} strokeWidth={1.5} aria-hidden />
-              <Android />
-              <MonitorSmartphone size={16} strokeWidth={1.5} aria-hidden />
-              <Smartphone size={16} strokeWidth={1.5} aria-hidden />
-            </span>
-          </div>
-        </div>
-        {/* the stub, behind a perforated line */}
-        <div className="relative flex items-center justify-center border-t border-dashed border-[var(--tm-border-default)] p-6 sm:border-l sm:border-t-0">
-          <span className="absolute -top-3 left-1/2 hidden size-6 -translate-x-1/2 rounded-full border border-[var(--tm-border-frame)] bg-background sm:left-[-12px] sm:block sm:translate-x-0" />
-          <span className="absolute -bottom-3 left-[-12px] hidden size-6 rounded-full border border-[var(--tm-border-frame)] bg-background sm:block" />
-          <TrialRing />
-        </div>
-      </div>
+            <span className="text-b3 text-foreground">{st.title}</span>
+            <span className="ml-auto hidden whitespace-nowrap font-mono text-b4 text-muted-foreground sm:block">{st.meta}</span>
+          </motion.li>
+        ))}
+      </ol>
+
+      {/* what it has left */}
+      <motion.div {...show(3)} className="grid grid-cols-2 gap-px border-y border-[var(--tm-border-frame)] bg-[var(--tm-border-frame)]">
+        <Meter label="Time left" value={`${mm}:${ss}`} unit="of 60 min" part={left / TOTAL} />
+        <Meter label="Credits" value={credits.toFixed(0)} unit="of 100" part={credits / 100} />
+      </motion.div>
+
+      {/* where it can run */}
+      <motion.ul {...show(4)} className="grid grid-cols-1 gap-px sm:grid-cols-2 bg-[var(--tm-border-frame)]">
+        {ENVS.map((e) => (
+          <li key={e.name} className={`flex items-center gap-3 bg-surface px-5 py-4 ${e.live ? "text-foreground" : "text-[var(--tm-fg-subtle)]"}`}>
+            {e.icon}
+            <span className="min-w-0 truncate text-b3">{e.name}</span>
+            {e.live ? (
+              <span className="ml-auto flex flex-none items-center gap-1 text-b4 text-[var(--tm-fg-success)]">
+                <span className="size-1.5 rounded-full bg-[var(--tm-fg-success)]" />
+                Ready
+              </span>
+            ) : (
+              <span className="ml-auto flex flex-none items-center gap-1 text-b4">
+                <Lock size={16} strokeWidth={1.5} aria-hidden />
+                Account
+              </span>
+            )}
+          </li>
+        ))}
+      </motion.ul>
     </div>
   );
 }
