@@ -1301,12 +1301,12 @@ function Page() {
       <main className="relative [&_.sticky]:!top-16">
         <GuideLines />
 
+        <TrustedBy />
+        <Statement />
         {/* built for agents: an agent can start on its own, no sign-up */}
         <Section>
           <AgentPass />
         </Section>
-        <TrustedBy />
-        <Statement />
         <Evidence />
         <PublishedTest />
         <FromEvals />
