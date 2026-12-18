@@ -181,7 +181,7 @@ function Wordmark({ u = 4 }: { u?: number }) {
     </svg>
   );
 }
-const RookIcon = ({ c = "var(--rg-amber)", s = 12 }: { c?: string; s?: number }) => (
+export const RookIcon = ({ c = "var(--rg-amber)", s = 12 }: { c?: string; s?: number }) => (
   <svg width={s} height={s * 1.15} viewBox="0 0 12 14" aria-hidden className="inline-block flex-none">
     <path d="M1.5 1h2v1.6h1.6V1h1.8v1.6h1.6V1h2v3.4L9 5.6v4.6l1.6 1.4V13H1.4v-1.4L3 10.2V5.6L1.5 4.4z" fill={c} />
   </svg>

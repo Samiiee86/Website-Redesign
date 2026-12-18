@@ -2,12 +2,12 @@ import { useEffect, useRef, useState } from "react";
 import { useInView, useReducedMotion } from "motion/react";
 import { Apple, Bot, Check, Copy, Smartphone, UserX } from "lucide-react";
 import "./rook-demo.css";
-import { PROMPT, useCopied } from "./RookHero";
+import { PROMPT, RookIcon, useCopied } from "./RookHero";
 
 /* "Built for agents": the fold under the Agent Assurance hero, rebuilt
    from Sameer's screenshot with its copy word for word.
 
-   - Left: label, two-line heading (the second line in the accent blue),
+   - Left: label, two-line heading (both lines in black),
      the paragraph, then Copy the agent prompt (copies the Rook setup
      prompt) and "No sign-up form, no card".
    - Right: the agent pass ticket in Retro Glitch (the product look) on a
@@ -97,7 +97,7 @@ function PassVisual() {
     <div
       ref={ref}
       role="img"
-      aria-label="Agent pass agt_cd67, claimed: 100 free credits on the emulator, Linux and macOS, with a 60 minute trial. The sign-up form is not needed."
+      aria-label="Agent assurance pass agt_cd67, claimed: 100 free credits on the emulator, Linux and macOS, with a 60 minute trial. The sign-up form is not needed."
       className="rg rg-sans relative pt-12 text-[var(--rg-ink)] sm:pl-10"
     >
       {/* the sign-up form the agent skips */}
@@ -118,10 +118,10 @@ function PassVisual() {
         <div className="flex flex-col p-6">
           <div className="flex flex-wrap items-start gap-3 sm:flex-nowrap">
             <span className="rg-r6 flex size-11 flex-none items-center justify-center bg-[var(--rg-ink)] text-white">
-              <Bot size={20} strokeWidth={1.875} aria-hidden />
+              <RookIcon c="var(--rg-orange)" s={18} />
             </span>
             <span className="flex flex-col items-start gap-1">
-              <span className="rg-t16 rg-semi">Agent pass</span>
+              <span className="rg-t16 rg-semi">Agent assurance</span>
               <span className="rg-mono rg-t12 rg-r6 border border-[var(--rg-border)] bg-[var(--rg-tint)] px-1.5 text-[var(--rg-muted)]">agt_cd67</span>
             </span>
             <span className="ml-auto">
@@ -165,7 +165,7 @@ export default function AgentPass() {
         </span>
         <h2 className="mt-6 text-h2 font-medium text-foreground [text-wrap:balance]">
           <span className="block">Your agent can try it on its own.</span>
-          <span className="block text-[var(--tm-fg-link)]">Humanless.</span>
+          <span className="block">Humanless.</span>
         </h2>
         <p className="mt-6 text-b1 text-foreground">
           An agent can find TestMu Embody, start a capped sandbox and get to
