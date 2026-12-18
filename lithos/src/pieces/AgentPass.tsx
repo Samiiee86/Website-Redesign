@@ -69,7 +69,7 @@ function Meter({ label, value, part }: { label: string; value: ReactNode; part: 
   return (
     <div className="flex min-w-0 flex-1 flex-col gap-2 px-4 py-3">
       <span className="rg-t11 text-[var(--rg-muted)]">{label}</span>
-      <span className="rg-t18 whitespace-nowrap tabular-nums">{value}</span>
+      <span className="rg-t18 flex flex-wrap items-baseline gap-x-1 tabular-nums">{value}</span>
       <span className="h-1.5 w-full overflow-hidden rounded-full bg-[var(--rg-sel)]">
         <span className="block h-full rounded-full bg-[var(--rg-green)] transition-[width] duration-1000 ease-linear" style={{ width: `${part * 100}%` }} />
       </span>
@@ -93,7 +93,7 @@ function PassVisual() {
       ref={ref}
       role="img"
       aria-label="TestMu Embody sandbox started by an agent: no sign-up form, no card, 60 minutes and 100 credits on the Android emulator, Linux and macOS with the iOS Simulator. Real phones need an account."
-      className="rg rg-sans rg-r8 w-full overflow-hidden border border-[var(--rg-border)] bg-white text-[var(--rg-ink)] [box-shadow:var(--tm-shadow-floating-lg)]"
+      className="rg rg-sans rg-r8 w-full overflow-hidden border border-[var(--rg-border)] bg-white text-[var(--rg-ink)] [box-shadow:var(--tm-shadow-resting-sm)]"
     >
       {/* app bar */}
       <div className="flex h-12 items-center gap-3 border-b border-[var(--rg-border)] bg-[var(--rg-tint)] px-4">
@@ -148,8 +148,8 @@ function PassVisual() {
               <div key={e.name} className={`rg-t12 flex h-12 items-center gap-3 border-t border-[var(--rg-line)] px-4 ${locked ? "bg-[var(--rg-tint)]" : ""}`}>
                 <span className={`flex-none ${locked ? "text-[var(--rg-muted)]" : "text-[var(--rg-ink)]"}`}>{e.icon}</span>
                 <span className="min-w-0 flex-1">
-                  <span className={`rg-semi block truncate ${locked ? "text-[var(--rg-muted)]" : ""}`}>{e.name}</span>
-                  <span className="rg-t11 block truncate text-[var(--rg-muted)]">{e.spec}</span>
+                  <span className={`rg-semi block ${locked ? "text-[var(--rg-muted)]" : ""}`}>{e.name}</span>
+                  <span className="rg-t11 hidden truncate text-[var(--rg-muted)] sm:block">{e.spec}</span>
                 </span>
                 {locked ? (
                   <Chip k="plain">
@@ -202,8 +202,13 @@ export default function AgentPass() {
           </span>
         </div>
       </div>
-      <div className="w-full">
-        <PassVisual />
+      {/* the screen on a painted scene (the AI test orchestration hero's
+          sea cliffs, not used elsewhere on this page) */}
+      <div className="relative w-full overflow-hidden p-4 sm:p-10">
+        <img src="/kit/aa/scene-sea-cliffs.jpg" alt="" loading="lazy" className="absolute inset-0 size-full object-cover" />
+        <div className="relative">
+          <PassVisual />
+        </div>
       </div>
     </div>
   );
